@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T18:58:26+00:00",
+  "checkedAt": "2026-11-29T19:14:47+00:00",
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
@@ -8,8 +8,8 @@
         "nfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Pacote de schemas - NT 2022.002 v1.30",
@@ -196,8 +196,8 @@
         "dce"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Schemas BT 2024.001 - SVD",
@@ -234,8 +234,8 @@
         "gtve"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -676,7 +676,7 @@
             "PL_CTe_400_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8741,
-          "lastCheckAt": "2026-11-28T18:58:26+00:00"
+          "lastCheckAt": "2026-11-29T19:14:47+00:00"
         },
         "07fede8e7046e7f347701d30": {
           "title": "Schemas XML CT-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -735,7 +735,7 @@
             "PL_CTe_400_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8632,
-          "lastCheckAt": "2026-11-28T18:58:26+00:00"
+          "lastCheckAt": "2026-11-29T19:14:47+00:00"
         },
         "0a60f119560a1d82f7d05ac9": {
           "title": "Schemas XML CT-e - NT 2026.004 - v.1.00 (Republicado em 16/10/2026)",
@@ -969,14 +969,207 @@
           ],
           "declarations": 8336,
           "lastCheckAt": "2026-11-28T18:58:26+00:00"
+        },
+        "9f1491176df66aa3845e5b52": {
+          "title": "Schemas XML CT-e - NT 2025.001 - RTC 1.14a correção (Publicado em 16/06/2026)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=DeEWRezKyLo=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "edc883fafab2626dd725983c",
+          "hash": "9755a4eee5d3a51bd950da5ff4c5161c1e8e61553cb78fa03b402f6571e6e67a",
+          "fileCount": 44,
+          "fileNames": [
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/DFeTiposBasicos_v1.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/GTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/consSitCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/consSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/consStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/consStatServTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteModalAereo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteModalAquaviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteModalDutoviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteModalFerroviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteModalRodoviarioOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteModalRodoviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteMultiModal_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cteTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/cte_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evCCeCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evCancCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evCancCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evCancIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evCancPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evEPECCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evGTV_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/evRegMultimodal_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/eventoCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/eventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/procCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/procCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/procCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/procEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/procGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/retCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/retCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/retCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/retConsSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/retConsStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/retEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/retGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/tiposGeralCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14a_corr/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 8129,
+          "lastCheckAt": "2026-11-29T19:14:47+00:00"
+        },
+        "ea9f6c28758d646b89316bf1": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.01 corrigido) (Publicado em 08/06/2026)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=2oAI3pZFSWk=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "758910631a9eb4f275848ebd",
+          "hash": "4c0d277fb994cb30eb96d1f1f6b8960d2eb4a43c8ae35f77bae5fff7693b4911",
+          "fileCount": 46,
+          "fileNames": [
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/DFeTiposBasicos_v1.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/GTVe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/consSitCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/consSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/consStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/consStatServTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteModalAereo_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteModalAquaviario_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteModalDutoviario_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteModalFerroviario_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteModalRodoviarioOS_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteModalRodoviario_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteMultiModal_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteOS_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteSimp_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cte_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evCCeCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evCancCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evCancCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evCancIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evCancPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evCancVincPgto_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evEPECCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evGTV_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evRegMultimodal_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/evVincPgto_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/eventoCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/eventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/procCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/procCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/procCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/procEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/procGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/retCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/retCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/retCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/retConsSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/retConsStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/retEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/retGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/tiposGeralCTe_v4.00.xsd",
+            "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 8230,
+          "lastCheckAt": "2026-11-29T19:14:47+00:00"
         }
       },
-      "events": [],
+      "events": [
+        {
+          "id": "9149f27af70536b9f7e7a83d",
+          "date": "2026-11-29T19:14:47+00:00",
+          "kind": "comparacao-candidata",
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.01 corrigido) (Publicado em 08/06/2026)",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=2oAI3pZFSWk=",
+          "beforeHash": "2cc7b9ef2de2401b3a2d463a317600a430121719c26191be422798a9109c5530",
+          "afterHash": "4c0d277fb994cb30eb96d1f1f6b8960d2eb4a43c8ae35f77bae5fff7693b4911",
+          "changeCount": 4,
+          "changes": [
+            {
+              "file": "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteTiposBasico_v4.00.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {
+                  "name": "chCTe",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TChDFe"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "chCTe"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ]
+              }
+            },
+            {
+              "file": "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteTiposBasico_v4.00.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}simpleType",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1"
+                ]
+              }
+            },
+            {
+              "file": "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteTiposBasico_v4.00.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}restriction",
+                "attributes": {
+                  "base": "{http://www.w3.org/2001/XMLSchema}string"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}pattern[[0-9]{44}]#1"
+                ]
+              }
+            },
+            {
+              "file": "PL_CTe_400_NT2026.001 RTC_VincPgto_1.01c_corr/cteTiposBasico_v4.00.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTeOS]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infGTVe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chCTe]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}pattern[[0-9]{44}]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}pattern",
+                "attributes": {
+                  "value": "[0-9]{44}"
+                }
+              }
+            }
+          ]
+        }
+      ],
       "errors": [],
       "listedThisCheck": 63,
       "directLinks": 55,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-11-28T18:58:26+00:00"
+      "lastPackageCheckAt": "2026-11-29T19:14:47+00:00"
     },
     "abi": {
       "label": "NF-e ABI",
@@ -984,8 +1177,8 @@
         "abi"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
@@ -1010,8 +1203,8 @@
         "nfgas"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.002 RTC",
@@ -1048,8 +1241,8 @@
         "nfag"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Schema NT 2026.002 RTC",
@@ -1086,8 +1279,8 @@
         "nf3e"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.004 RTC v1.01",
@@ -1148,8 +1341,8 @@
         "nfcom"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -1218,8 +1411,8 @@
         "bpeta"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -1393,7 +1586,7 @@
             "PL_BPe_100b_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4685,
-          "lastCheckAt": "2026-11-28T18:58:26+00:00"
+          "lastCheckAt": "2026-11-29T19:14:47+00:00"
         },
         "483e6542abd0435299401a55": {
           "title": "Schemas XML BP-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -1431,7 +1624,7 @@
             "PL_BPe_100b_NT2026.004 RTC 1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4576,
-          "lastCheckAt": "2026-11-28T18:58:26+00:00"
+          "lastCheckAt": "2026-11-29T19:14:47+00:00"
         },
         "598ba87085d6c84190315481": {
           "title": "Schemas XML BP-e - NT 2026.004 - v.1.00 (Publicado em 05/10/2026)",
@@ -1545,6 +1738,42 @@
           ],
           "declarations": 4230,
           "lastCheckAt": "2026-11-28T18:58:26+00:00"
+        },
+        "c6de336942ae9197512afc01": {
+          "title": "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.13a) (Publicado em 05/02/2026)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=NLKKiCXw1ZM=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "acbdf80e0b16946c13383238",
+          "hash": "b5ef602a301cefd9b0553e9ae89db9a3824cf181573863060f73f3bd6a925c29",
+          "fileCount": 24,
+          "fileNames": [
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/DFeTiposBasicos_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/bpeTA_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/bpeTM_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/bpeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/bpe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/consSitBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/consSitBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/consStatServBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/consStatServBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/evAlteracaoPoltrona_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/evCancBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/evExcessoBagagem_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/evNaoEmbBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/eventoBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/eventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/procBPeTM_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/procBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/procEventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/retBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/retConsSitBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/retConsStatServBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/retEventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/tiposGeralBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13a/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 4157,
+          "lastCheckAt": "2026-11-29T19:14:47+00:00"
         }
       },
       "events": [],
@@ -1554,7 +1783,7 @@
       "listedThisCheck": 22,
       "directLinks": 12,
       "packagesChecked": 3,
-      "lastPackageCheckAt": "2026-11-28T18:58:26+00:00"
+      "lastPackageCheckAt": "2026-11-29T19:14:47+00:00"
     },
     "mdfe": {
       "label": "MDF-e",
@@ -1562,8 +1791,8 @@
         "mdfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-28T18:58:26+00:00",
-      "lastSuccessAt": "2026-11-28T18:58:26+00:00",
+      "lastCheckAt": "2026-11-29T19:14:47+00:00",
+      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2025.001 v 1.04",
@@ -1660,7 +1889,7 @@
             "PL_MDFe_300b_NT012025_1.03/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4161,
-          "lastCheckAt": "2026-11-28T18:58:26+00:00"
+          "lastCheckAt": "2026-11-29T19:14:47+00:00"
         }
       },
       "events": [],
@@ -1668,7 +1897,7 @@
       "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
-      "lastPackageCheckAt": "2026-11-28T18:58:26+00:00"
+      "lastPackageCheckAt": "2026-11-29T19:14:47+00:00"
     }
   }
 }
