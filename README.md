@@ -160,3 +160,7 @@ O botão Abrir PDF para imprimir utiliza os mesmos bytes do botão Baixar PDF di
 ### Ajuste rápido V2.3.32
 
 Foi removido o botão **Recolher menu** do bloco de controles legados do Diagrama XML. A função correspondente deixou de ser exibida na interface e o código foi protegido para funcionar mesmo sem esse elemento no DOM.
+
+
+### V2.3.33 — hierarquia NF-e/NFC-e
+Os IDs oficiais não são chaves únicas de pai. O motor resolve ocorrências no contexto do ramo documental e utiliza `parentKey` em todas as visualizações. Sequências MOC e regras de controle não são tags XML; os caminhos são indicativos até confirmação pelo XSD. Consulte `RELATORIO_TECNICO_V2_3_33.md`. Para diagnóstico do catálogo: `node scripts/audit_nfe_hierarchy.js`.

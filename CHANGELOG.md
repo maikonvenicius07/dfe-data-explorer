@@ -1,3 +1,10 @@
+## V2.3.33-beta.1 — 30/11/2026
+- Resolução contextual de IDs repetidos da NF-e por chave única do pai; grafo compartilhado na seleção, diagrama, árvore, MOC e impressão.
+- Recuperação pontual de 22 linhas do MOC NT 2026.008 v.1.01 e exclusão de quatro duplicações na projeção; catálogos brutos preservados.
+- Importador aceita numeração alfanumérica e múltiplos pontos, mantém chaves anteriores e exclui exemplo de cobrança após assinatura.
+- Sequências e regras de controle não recebem XPath. Vínculos incertos sinalizados, sem certificar XSD.
+- Testes de hierarquia, importação e auditoria no GitHub Actions.
+
 ## V2.3.32-beta.1 — 30/11/2026
 - Removido o botão "Recolher menu" da área de controles legados do Diagrama XML.
 - Ajustado o JavaScript para funcionar normalmente mesmo sem esse botão na interface.

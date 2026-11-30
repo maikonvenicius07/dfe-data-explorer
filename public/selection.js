@@ -15,9 +15,9 @@
       const unique = new Map();const duplicates=new Set();
       for (const n of this.nodes) {if(unique.has(n.id)) duplicates.add(n.id);unique.set(n.id,n);if(!this.groups.has(n.group)) this.groups.set(n.group,[]);this.groups.get(n.group).push(n);}
       for (const n of this.nodes) {
-        const p=unique.get(n.parentRef);
+        const explicit=Object.prototype.hasOwnProperty.call(n,"parentKey");const p=explicit?this.map.get(n.parentKey):unique.get(n.parentRef);
         // Só usar pais identificados sem ambiguidade, dentro do grupo, sem ciclos.
-        if(p && !duplicates.has(n.parentRef) && p.key!==n.key) {
+        if(p && (explicit||!duplicates.has(n.parentRef)) && p.key!==n.key) {
           this.parent.set(n.key,p.key);
           if(!this.children.has(p.key)) this.children.set(p.key,[]);
           this.children.get(p.key).push(n.key);

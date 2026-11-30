@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 from urllib.request import Request,urlopen
 from urllib.error import URLError
-from catalog_core import OFFICIAL_URL,parse_moc,quality_gate,diff_catalogs,digest,atomic_json,now_utc
+from catalog_core import OFFICIAL_URL,parse_moc,quality_gate,diff_catalogs,digest,atomic_json,now_utc,preserve_nfe_keys
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'data'
@@ -43,6 +43,7 @@ def synchronize(fetch=None):
                 html_text=raw.decode(encoding,errors='replace')
         else:html_text=fetch()
         new=parse_moc(html_text); old=load(LAST)
+        preserve_nfe_keys(old,new)
         quality_gate(new,old)
         new_hash=digest([dict((k,v) for k,v in n.items() if k!='source') for n in new['nodes']])
         st['lastObservedHash']=new_hash

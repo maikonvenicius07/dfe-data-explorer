@@ -5,7 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from bs4 import BeautifulSoup
@@ -66,7 +66,9 @@ def parse_moc(html_text: str, url: str=OFFICIAL_URL):
             vals=[text_of(c) for c in cells[:10]]
             order,idv,field,desc,ele,pai,typ,ocor,tam,obs=vals
             if not idv or (idv=='ID' and field=='Campo') or order.startswith('---'):continue
-            if not re.match(r'^(\d+[a-z]?(?:\.\d+[a-z]?)?|0|-)$',order,re.I):continue
+            if not re.match(r'^(?:\d+[a-z]*(?:\.[0-9a-z]+)*|-)$',order,re.I):continue
+            # O exemplo de cobrança depois da tabela de assinatura não pertence ao leiaute.
+            if idv=='Y01' and field=='cobr' and any(r['id']=='ZZ01' and r['tag']=='Signature' for r in rows) and any(r['id']=='Y01' and r['tag']=='cobr' and r['parent']==pai for r in rows):continue
             # ID may be '-' for the root NFe: keep a stable synthetic key only for tree-linking
             key=idv if idv!='-' else 'ROOT'
             row={
@@ -92,6 +94,41 @@ def parse_moc(html_text: str, url: str=OFFICIAL_URL):
                   'totalRows':len(rows),'tableCount':table_count,'coverage':'MOC HTML — tabelas encontradas; XSD requer validação separada'},
       'groups':groups,'nodes':rows
     }
+
+def is_explanatory_cobr(row, rows):
+    """The known example after signature is not part of the NF-e layout."""
+    if (row.get('id'),row.get('tag'),row.get('parent'),row.get('order')) != ('Y01','cobr','A01','389'):
+        return False
+    i=next((i for i,r in enumerate(rows) if r is row),-1)
+    return i>=0 and any(r.get('id')=='ZZ01' and r.get('tag')=='Signature' for r in rows[:i]) and any(r.get('id')=='Y01' and r.get('tag')=='cobr' and r.get('parent')=='A01' for r in rows[:i])
+
+def preserve_nfe_keys(old,new):
+    """Match exact source identities before assigning keys; never reuse a displaced key.
+    Existing duplicate identities with different multiplicity remain for manual review.
+    """
+    if not old:return new
+    def ident(r):return tuple(r.get(k) for k in ('id','order','parent','tag'))
+    a,b=defaultdict(list),defaultdict(list)
+    for r in new['nodes']:b[ident(r)].append(r)
+    for r in old.get('nodes',[]):a[ident(r)].append(r)
+    for identity,rs in list(a.items()):
+        if len(rs)>len(b.get(identity,[])):
+            a[identity]=[r for r in rs if not is_explanatory_cobr(r,old['nodes'])]
+    reserved={r['key'] for r in old.get('nodes',[]) if r.get('key')};assigned=set();matched=set()
+    for ident_,rs in b.items():
+        prev=a.get(ident_,[])
+        if len(prev)==len(rs):
+            for x,y in zip(prev,rs):
+                if x.get('key') and x['key'] not in assigned:y['key']=x['key'];assigned.add(x['key']);matched.add(id(y))
+    for r in new['nodes']:
+        if id(r) in matched:continue
+        k=r.get('key','');recovered=f"moc-recovered:{r.get('order')}:{r.get('id')}"
+        if not a.get(ident(r)) and len(b[ident(r)])==1 and not re.fullmatch(r'^(\d+[a-z]?(?:\.\d+[a-z]?)?|0|-)$',str(r.get('order','')),re.I):k=recovered
+        if not k or k in reserved or k in assigned:k='moc:'+digest(ident(r))[:24]
+        base=k;i=1
+        while k in reserved or k in assigned:i+=1;k=base+':'+str(i)
+        r['key']=k;assigned.add(k)
+    return new
 
 def quality_gate(new,old=None,min_rows=350,min_ratio=.70):
     nodes=new.get('nodes') or []

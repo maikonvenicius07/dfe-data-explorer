@@ -6,7 +6,7 @@ from pathlib import Path
 from collections import Counter
 from urllib.request import Request, urlopen
 import argparse, json, subprocess, sys
-from catalog_core import OFFICIAL_URL, parse_moc, quality_gate, atomic_json, digest, now_utc
+from catalog_core import OFFICIAL_URL, parse_moc, quality_gate, atomic_json, digest, now_utc, preserve_nfe_keys, is_explanatory_cobr
 from import_documents import SOURCES, url, fetch, extract, validate_source_coverage
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,7 +47,8 @@ def gate(doc,old,new,changes):
     if doc=='nfe':quality_gate(new,old)
     else:validate_source_coverage(doc,new)
     om=old['metadata']
-    if len(nodes)<len(old['nodes']) or any(c['status']=='excluído' for c in changes):raise ValueError('Registros removidos ou identidades alteradas: revisão manual obrigatória antes de substituir o catálogo')
+    allowed={r['key'] for r in old['nodes'] if doc=='nfe' and is_explanatory_cobr(r,old['nodes'])}
+    if len(nodes)<len(old['nodes'])-len(allowed) or any(c['status']=='excluído' and c['id'] not in allowed for c in changes):raise ValueError('Registros removidos ou identidades alteradas: revisão manual obrigatória antes de substituir o catálogo')
     if meta.get('tableCount',0)<(om.get('tableCount') or 0):raise ValueError('Redução do número de tabelas')
     if meta.get('hierarchyIssues',0)>(om.get('hierarchyIssues') or 0):raise ValueError('Aumento de vínculos hierárquicos não resolvidos')
     old_sections={t['section'] for t in om.get('tables',[])};new_sections={t['section'] for t in meta.get('tables',[])}
@@ -116,6 +117,7 @@ def run(root=ROOT, docs=None, fetcher=collect_html, parser=parse):
             if err:raise err
             new=parser(doc,html)
             if not old:raise ValueError('Catálogo inicial ausente; execute importação inicial validada')
+            if doc=='nfe':preserve_nfe_keys(old,new)
             changes=differences(old,new)
             gate(doc,old,new,changes)
         except Exception as exc:
