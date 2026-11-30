@@ -1,3 +1,7 @@
+## V2.3.36-beta.1 — 30/11/2026
+- Níveis hierárquicos compactos N0, N1, N2… nas visualizações e impressão.
+- Mantidos os alertas de sequência documental, contexto e vínculo pendente; auditor XSD V2.3.35 inalterado.
+
 ## V2.3.35-beta.1 — 30/11/2026
 - Integração da auditoria V2.3.34 sobre o snapshot atualizado enviado pelo usuário.
 - Fila de revisão dos vínculos pendentes com evidência de arquivo e linha do XSD quando disponível.
