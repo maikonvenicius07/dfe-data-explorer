@@ -377,3 +377,8 @@ body:not(.integrated-print-mode) .integrated-sections{display:none!important}
 /* V2.3.23 — sinalização de vínculos não confirmados, sem fabricar hierarquia. */
 .moc-hierarchy-warning{display:inline-block;font-size:9px;font-weight:600;color:#79571c;background:#fff5df;border:1px solid #e8d5a7;border-radius:4px;padding:2px 5px;white-space:normal}
 @media screen{#mocTables .moc-hierarchy-table td:nth-child(1),#mocTables .moc-hierarchy-table td:nth-child(2),#mocTables .moc-hierarchy-table td:nth-child(6){overflow-wrap:normal;word-break:normal;white-space:nowrap}#mocTables .moc-hierarchy-table td:nth-child(3){min-width:250px}#mocTables .moc-hierarchy-table td:nth-child(5),#mocTables .moc-hierarchy-table td:nth-child(7),#mocTables .moc-hierarchy-table td:nth-child(8){white-space:nowrap}}
+
+/* V2.3.30 — construtor XML integrado */
+.diagram-results{max-height:260px;overflow:auto}.diagram-result{display:flex;gap:8px;align-items:center;padding:7px 4px;border-bottom:1px solid #d4e0e8;flex-wrap:wrap}.diagram-result label{flex:1;min-width:180px}.diagram-result small{display:block;overflow-wrap:anywhere;color:#526c80;margin-left:20px}.moc-context{opacity:.78}.diagram-node.marked-for-print>rect{stroke:#3767bd;stroke-width:2.5}.diagram-expand:focus{outline:2px solid #3767bd}
+
+.diagram-workspace{display:grid;grid-template-columns:minmax(220px,280px) minmax(0,1fr);gap:12px;align-items:start}.diagram-workspace .diagram-area{min-width:0}.diagram-workspace .diagram-results{max-height:520px}.diagram-workspace .diagram-result label{min-width:120px}.moc-context-label{color:#48617c;font-weight:600}@media(max-width:850px){.diagram-workspace{grid-template-columns:minmax(0,1fr)}.diagram-workspace .diagram-results{max-height:200px}}

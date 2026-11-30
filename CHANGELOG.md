@@ -1,3 +1,9 @@
+## V2.3.30-beta.1 — 30/11/2026
+
+- Estado de expansão compartilhado; expansão independente da seleção.
+- Projeção XML integrada no MOC, pesquisa com seleção explícita e impressão MOC/Diagrama/Ambos.
+- Catálogos e monitoramento preservados.
+
 ## V2.3.29-beta.1 — relacionamentos hierárquicos
 
 - Recupera vínculos entre tabelas do mesmo escopo e o caso documentado de pgto (Ele.=E, Tipo=G).
