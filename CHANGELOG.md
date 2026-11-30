@@ -1,3 +1,8 @@
+## V2.3.30-beta.1 — Hotfix de publicação 01 (30/11/2026)
+
+- Evita conflito entre publicação por branch e GitHub Actions; mantém verificação de integridade no modo workflow.
+- Diagnóstico HTTP inclui o caminho do arquivo ausente.
+
 ## V2.3.30-beta.1 — 30/11/2026
 
 - Estado de expansão compartilhado; expansão independente da seleção.

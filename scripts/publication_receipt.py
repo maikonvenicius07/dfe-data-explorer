@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlencode
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
 DOCS = 'nfe dce cte cteos gtve abi nfgas nfag nf3e nfcom bpe bpetm bpeta mdfe'.split()
 ASSETS = ('index.html','app.js','documents.js','selection.js','diagram-state.js','pdf-export.js','styles.css','EXPLORADOR_OFFLINE_COMPLETO.html','data/monitoramento.json','data/xsd_monitoramento.json','data/catalogo_atual.json')
@@ -53,7 +54,12 @@ def verify_once(base, receipt, fetcher=fetch, nonce=None):
     if urlsplit(base).scheme != 'https': raise ValueError('URL de publicação deve ser HTTPS')
     base = base.rstrip('/')+'/'
     nonce = str(nonce if nonce is not None else time.time_ns())
-    def get(path): return fetcher(urljoin(base,path)+'?'+urlencode({'verification':nonce}))
+    def get(path):
+        url = urljoin(base,path)+'?'+urlencode({'verification':nonce})
+        try:
+            return fetcher(url)
+        except HTTPError as exc:
+            raise ValueError(f'HTTP {exc.code} ao consultar {urljoin(base,path)}; confira a origem de publicação e o artefato Pages') from exc
     current = json.loads(get(RECEIPT))
     if current != receipt: raise ValueError('Comprovante público não corresponde ao artefato esperado (versão, commit ou conteúdo)')
     for path, sha in receipt['files'].items():
