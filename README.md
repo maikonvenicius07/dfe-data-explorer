@@ -155,3 +155,8 @@ Central de Impressão: **Ajustar relatório em uma página** (padrão), **Pagina
 ### V2.3.19 — impressão em fluxo e documento físico
 
 O botão Abrir PDF para imprimir utiliza os mesmos bytes do botão Baixar PDF direto. Abra o arquivo no leitor PDF e use o papel escolhido e tamanho real (100%). O Ctrl+P do navegador é apenas alternativa em fluxo contínuo. O modo de uma página preserva a fonte da tabela e ajusta o espaçamento, sem redução automática. O A4 retrato recebe uma distribuição de colunas mais eficiente para descrições e observações. Verifique V2.3.19 no rodapé.
+
+
+### Ajuste rápido V2.3.32
+
+Foi removido o botão **Recolher menu** do bloco de controles legados do Diagrama XML. A função correspondente deixou de ser exibida na interface e o código foi protegido para funcionar mesmo sem esse elemento no DOM.

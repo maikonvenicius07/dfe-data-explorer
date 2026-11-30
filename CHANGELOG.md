@@ -1,3 +1,8 @@
+## V2.3.32-beta.1 — 30/11/2026
+- Removido o botão "Recolher menu" da área de controles legados do Diagrama XML.
+- Ajustado o JavaScript para funcionar normalmente mesmo sem esse botão na interface.
+- Atualizada a versão interna dos arquivos principais e do HTML offline para evitar divergência de cache e PDF.
+
 ## V2.3.31-beta.1 — 30/11/2026
 
 - Fluxo inicial Diagrama XML → Leiaute MOC → Impressão, com menus avançados recolhidos.
