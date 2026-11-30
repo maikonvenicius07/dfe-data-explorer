@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T19:14:47+00:00",
+  "checkedAt": "2026-11-30T18:16:11+00:00",
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
@@ -8,8 +8,8 @@
         "nfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Pacote de schemas - NT 2022.002 v1.30",
@@ -196,8 +196,8 @@
         "dce"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Schemas BT 2024.001 - SVD",
@@ -234,8 +234,8 @@
         "gtve"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -676,7 +676,7 @@
             "PL_CTe_400_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8741,
-          "lastCheckAt": "2026-11-29T19:14:47+00:00"
+          "lastCheckAt": "2026-11-30T18:16:11+00:00"
         },
         "07fede8e7046e7f347701d30": {
           "title": "Schemas XML CT-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -735,7 +735,7 @@
             "PL_CTe_400_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8632,
-          "lastCheckAt": "2026-11-29T19:14:47+00:00"
+          "lastCheckAt": "2026-11-30T18:16:11+00:00"
         },
         "0a60f119560a1d82f7d05ac9": {
           "title": "Schemas XML CT-e - NT 2026.004 - v.1.00 (Republicado em 16/10/2026)",
@@ -1083,6 +1083,62 @@
           ],
           "declarations": 8230,
           "lastCheckAt": "2026-11-29T19:14:47+00:00"
+        },
+        "1599875c1ade7d7dc949dfd3": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.14) (Publicado em 07/04/2026)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=zHoDdyNJHYA=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "df301b0a364a1fc99c9e8f29",
+          "hash": "04b044507e30a2d212fe08006332fc2cf9b982c1406b6d0e19ca108613755822",
+          "fileCount": 44,
+          "fileNames": [
+            "PL_CTe_400_NT2025.001 RTC_1.14/DFeTiposBasicos_v1.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/GTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/consSitCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/consSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/consStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/consStatServTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteModalAereo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteModalAquaviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteModalDutoviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteModalFerroviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteModalRodoviarioOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteModalRodoviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteMultiModal_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cteTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/cte_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evCCeCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evCancCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evCancCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evCancIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evCancPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evEPECCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evGTV_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/evRegMultimodal_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/eventoCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/eventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/procCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/procCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/procCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/procEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/procGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/retCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/retCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/retCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/retConsSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/retConsStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/retEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/retGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/tiposGeralCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.14/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 8159,
+          "lastCheckAt": "2026-11-30T18:16:11+00:00"
         }
       },
       "events": [
@@ -1165,11 +1221,13 @@
           ]
         }
       ],
-      "errors": [],
+      "errors": [
+        "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026): URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=J8IFYRbf2 E=' (found at least ' ')"
+      ],
       "listedThisCheck": 63,
       "directLinks": 55,
-      "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-11-29T19:14:47+00:00"
+      "packagesChecked": 3,
+      "lastPackageCheckAt": "2026-11-30T18:16:11+00:00"
     },
     "abi": {
       "label": "NF-e ABI",
@@ -1177,8 +1235,8 @@
         "abi"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
@@ -1203,8 +1261,8 @@
         "nfgas"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.002 RTC",
@@ -1241,8 +1299,8 @@
         "nfag"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Schema NT 2026.002 RTC",
@@ -1279,8 +1337,8 @@
         "nf3e"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.004 RTC v1.01",
@@ -1341,8 +1399,8 @@
         "nfcom"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -1411,8 +1469,8 @@
         "bpeta"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -1586,7 +1644,7 @@
             "PL_BPe_100b_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4685,
-          "lastCheckAt": "2026-11-29T19:14:47+00:00"
+          "lastCheckAt": "2026-11-30T18:16:11+00:00"
         },
         "483e6542abd0435299401a55": {
           "title": "Schemas XML BP-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -1624,7 +1682,7 @@
             "PL_BPe_100b_NT2026.004 RTC 1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4576,
-          "lastCheckAt": "2026-11-29T19:14:47+00:00"
+          "lastCheckAt": "2026-11-30T18:16:11+00:00"
         },
         "598ba87085d6c84190315481": {
           "title": "Schemas XML BP-e - NT 2026.004 - v.1.00 (Publicado em 05/10/2026)",
@@ -1778,12 +1836,13 @@
       },
       "events": [],
       "errors": [
-        "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026): URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=9GL6 7kvbsc=' (found at least ' ')"
+        "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026): URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=9GL6 7kvbsc=' (found at least ' ')",
+        "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 05/02/2026): URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=g/6T7 FDxUI=' (found at least ' ')"
       ],
       "listedThisCheck": 22,
       "directLinks": 12,
-      "packagesChecked": 3,
-      "lastPackageCheckAt": "2026-11-29T19:14:47+00:00"
+      "packagesChecked": 2,
+      "lastPackageCheckAt": "2026-11-30T18:16:11+00:00"
     },
     "mdfe": {
       "label": "MDF-e",
@@ -1791,8 +1850,8 @@
         "mdfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-11-29T19:14:47+00:00",
-      "lastSuccessAt": "2026-11-29T19:14:47+00:00",
+      "lastCheckAt": "2026-11-30T18:16:11+00:00",
+      "lastSuccessAt": "2026-11-30T18:16:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2025.001 v 1.04",
@@ -1889,7 +1948,7 @@
             "PL_MDFe_300b_NT012025_1.03/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4161,
-          "lastCheckAt": "2026-11-29T19:14:47+00:00"
+          "lastCheckAt": "2026-11-30T18:16:11+00:00"
         }
       },
       "events": [],
@@ -1897,7 +1956,7 @@
       "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
-      "lastPackageCheckAt": "2026-11-29T19:14:47+00:00"
+      "lastPackageCheckAt": "2026-11-30T18:16:11+00:00"
     }
   }
 }
