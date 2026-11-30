@@ -36,3 +36,6 @@ jobs:
       - run: python -m pytest -q tests/test_monitor_xsd_v2328.py
       - run: node tests/test_hierarchy_recovery_v2329.js
       - run: python -m pytest -q tests/test_pages_source_hotfix.py
+      - run: python -m pytest -q tests/test_nfe_import_v2333.py
+      - run: node tests/test_nfe_hierarchy_v2333.js
+      - run: node scripts/audit_nfe_hierarchy.js
