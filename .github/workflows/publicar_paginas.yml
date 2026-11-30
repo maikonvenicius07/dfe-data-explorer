@@ -26,7 +26,38 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  mode:
+    name: Verificar origem de publicação do Pages
+    runs-on: ubuntu-latest
+    outputs:
+      build_type: ${{ steps.source.outputs.build_type }}
+    steps:
+      - name: Detectar modo de publicação
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tipo=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.build_type')
+          case "$tipo" in
+            workflow)
+              echo 'build_type=workflow' >> "$GITHUB_OUTPUT"
+              echo 'Pages: GitHub Actions — publicação e verificação habilitadas.' >> "$GITHUB_STEP_SUMMARY"
+              ;;
+            legacy)
+              echo 'build_type=legacy' >> "$GITHUB_OUTPUT"
+              echo '::warning::Pages está em Deploy from a branch. Publicação personalizada não executada para evitar conflito. Configure Settings > Pages > Source > GitHub Actions para validar o comprovante.'
+              echo 'Pages: publicação por branch. O workflow personalizado foi dispensado; a integridade pública NÃO foi verificada. Altere Source para GitHub Actions e execute novamente.' >> "$GITHUB_STEP_SUMMARY"
+              ;;
+            *)
+              echo "::error::Modo Pages desconhecido: $tipo. Confira Settings > Pages."
+              exit 1
+              ;;
+          esac
+
   build:
+    needs: mode
+    if: needs.mode.outputs.build_type == 'workflow'
     name: Preparar pacote do site
     runs-on: ubuntu-latest
     outputs:
@@ -90,4 +121,4 @@ jobs:
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
-          python scripts/publication_receipt.py verify --base "${PAGE_URL%/}/public/" --receipt _receipt/publicacao.json
+          python scripts/publication_receipt.py verify --base "${PAGE_URL%/}/public/" --receipt _receipt/publicacao.json --attempts 12 --delay 15
