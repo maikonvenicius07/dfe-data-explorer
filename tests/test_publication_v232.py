@@ -54,11 +54,11 @@ def test_quatro_telas_publicas_e_modulos_internos():
         assert len(t.menu) == len(VIEWS)
         assert set(t.sections) == VIEWS | INTERNAL | DOCUMENT_VIEWS, (name, t.sections)
         assert len(t.sections) == len(VIEWS | INTERNAL | DOCUMENT_VIEWS)
-        assert set(t.hidden_sections) == INTERNAL | {'pending'}
+        assert set(t.hidden_sections) == (INTERNAL - {'diagrama'}) | {'pending', 'moc'}
         assert t.active_menu == []
         assert t.documents == ['nfe']
         assert INTERNAL.issubset(t.context)
-        assert t.active_sections == ['moc']
+        assert t.active_sections == ['diagrama']
         assert 'resumo' not in t.menu
         assert 'resumo' not in t.sections
 

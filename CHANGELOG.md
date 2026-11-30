@@ -1,3 +1,10 @@
+## V2.3.31-beta.1 — 30/11/2026
+
+- Fluxo inicial Diagrama XML → Leiaute MOC → Impressão, com menus avançados recolhidos.
+- Pesquisa sob demanda e comandos duplicados de impressão fora da área principal.
+- Central de impressão simplificada, layout móvel compacto e regressão do fluxo integrado.
+- Hotfix Pages, catálogos e monitoramentos preservados.
+
 ## V2.3.30-beta.1 — Hotfix de publicação 01 (30/11/2026)
 
 - Evita conflito entre publicação por branch e GitHub Actions; mantém verificação de integridade no modo workflow.
