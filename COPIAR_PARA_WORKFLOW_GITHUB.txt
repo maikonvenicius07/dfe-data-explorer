@@ -17,6 +17,9 @@ on:
     branches: [main]
     paths:
       - 'scripts/monitor_documents.py'
+      - 'scripts/catalog_core.py'
+      - 'scripts/audit_nfe_hierarchy.js'
+      - 'scripts/nfe_xsd_audit.py'
       - 'scripts/monitor_xsd.py'
       - 'scripts/import_documents.py'
       - 'scripts/import_dce.py'
@@ -66,6 +69,21 @@ jobs:
           set -e
           python scripts/prepare_release.py
           if [ "$code" != 0 ]; then echo "::warning::Cobertura XSD parcial ou falha; consulte o diagnóstico publicado. Código $code"; fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Auditar projeção hierárquica NF-e antes do commit
+        run: node scripts/audit_nfe_hierarchy.js > "$RUNNER_TEMP/auditoria-nfe.json"
+      - name: Comparar NF-e com pacote XSD compatível (sem modificar o MOC)
+        run: |
+          set +e
+          rm -f public/data/auditoria_xsd_nfe.json
+          python scripts/nfe_xsd_audit.py
+          code=$?
+          set -e
+          if [ "$code" != 0 ]; then echo "::warning::Auditoria XSD NF-e não concluída; código $code. Consulte o diagnóstico."; fi
+          test -s public/data/auditoria_xsd_nfe.json
+          python scripts/prepare_release.py
       - name: Registrar catálogos, histórico e diagnóstico
         id: commit
         run: |
@@ -86,6 +104,8 @@ jobs:
             public/data/importacao_documentos.json
             public/data/monitoramento.json
             public/data/xsd_monitoramento.json
+            public/data/auditoria_xsd_nfe.json
+            ${{ runner.temp }}/auditoria-nfe.json
           if-no-files-found: warn
       - name: Solicitar nova publicação explicitamente
         if: steps.commit.outcome == 'success'

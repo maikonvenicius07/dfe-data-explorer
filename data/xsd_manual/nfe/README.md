@@ -1,0 +1,2 @@
+# Pacote NF-e para auditoria
+Baixe o ZIP original do Portal Nacional da NF-e, pacote 010h v.1.03 (NT 2026.008 v.1.01), e envie sem extrair com o nome `010h_v1.03.zip` nesta pasta. O push em main aciona **Auditar XSD NF-e**, ou execute manualmente em Actions. O auditor não certifica procedência de ZIP manual nem modifica o MOC. Não coloque XMLs de contribuintes nesta pasta. Se o pacote ou a referência do MOC mudar, revise a compatibilidade antes de executar.

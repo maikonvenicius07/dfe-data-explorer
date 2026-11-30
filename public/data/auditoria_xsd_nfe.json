@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "engine": "2.3.35",
+  "catalogReference": "NT 2026.008 v.1.01",
+  "catalogSourceHash": "98b22f2a199f1e5e6897acde98c8a009103b5719deef443d2e0bb07be46be8bd",
+  "catalogSha256": "6925389325b8ed76b133d00ebfb0626b027c83f5782d3e384d1acaeee0ea8110",
+  "projectedRows": 1198,
+  "mocWarnings": [
+    {
+      "id": "N26b",
+      "tag": "vICMSSubstituto",
+      "order": "245.20b",
+      "issue": "Pai inferido pelos campos adjacentes do ICMSST; confirmar no XSD."
+    },
+    {
+      "id": "UB90",
+      "tag": "gIBSMonoAdValorem",
+      "order": "324.90",
+      "issue": "Vínculo provisório pela sequência IBS monofásico reformulada; autorreferência do MOC, confirmar no XSD."
+    },
+    {
+      "id": "UB109",
+      "tag": "gCredPresIBSZFM",
+      "order": "324.109",
+      "issue": "Pai não resolvido no contexto: UB14a"
+    },
+    {
+      "id": "VA05",
+      "tag": "obsFisco",
+      "order": "325e",
+      "issue": "Pai não resolvido no contexto: VA01"
+    },
+    {
+      "id": "ZZ01",
+      "tag": "Signature",
+      "order": "999",
+      "issue": "Pai documental A01; validar posição da assinatura no XSD."
+    }
+  ],
+  "xsdValidated": false,
+  "targetRelease": "010h v.1.03 / NT 2026.008 v.1.01",
+  "status": "aguardando-pacote",
+  "monitor": {
+    "lastCheckAt": "2026-11-30T18:18:02+00:00",
+    "status": "parcial",
+    "publications": 28,
+    "directLinks": 0,
+    "storedPackages": 0,
+    "errors": [
+      "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+    ]
+  },
+  "reviewQueue": [
+    {
+      "key": "N26b|N25.1|2",
+      "id": "N26b",
+      "tag": "vICMSSubstituto",
+      "order": "245.20b",
+      "parent": "N25.1",
+      "xpath": null,
+      "hierarchyIssue": "Pai inferido pelos campos adjacentes do ICMSST; confirmar no XSD.",
+      "status": "aguardando-pacote",
+      "candidates": []
+    },
+    {
+      "key": "UB90|UB90|2",
+      "id": "UB90",
+      "tag": "gIBSMonoAdValorem",
+      "order": "324.90",
+      "parent": "UB90",
+      "xpath": null,
+      "hierarchyIssue": "Vínculo provisório pela sequência IBS monofásico reformulada; autorreferência do MOC, confirmar no XSD.",
+      "status": "aguardando-pacote",
+      "candidates": []
+    },
+    {
+      "key": "UB109",
+      "id": "UB109",
+      "tag": "gCredPresIBSZFM",
+      "order": "324.109",
+      "parent": "UB14a",
+      "xpath": null,
+      "hierarchyIssue": "Pai não resolvido no contexto: UB14a",
+      "status": "aguardando-pacote",
+      "candidates": []
+    },
+    {
+      "key": "VA05",
+      "id": "VA05",
+      "tag": "obsFisco",
+      "order": "325e",
+      "parent": "VA01",
+      "xpath": null,
+      "hierarchyIssue": "Pai não resolvido no contexto: VA01",
+      "status": "aguardando-pacote",
+      "candidates": []
+    },
+    {
+      "key": "ZZ01",
+      "id": "ZZ01",
+      "tag": "Signature",
+      "order": "999",
+      "parent": "A01",
+      "xpath": null,
+      "hierarchyIssue": "Pai documental A01; validar posição da assinatura no XSD.",
+      "status": "aguardando-pacote",
+      "candidates": []
+    }
+  ],
+  "message": "Nenhum pacote compatível foi lido pelo monitor. Importar o ZIP oficial sem extrair."
+}

@@ -30,5 +30,9 @@ xsd=PUBLIC/'data/xsd_monitoramento.json'
 if xsd.exists():
     payload=json.dumps(json.loads(xsd.read_text(encoding='utf8')),ensure_ascii=False).replace('<','\\u003c')
     html=html.replace('</head>','<script id="offlineXsdMonitor" type="application/json">'+payload+'</script></head>',1)
+audit=PUBLIC/'data/auditoria_xsd_nfe.json'
+if audit.exists():
+    payload=json.dumps(json.loads(audit.read_text(encoding='utf8')),ensure_ascii=False).replace('<','\\u003c')
+    html=html.replace('</head>','<script id="offlineNfeXsdAudit" type="application/json">'+payload+'</script></head>',1)
 (PUBLIC/'EXPLORADOR_OFFLINE_COMPLETO.html').write_text(html,encoding='utf8')
 print('HTML offline gerado:',len(html),'caracteres')

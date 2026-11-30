@@ -164,3 +164,12 @@ Foi removido o botão **Recolher menu** do bloco de controles legados do Diagram
 
 ### V2.3.33 — hierarquia NF-e/NFC-e
 Os IDs oficiais não são chaves únicas de pai. O motor resolve ocorrências no contexto do ramo documental e utiliza `parentKey` em todas as visualizações. Sequências MOC e regras de controle não são tags XML; os caminhos são indicativos até confirmação pelo XSD. Consulte `RELATORIO_TECNICO_V2_3_33.md`. Para diagnóstico do catálogo: `node scripts/audit_nfe_hierarchy.js`.
+
+## Auditoria NF-e/NFC-e MOC × XSD (V2.3.34)
+
+Pacote de referência: 010h v.1.03, NT 2026.008 v.1.01. A auditoria não altera o MOC. Execute `python scripts/nfe_xsd_audit.py --zip caminho/do/pacote.zip` (Python, dependências de requirements.txt e Node). O monitor usa exclusivamente pacote compatível reconhecido, ou o ZIP manual `data/xsd_manual/nfe/010h_v1.03.zip`. Para múltiplas entradas use `--entry` com caminho exato dentro do ZIP. O JSON em `public/data/auditoria_xsd_nfe.json` diferencia comparação, pendência e falha. Na Central de Atualizações há um painel recolhível. Execute `python scripts/prepare_release.py` para incorporar a auditoria ao HTML offline. O relatório não comprova vigência, regras fiscais ou equivalência de todas as cardinalidades.
+
+
+### V2.3.35 — Auditoria independente XSD NF-e
+
+No Portal Nacional NF-e, baixe o pacote original 010h v.1.03 (NT 2026.008 v.1.01). Envie o ZIP sem extrair para `data/xsd_manual/nfe/010h_v1.03.zip` na branch main. A ação **Auditar XSD NF-e** executa automaticamente nesse push ou manualmente em Actions, sem atualizar todos os manuais. O relatório fica no artefato `auditoria-xsd-nfe` e, após publicação, na Central de Atualizações > Auditoria estrutural MOC × XSD. A fila de revisão mostra candidatos, não correções automáticas. O auditor não certifica a procedência de arquivo manual, vigência ou regras fiscais. A referência alvo deve coincidir com o MOC.

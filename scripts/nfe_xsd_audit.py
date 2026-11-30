@@ -1,0 +1,212 @@
+"""Read-only MOC/XSD cross-audit. Never patches catalog or certifies fiscal rules."""
+from __future__ import annotations
+import argparse, hashlib, io, json, posixpath, re, subprocess, zipfile
+from collections import Counter, defaultdict
+from pathlib import Path, PurePosixPath
+from urllib.parse import urlsplit, unquote
+from lxml import etree as E
+from monitor_xsd import analyze, allowed, MAX
+from catalog_core import atomic_json
+ROOT=Path(__file__).resolve().parents[1]
+XS='{http://www.w3.org/2001/XMLSchema}'
+NS='http://www.portalfiscal.inf.br/nfe'
+ENTRY='nfe_v4.00.xsd'
+
+def parser(): return E.XMLParser(resolve_entities=False,load_dtd=False,no_network=True,huge_tree=False)
+def qname(e,v):
+    if ':' in v:
+        p,n=v.split(':',1); ns=e.nsmap.get(p)
+        if ns is None: raise ValueError('Prefixo desconhecido: '+p)
+    else: n=v; ns=e.nsmap.get(None)
+    return (ns or '',n)
+
+def load(raw,entry=None):
+    # Existing monitor validates archive size, paths, DTDs and node limits before parsing.
+    analyze(raw)
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        files={str(PurePosixPath(f.filename.replace('\\','/'))):z.read(f) for f in z.infolist() if not f.is_dir() and f.filename.lower().endswith('.xsd')}
+    choices=[p for p in files if PurePosixPath(p).name.lower()==ENTRY]
+    if entry is None:
+        if len(choices)!=1: raise ValueError('Entrada NF-e 4.00 ausente ou ambígua; informe --entry')
+        entry=choices[0]
+    if entry not in choices: raise ValueError('Entrada deve ser nfe_v4.00.xsd existente no ZIP')
+    docs={}; deps={}
+    def visit(p):
+        if p in docs: return
+        root=E.fromstring(files[p],parser()); docs[p]=root; deps[p]=[]
+        for el in root:
+            if el.tag not in (XS+'include',XS+'import',XS+'redefine',XS+'override'): continue
+            if el.tag in (XS+'redefine',XS+'override'): raise ValueError('Redefine/override não suportado')
+            loc=el.get('schemaLocation',''); u=urlsplit(loc)
+            if not loc or u.scheme or u.netloc or u.query or u.fragment or loc.startswith('/') or '\\' in loc or '%' in loc: raise ValueError('Dependência XSD não local: '+loc)
+            target=posixpath.normpath(posixpath.join(posixpath.dirname(p),loc))
+            if target not in files: raise ValueError('Dependência ausente: '+target)
+            other=E.fromstring(files[target],parser()); ns=other.get('targetNamespace','')
+            if el.tag==XS+'include' and ns!=root.get('targetNamespace',''): raise ValueError('Include sem namespace equivalente (chameleon não suportado)')
+            if el.tag==XS+'import' and ns!=el.get('namespace',''): raise ValueError('Namespace importado divergente')
+            deps[p].append(target); visit(target)
+    visit(entry)
+    class Local(E.Resolver):
+        def resolve(self,url,pubid,context):
+            u=urlsplit(url); name=unquote(u.path).removeprefix('/schemas/')
+            if u.scheme!='file' or u.netloc or not u.path.startswith('/schemas/') or name not in docs: raise IOError('Dependência fora do pacote: '+url)
+            return self.resolve_string(files[name],context,base_url='file:///schemas/'+name)
+    p=parser(); p.resolvers.add(Local()); root=E.fromstring(files[entry],p,base_url='file:///schemas/'+entry)
+    if root.get('targetNamespace')!=NS or not any(e.get('name')=='NFe' for e in root.findall(XS+'element')): raise ValueError('Entrada não declara a raiz NFe no namespace fiscal')
+    E.XMLSchema(root) # XSD compilável, não uma validação de documento de instância
+    return entry,docs
+
+def inventory(docs):
+    symbols={}; locations={}; warnings=set(); paths=defaultdict(list); budget=0
+    for file,root in docs.items():
+        ns=root.get('targetNamespace',''); locations[root]=file
+        for e in root:
+            if e.tag in [XS+x for x in ('element','attribute','complexType','simpleType','group','attributeGroup')] and e.get('name'):
+                key=(e.tag[ len(XS):],ns,e.get('name'))
+                if key in symbols: raise ValueError('Declaração global ambígua: '+str(key))
+                symbols[key]=e
+    def lookup(kind,e,value):
+        ns,n=qname(e,value); k=(kind,ns,n)
+        if k not in symbols: raise ValueError('Referência não resolvida: '+str(k))
+        return symbols[k]
+    def namespace(e,global_decl=False,attr=False):
+        root=e.getroottree().getroot(); form=e.get('form',root.get('attributeFormDefault' if attr else 'elementFormDefault','unqualified'))
+        return root.get('targetNamespace','') if global_decl or form=='qualified' else ''
+    def record(e,decl,path,ns_chain,ctx,attr=False,glob=False):
+        nonlocal budget
+        budget+=1
+        if budget>30000 or len(path)>70: raise ValueError('Limite de expansão estrutural excedido')
+        ns=namespace(decl,glob,attr); name=decl.get('name'); seg=('@' if attr else '')+name
+        local=path+(seg,); qualified=ns_chain+((ns,seg),)
+        if attr: mn,mx=('1' if e.get('use')=='required' else '0'),'1'
+        else: mn,mx=e.get('minOccurs','1'),e.get('maxOccurs','1')
+        if attr and e.get('use')=='prohibited': return
+        paths['/'+ '/'.join(local)].append({'namespacePath':list(qualified),'file':locations[decl.getroottree().getroot()],'line':decl.sourceline,'minOccurs':mn,'maxOccurs':mx,'context':list(ctx),'type':decl.get('type'),'attribute':attr})
+        if not attr: content(decl,local,qualified,(),set())
+    def content(decl,path,nsp,ctx,stack):
+        t=decl.get('type')
+        if t:
+            ns,name=qname(decl,t)
+            if ns==XS[1:-1] or ('simpleType',ns,name) in symbols: return
+            walk(symbols.get(('complexType',ns,name)),path,nsp,ctx,stack)
+        else:
+            for x in decl.findall(XS+'complexType'): walk(x,path,nsp,ctx,stack)
+    def walk(el,path,nsp,ctx,stack):
+        if el is None: raise ValueError('Tipo complexo não resolvido')
+        if el in stack: raise ValueError('Ciclo de tipos/grupos: '+ '/'.join(path))
+        stack=stack|{el}
+        kind=el.tag[len(XS):]
+        if kind in ('annotation','simpleType','simpleContent'):
+            if kind=='simpleContent':
+                for ch in el:
+                    if ch.tag in (XS+'extension',XS+'restriction'):
+                        for a in ch:
+                            if a.tag in (XS+'attribute',XS+'attributeGroup',XS+'anyAttribute'): walk(a,path,nsp,ctx,stack)
+                        warnings.add('simpleContent: atributos herdados podem exigir revisão')
+            return
+        if kind in ('element','attribute'):
+            attr=kind=='attribute'; ref=el.get('ref'); decl=lookup(kind,el,ref) if ref else el
+            if not decl.get('name'): raise ValueError('Declaração sem nome')
+            record(el,decl,path,nsp,ctx,attr,bool(ref)); return
+        if kind in ('any','anyAttribute'):
+            warnings.add('Wildcard não enumerado em /'+'/'.join(path)); return
+        if kind in ('group','attributeGroup') and el.get('ref'):
+            newctx=ctx+((kind+':'+el.get('ref')+':'+el.get('minOccurs','1')+'-'+el.get('maxOccurs','1')),)
+            walk(lookup(kind,el,el.get('ref')),path,nsp,newctx,stack);return
+        if kind=='extension' and el.get('base'):
+            ns,name=qname(el,el.get('base')); base=symbols.get(('complexType',ns,name))
+            if base is not None: walk(base,path,nsp,ctx+('extension',),stack)
+        if kind=='restriction': warnings.add('Restrição de tipo complexo: revisar herança em /'+'/'.join(path))
+        if kind in ('sequence','choice','all'):
+            ctx=ctx+(kind+':'+el.get('minOccurs','1')+'-'+el.get('maxOccurs','1'),)
+        for ch in el:
+            if isinstance(ch.tag,str) and ch.tag.startswith(XS): walk(ch,path,nsp,ctx,stack)
+    nfe=symbols[('element',NS,'NFe')];record(nfe,nfe,(),(),(),glob=True)
+    return dict(paths),sorted(warnings)
+
+def project(catfile):
+    js="""const fs=require('node:fs');const {prepareNfe,resolveNfe}=require('./public/diagram-state.js');const c=JSON.parse(fs.readFileSync(process.argv[1]));console.log(JSON.stringify(resolveNfe(prepareNfe(c.nodes.map(n=>({...n,group:n.mocGroup||'MOC'})),c.metadata))));"""
+    return json.loads(subprocess.check_output(['node','-e',js,str(catfile.resolve())],cwd=ROOT))
+
+def compare(rows,paths):
+    byname=defaultdict(list);results=[];matched=set()
+    for p in paths: byname[p.rsplit('/',1)[-1]].append(p)
+    for n in rows:
+        r={k:n.get(k) for k in ('key','id','tag','order','parent','parentKey','xpath','hierarchyIssue','occur')}
+        if n.get('sequenceMarker') or n.get('controlMarker'):
+            r['status']='marcador-documental';results.append(r);continue
+        tag=('@' if n.get('kind') in ('A','ID') else '')+n['tag']; path=n.get('xpath'); candidates=byname.get(tag,[])
+        r['candidates']=candidates
+        if path and path in paths and len(paths[path])==1:
+            r['status']='caminho-correspondente'; r['xsd']=paths[path]; matched.add(path)
+            # MOC paths are unqualified; record namespaces without claiming namespace equivalence.
+            x=paths[path][0]; ctx=x['context']; m=re.fullmatch(r'\s*(\d+)\s*-\s*(\d+|n|N|unbounded)\s*',n.get('occur') or '')
+            # Local cardinality is comparable only if surrounding compositors are neutral.
+            if m and all(c in ('sequence:1-1','all:1-1') for c in ctx):
+                mx='unbounded' if m[2].lower() in ('n','unbounded') else m[2]
+                r['cardinality']='local-igual' if (m[1],mx)==(x['minOccurs'],x['maxOccurs']) else 'local-divergente'
+            else: r['cardinality']='revisao-contextual'
+        elif path in paths:
+            r['status']='caminho-ambiguo';r['xsd']=paths[path]
+        elif not path: r['status']='vinculo-moc-pendente'
+        elif candidates: r['status']='caminho-divergente'
+        else: r['status']='nao-localizado-no-pacote'
+        results.append(r)
+    return results,sorted(set(paths)-matched)
+
+def choose_monitor():
+    state=json.loads((ROOT/'public/data/xsd_monitoramento.json').read_bytes());packages=state['families']['nfe']['packages'].values()
+    # Match release and NT explicitly; do not pick the latest event or older schema.
+    candidates=[p for p in packages if re.search(r'\b010h\b',p['title'],re.I) and re.search(r'v\s*\.?\s*1\.03\b',p['title'],re.I) and '2026.008' in p['title'] and p.get('url') and allowed(p['url'])]
+    if not candidates: return None,None
+    hashes={p['hash'] for p in candidates}
+    if len(hashes)!=1: raise ValueError('Pacotes de mesma referência com hashes divergentes; selecione manualmente')
+    p=candidates[0]; h=p['hash'];
+    if not re.fullmatch('[0-9a-f]{64}',h): raise ValueError('Hash monitor inválido')
+    raw=(ROOT/'data/xsd_monitor/nfe'/(h+'.zip')).read_bytes()
+    if analyze(raw)['hash']!=h: raise ValueError('Hash estrutural do pacote não coincide com monitor')
+    return raw,p
+
+def review_queue(rows, results=None, paths=None):
+    """Preserve each warned MOC row by key; candidates are evidence, never corrections."""
+    results_by_key={r['key']:r for r in (results or [])}
+    queue=[]
+    for row in rows:
+        if not row.get('hierarchyIssue'): continue
+        r=results_by_key.get(row['key'],{})
+        candidates=[{'path':p,'declarations':(paths or {}).get(p,[])} for p in r.get('candidates',[])]
+        queue.append({**{k:row.get(k) for k in ('key','id','tag','order','parent','xpath','hierarchyIssue')},
+                      'status':r.get('status','aguardando-pacote'), 'candidates':candidates})
+    return queue
+
+def monitor_diagnostic():
+    try:
+        state=json.loads((ROOT/'public/data/xsd_monitoramento.json').read_bytes())['families']['nfe']
+        return {'lastCheckAt':state.get('lastCheckAt'),'status':state.get('status'),'publications':len(state.get('publications',[])),
+                'directLinks':state.get('directLinks',0),'storedPackages':len(state.get('packages',{})),
+                'errors':state.get('errors',[])}
+    except (OSError,ValueError,KeyError,TypeError): return {'status':'indisponivel'}
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--zip',type=Path);p.add_argument('--entry');p.add_argument('--catalog',type=Path,default=ROOT/'public/data/catalogo_atual.json');p.add_argument('--output',type=Path,default=ROOT/'public/data/auditoria_xsd_nfe.json');a=p.parse_args()
+    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.35','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
+    report['monitor']=monitor_diagnostic()
+    report['reviewQueue']=review_queue(rows)
+    code=3
+    try:
+        manual=a.zip or (ROOT/'data/xsd_manual/nfe/010h_v1.03.zip' if (ROOT/'data/xsd_manual/nfe/010h_v1.03.zip').is_file() else None)
+        if manual and manual.stat().st_size>MAX: raise ValueError('ZIP manual acima do limite')
+        if report['catalogReference']!='NT 2026.008 v.1.01':
+            raise ValueError('Referência MOC diferente da versão alvo; revisar compatibilidade do pacote antes da auditoria.')
+        else:
+            raw,meta=(manual.read_bytes(),{'title':manual.name,'source':'arquivo fornecido manualmente; procedência não certificada'}) if manual else choose_monitor()
+        if raw is None: report['message']='Nenhum pacote compatível foi lido pelo monitor. Importar o ZIP oficial sem extrair.'
+        else:
+            report['package']={'title':meta['title'],'source':meta.get('url') or meta.get('source'),'sha256':hashlib.sha256(raw).hexdigest(),'provenance':'manual' if manual else 'monitor oficial'}
+            entry,docs=load(raw,a.entry);paths,warnings=inventory(docs);results,extra=compare(rows,paths)
+            report.update(status='comparacao-executada',entry=entry,files=sorted(docs),schemaCompiled=True,counts=dict(Counter(r['status'] for r in results)),cardinalityCounts=dict(Counter(r['cardinality'] for r in results if 'cardinality' in r)),pathsCount=len(paths),warnings=warnings,results=results,xsdPathsWithoutMocMatch=extra,message='Comparação estrutural por caminho; não certifica todas as regras fiscais, vigência, tipos, escolhas ou cardinalidades efetivas. Nenhuma correção automática.')
+            report['reviewQueue']=review_queue(rows,results,paths)
+            code=0
+    except Exception as e: report.update(status='falha',message=str(e)[:1000]);code=2
+    atomic_json(a.output,report);print(report['status'],report.get('counts',{}),report.get('message'));return code
+if __name__=='__main__': raise SystemExit(main())

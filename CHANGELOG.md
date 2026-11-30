@@ -1,3 +1,14 @@
+## V2.3.35-beta.1 — 30/11/2026
+- Integração da auditoria V2.3.34 sobre o snapshot atualizado enviado pelo usuário.
+- Fila de revisão dos vínculos pendentes com evidência de arquivo e linha do XSD quando disponível.
+- Ação independente Auditar XSD NF-e: importação manual do ZIP e diagnóstico sem recolher todos os manuais.
+- Diagnóstico do monitor e bloqueio de referência MOC incompatível.
+
+## V2.3.34-beta.1 — 30/11/2026
+- Auditoria MOC × XSD NF-e 4.00, sem modificar vínculos automaticamente.
+- Relatório por caminho, namespace, declaração e cardinalidade local; integração à rotina de monitoramento.
+- Pacote oficial ainda indisponível na base local; sem certificação XSD.
+
 ## V2.3.33-beta.1 — 30/11/2026
 - Resolução contextual de IDs repetidos da NF-e por chave única do pai; grafo compartilhado na seleção, diagrama, árvore, MOC e impressão.
 - Recuperação pontual de 22 linhas do MOC NT 2026.008 v.1.01 e exclusão de quatro duplicações na projeção; catálogos brutos preservados.

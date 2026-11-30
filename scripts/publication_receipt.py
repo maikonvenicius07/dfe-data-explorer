@@ -30,6 +30,7 @@ def make(public, version, commit):
     if monitor.get('schemaVersion') != 1 or set(monitor.get('documents',{})) != set(DOCS):
         raise ValueError('Monitoramento não contém os 14 catálogos esperados')
     paths = list(ASSETS)
+    if (public/'data/auditoria_xsd_nfe.json').is_file(): paths.append('data/auditoria_xsd_nfe.json')
     docs = {}
     for doc in DOCS:
         rel = 'data/catalogo_atual.json' if doc == 'nfe' else f'data/{doc}/catalogo_atual.json'
