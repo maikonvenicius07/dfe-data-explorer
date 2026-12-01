@@ -52,3 +52,6 @@ jobs:
       - run: python -m pytest -q tests/test_xsd_choices_v2342.py
 
       - run: node tests/test_tax_audit_v2343.js
+
+      - run: python -m pytest -q tests/test_version_history_v2344.py
+      - run: node tests/test_version_lifecycle_v2344.js
