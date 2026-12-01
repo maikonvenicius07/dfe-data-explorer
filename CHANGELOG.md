@@ -1,3 +1,7 @@
+## V2.3.44.1-beta.1 — 01/12/2026
+- Correção visual pontual: largura da coluna Campo baseada nos nomes e profundidade, recuos compactos, trilhos mais finos, nomes sem divisão de caracteres em tela, prévia e PDF vetorial.
+- Seleção, relações e catálogos preservados. V2.3.45 permanece reservada à auditoria final.
+
 ## V2.3.44-beta.1 — 01/12/2026
 - Classificação documental de ciclo de vida e comparação auditável entre snapshots, com hashes, pesquisa, filtros e exportação JSON.
 - Rastreia W06d.1 nos dois snapshots e registra datas documentais da regra sem inferir vigência fiscal.

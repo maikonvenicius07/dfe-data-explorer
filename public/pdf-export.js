@@ -17,7 +17,7 @@ function createPDF(root,opts={}){
  function line(x1,t1,x2,t2,color='#b5cad3',sw=.7){ops.push(`q ${rgb(color)} RG ${num(sw)} w ${num(x1)} ${num(H-t1)} m ${num(x2)} ${num(H-t2)} l S Q`);}
  function measure(t,fs,bold=false){cv.font=`${bold?'bold ':''}${fs*96/72}px Arial`;return cv.measureText(t).width*72/96;}
  function wrap(t,width,fs,bold=false){const a=[];let cur='';for(let w of normalized(t).split(' ')){if(cur&&measure(cur+' '+w,fs,bold)>width){a.push(cur);cur='';}while(w.length>1&&measure(w,fs,bold)>width){let n=1;while(n<w.length&&measure(w.slice(0,n+1),fs,bold)<=width)n++;a.push(w.slice(0,n));w=w.slice(n);}if(w)cur+=(cur?' ':'')+w;}if(cur)a.push(cur);return a.length?a:[''];}
- function finish(){if(!ops.length)return;line(M,H-M-9,W-M,H-M-9);text('DF-e Data Explorer · V2.3.44',M,H-M+2,7,false,'#526779');text('Página '+(pages.length+1),W-M-45,H-M+2,7,false,'#526779');pages.push(ops.join('\n'));ops=[];y=M;}
+ function finish(){if(!ops.length)return;line(M,H-M-9,W-M,H-M-9);text('DF-e Data Explorer · V2.3.44.1',M,H-M+2,7,false,'#526779');text('Página '+(pages.length+1),W-M-45,H-M+2,7,false,'#526779');pages.push(ops.join('\n'));ops=[];y=M;}
  function need(h){if(y+h>B&&ops.length)finish();}
  function paragraph(t,fs=F,bold=false,color='#17384f',indent=0){const a=wrap(t,U-indent,fs,bold);for(const l of a){need(fs+4);y+=fs+(compact?0:2);text(l,M+indent,y,fs,bold,color);y+=compact?1:2;}y+=compact?2:4;}
  function heading(t,fs=F+4){need(fs*2+12);paragraph(t,fs,true);line(M,y,W-M,y,'#286080',.9);y+=6;}
@@ -31,7 +31,7 @@ function createPDF(root,opts={}){
  const kind=r=>hierarchical?r.dataset.kind||'element':'element';
  const indent=r=>hierarchical&&fieldIndex>=0?(Number(r.dataset.depth)||0)*step:0;
  const cells=(r,head=false)=>hs.map((_,i)=>{const c=r.children[i],isField=i===fieldIndex&&!head,off=isField?indent(r)+8:0;
- if(isField){const tag=c?.querySelector('.print-field-tag')?.textContent||'',ctx=c?.querySelector('.print-field-context')?.textContent||'',label=c?.querySelector('.print-branch-label')?.textContent||'',width=Math.max(8,widths[i]-7-off);return [...wrap(tag,width,fs,kind(r)==='structural').map(t=>({t,b:kind(r)==='structural'})),...(label?wrap(label,width,fs-1,true).map(t=>({t,b:true,label:true})):[]),...(ctx?wrap(ctx,width,fs-1,false).map(t=>({t,b:false,context:true})):[])];}
+ if(isField){const tagEl=c?.querySelector('.print-field-tag'),tag=tagEl?.textContent||'',ctx=c?.querySelector('.print-field-context')?.textContent||'',label=c?.querySelector('.print-branch-label')?.textContent||'',width=Math.max(8,widths[i]-7-off);const bold=kind(r)==='structural',tagFont=Math.min(fs,Number(tagEl?.dataset.tagFont)||fs,fs*width/Math.max(1,measure(tag,fs,bold)));return [{t:tag,b:bold,tagFont},...(label?wrap(label,width,fs-1,true).map(t=>({t,b:true,label:true})):[]),...(ctx?wrap(ctx,width,fs-1,false).map(t=>({t,b:false,context:true})):[])];}
  return wrap(c?.textContent||'',Math.max(8,widths[i]-2*cellPad(i)),fs,head).map(t=>({t,b:head}));});
  function draw(r,a,start,count,head,index){const hh=count*lh+pad;let x=M;const structural=kind(r)==='structural',depth=Number(r.dataset.depth)||0,attr=kind(r)==='attribute';
  const fills=mono?['#dedede','#dddddd','#e8e8e8','#f0f0f0']:['#c5dce8','#c9e3d2','#d5e9db','#e3efdf'];
@@ -39,13 +39,13 @@ function createPDF(root,opts={}){
  rect(x,y,widths[i],hh,fill,'#d1dce3',.35);
  if(structural&&!head&&start===0)line(x,y,x+widths[i],y,mono?'#666666':'#67968a',1.2);
  if(isField){const ink=mono?'#333333':'#316c76',lane=l=>x+3.5+4+(l-1)*step,mid=y+fs*.55+topPad;
-  for(const l of (r.dataset.rails||'').split(',').filter(Boolean).map(Number))line(lane(l),y,lane(l),y+hh,ink,1.65);
-  if(depth>0){line(lane(depth),y,lane(depth),r.dataset.tail==='true'||start+count<a[i].length?y+hh:mid,ink,1.65);if(start===0)line(lane(depth),mid,lane(depth)+step+1,mid,ink,1.65);}
-  if(r.dataset.child==='true')line(lane(depth+1),mid,lane(depth+1),y+hh,ink,1.65);
+  for(const l of (r.dataset.rails||'').split(',').filter(Boolean).map(Number))line(lane(l),y,lane(l),y+hh,ink,.85);
+  if(depth>0){line(lane(depth),y,lane(depth),r.dataset.tail==='true'||start+count<a[i].length?y+hh:mid,ink,.85);if(start===0)line(lane(depth),mid,lane(depth)+step+1,mid,ink,.85);}
+  if(r.dataset.child==='true')line(lane(depth+1),mid,lane(depth+1),y+hh,ink,.85);
   const ends=(r.dataset.ends||'').split(',').filter(Boolean).map(Number);if(ends.length&&start+count>=Math.max(...a.map(c=>c.length)))line(lane(Math.min(...ends)),y+hh-1,x+widths[i],y+hh-1,mono?'#666666':'#67968a',1);
  }
  const visible=a[i].slice(start,start+count),offset=0;
- for(let j=0;j<visible.length;j++){const l=visible[j];text(l.t,x+cellPad(i)+off,y+fs+topPad+j*lh+offset,l.context||l.label?(compact?Math.max(7,fs-1):fs-1):fs,l.b,head?'#ffffff':l.context?'#576b76':l.label?'#365e54':'#17384f');}x+=widths[i];}y+=hh;}
+ for(let j=0;j<visible.length;j++){const l=visible[j];text(l.t,x+cellPad(i)+off,y+fs+topPad+j*lh+offset,l.tagFont|| (l.context||l.label?(compact?Math.max(7,fs-1):fs-1):fs),l.b,head?'#ffffff':l.context?'#576b76':l.label?'#365e54':'#17384f');}x+=widths[i];}y+=hh;}
  const ha=cells(hr,true),hn=Math.max(...ha.map(a=>a.length)),headerH=hn*lh+pad;
  const groupLines=groupTitle?wrap(groupTitle+' (continuação)',U-14,fs+1,true):[],groupH=groupLines.length?(groupLines.length*(fs+4)+8):0;
  function drawHeader(continued=false,firstRow=null){if(groupTitle){const a=wrap(groupTitle+(continued?' (continuação)':''),U-14,fs+1,true),h=a.length*(fs+(compact?2:4))+(compact?4:8);rect(M,y,U,h,mono?'#eeeeee':'#e2f2e8');rect(M,y,3,h,mono?'#444444':'#b58e42');a.forEach((l,j)=>text(l,M+8,y+fs+(compact?2:5)+j*(fs+(compact?2:4)),fs+1,true));y+=h+3;}if(continued&&firstRow?.dataset.path){const a=wrap('Caminho na continuação: '+firstRow.dataset.path,U-12,Math.max(7,fs-1));for(const l of a){text(l,M+5,y+fs,Math.max(7,fs-1),false,'#576b76');y+=fs+3;}y+=3;}draw(hr,ha,0,hn,true,0);}
@@ -66,5 +66,5 @@ function createPDF(root,opts={}){
  visit(root);finish();if(opts.measureOnly)return pages.length;if(!pages.length)throw new Error('Nenhum conteúdo para gerar PDF.');
  const objects=['','<< /Type /Catalog /Pages 2 0 R >>','', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>','<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];const refs=[];for(const stream of pages){const id=objects.length;refs.push(id+' 0 R');objects.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${num(W)} ${num(H)}] /Rotate 0 /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${id+1} 0 R >>`,`<< /Length ${stream.length} >>\nstream\n${stream}\nendstream`);}objects[2]=`<< /Type /Pages /Count ${refs.length} /Kids [${refs.join(' ')}] >>`;let pdf='%PDF-1.4\n',offsets=[0];for(let i=1;i<objects.length;i++){offsets.push(pdf.length);pdf+=`${i} 0 obj\n${objects[i]}\nendobj\n`;}const xref=pdf.length;pdf+=`xref\n0 ${objects.length}\n0000000000 65535 f \n${offsets.slice(1).map(n=>String(n).padStart(10,'0')+' 00000 n \n').join('')}trailer\n<< /Size ${objects.length} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`;return new Blob([pdf],{type:'application/pdf'});
 }
-global.DfePdfExport={createPDF,version:'2.3.44'};
+global.DfePdfExport={createPDF,version:'2.3.44.1'};
 })(globalThis);

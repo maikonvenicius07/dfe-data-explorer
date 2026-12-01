@@ -394,3 +394,26 @@ body:not(.integrated-print-mode) .integrated-sections{display:none!important}
 
 /* Campos sem filhos não são comandos de expansão. */
 .tree-leaf{display:inline-grid;place-items:center;cursor:default}
+
+/* V2.3.44.1 — compact hierarchy, immutable tag names and measured print width. */
+#mocTables .moc-table{min-width:1180px;table-layout:auto}
+#mocTables .moc-table th,#mocTables .moc-table td{padding:5px 6px;line-height:1.35}
+#mocTables .moc-table :is(th,td):is(:nth-child(1),:nth-child(2),:nth-child(5),:nth-child(6),:nth-child(7),:nth-child(8),:nth-child(9)){width:1%;white-space:nowrap;word-break:normal;overflow-wrap:normal}
+#mocTables .moc-table td:nth-child(4){min-width:200px;width:25%}
+#mocTables .moc-table td:nth-child(10){min-width:260px;width:31%}
+#mocTables .moc-table td:nth-child(3){white-space:nowrap;word-break:normal;overflow-wrap:normal;max-width:none}
+#mocTables .moc-screen-hierarchy td:nth-child(3){min-width:var(--moc-field-min,260px);width:var(--moc-field-min,260px);position:relative;vertical-align:top;padding:0 6px;--print-step:var(--moc-screen-step,7px);--tree-ink:#7399a7;--branch-anchor:16px}
+#mocTables .moc-screen-hierarchy .moc-field-cell{position:relative;padding:4px 0 4px calc(var(--depth)*var(--moc-screen-step,7px) + 7px);border-left:0;min-width:0;--print-step:var(--moc-screen-step,7px);--tree-ink:#7399a7;--branch-anchor:16px}
+#mocTables .moc-screen-hierarchy .moc-field-main{position:relative;z-index:1;gap:4px;min-height:22px;white-space:normal}
+#mocTables .moc-field-tag{white-space:nowrap;word-break:normal;overflow-wrap:normal;flex-shrink:0}
+#mocTables .moc-screen-hierarchy .print-branch-lines{inset:0;z-index:0}
+#mocTables .moc-screen-hierarchy .print-branch-lines i{left:calc(1px + (var(--lane) - 1)*var(--moc-screen-step,7px));border-left-width:1px}
+#mocTables .moc-screen-hierarchy .print-branch-lines .print-elbow{width:calc(var(--moc-screen-step,7px) + 1px);border-bottom-width:1px}
+#mocTables .moc-screen-hierarchy .print-branch-lines .print-tee::after{border-top-width:1px}
+#mocTables .moc-screen-hierarchy .print-branch-lines .print-block-end{display:none}
+#mocTables .moc-screen-hierarchy .moc-hierarchy-warning,#mocTables .moc-screen-hierarchy .moc-technical{white-space:normal;overflow-wrap:anywhere}
+.integrated-document .print-hierarchy-table .print-field-tag{display:block;white-space:nowrap;word-break:normal;overflow-wrap:normal}
+.integrated-document .print-hierarchy-table .print-branch-lines i{border-left-width:.85pt}
+.integrated-document .print-hierarchy-table .print-branch-lines .print-elbow{border-bottom-width:.85pt}
+.integrated-document .print-hierarchy-table .print-branch-lines .print-tee::after{border-top-width:.85pt}
+.integrated-document .print-hierarchy-table .print-branch-lines .print-block-end{border-left:0}
