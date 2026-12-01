@@ -51,12 +51,18 @@ jobs:
           cp "$RUNNER_TEMP/auditoria_xsd_nfe.json" public/data/auditoria_xsd_nfe.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add public/data/auditoria_xsd_nfe.json
+          python scripts/prepare_release.py
+          git add public/data/auditoria_xsd_nfe.json public/index.html public/EXPLORADOR_OFFLINE_COMPLETO.html
           if ! git diff --cached --quiet; then
             git commit -m 'dados: auditoria estrutural XSD NF-e'
             # Sem rebase: se main mudou durante a análise, refazer a auditoria.
             git push origin HEAD:main
           fi
+      - name: Solicitar validação do diagnóstico
+        if: steps.audit.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validar.yml --ref main
       - name: Solicitar publicação
         if: steps.audit.outcome == 'success'
         env:
