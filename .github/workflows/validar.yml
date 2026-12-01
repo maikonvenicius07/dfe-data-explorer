@@ -45,3 +45,4 @@ jobs:
       - run: node tests/test_sanitation_v2338.js
       - run: python -m pytest -q tests/test_sanitation_v2338.py
       - run: python -m pytest -q tests/test_nfe_xsd_coverage_v2339.py
+      - run: node tests/test_hierarchy_complement_v2340.js
