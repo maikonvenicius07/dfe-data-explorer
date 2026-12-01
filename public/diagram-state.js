@@ -91,6 +91,23 @@ function physicalProjection(rows){
    physicalStatus:onlyDoc?'somente-documental':!usable?'sem-caminho-resolvido':uncertain?'candidato-pendente':'indicativo-moc',xsdValidated:false};
  });
 }
+// V2.3.42 — MOC occurrences are local documentary bounds, not instance constraints.
+function parseOccurrence(raw){
+ const m=String(raw??'').match(/^\s*(\d+)\s*[-–]\s*(\d+|n|unbounded)\s*$/i);if(!m)return null;
+ const min=Number(m[1]),max=/^\d+$/.test(m[2])?Number(m[2]):'unbounded';
+ return Number.isSafeInteger(min)&&(max==='unbounded'||Number.isSafeInteger(max)&&max>=min)?{min,max}:null;
+}
+function cardinalityProjection(rows){
+ const map=new Map(rows.map(n=>[n.key,n])),buckets=new Map();
+ const alt=n=>['CG','CE'].includes(n.kind),bound=n=>parseOccurrence(n.occur);
+ for(const n of rows)if(alt(n)&&map.has(n.parentKey)){const a=buckets.get(n.parentKey)||[];a.push(n.key);buckets.set(n.parentKey,a);}
+ return rows.map(n=>{const chain=[],seen=new Set([n.key]);let q=map.get(n.parentKey);while(q&&!seen.has(q.key)){seen.add(q.key);chain.push(q);q=map.get(q.parentKey);}
+  const local=bound(n),choiceAncestors=chain.filter(alt).map(x=>x.key),optionalAncestors=chain.filter(x=>bound(x)?.min===0).map(x=>x.key),repeatingAncestors=chain.filter(x=>{const b=bound(x);return b&&(b.max==='unbounded'||b.max>1)}).map(x=>x.key),sequenceAncestors=chain.filter(x=>x.sequenceMarker||isSequence(x)).map(x=>x.key);
+  const category=alt(n)?n.kind:null,onlyDoc=n.controlMarker||n.kind==='RC';
+  const interpretation=onlyDoc?'controle-documental':!local?'ocorrencia-indeterminada':category||choiceAncestors.length?'condicional-alternativa':optionalAncestors.length?'condicional-ancestral':local.min===0?'opcional-local':'obrigatorio-local';
+  return {key:n.key,documentaryParentKey:n.parentKey||null,kind:n.kind,occurrence:n.occur??null,local,category,interpretation,choiceAncestors,optionalAncestors,repeatingAncestors,sequenceAncestors,variantCode:n.variantCode||null,relatedAlternativeKeys:category?(buckets.get(n.parentKey)||[]).filter(k=>k!==n.key):[],familyStatus:category?'candidatos-mesmo-pai-nao-confirmados':null,xsdValidated:false};
+ });
+}
 // V2.3.38: documentary classification is separate from source records and selection.
 function projectNfe(rows,metadata){
  const all=resolveNfe(prepareNfe(complementVA(rows,metadata),metadata));
@@ -117,7 +134,7 @@ function projectNfe(rows,metadata){
  }
  const archived=all.filter(n=>n.historicalReason),active=all.filter(n=>!n.historicalReason);
  const physical=physicalProjection(active);
- return {active,archived,all,physical};
+ return {active,archived,all,physical,cardinalities:cardinalityProjection(active)};
 }
 class DiagramState{
  constructor(nodes){this.reset(nodes)}
@@ -131,5 +148,5 @@ class DiagramState{
  branchRoots(group,focus){if(focus&&this.map.has(focus))return [focus];if(group==='__ALL__'){const r=this.nodes.filter(n=>n.id==='ROOT');return this.nodes.some(n=>n.sourceSection)?this.nodes.filter(n=>!this.parent.has(n.key)).map(n=>n.key):r.length?r.map(n=>n.key):this.nodes.filter(n=>!this.parent.has(n.key)).map(n=>n.key)}const scoped=this.nodes.filter(n=>n.group===group),set=new Set(scoped.map(n=>n.key));return scoped.filter(n=>!set.has(this.parent.get(n.key))).map(n=>n.key)}
  visible(group,focus,all=false){const items=[],seen=new Set(),roots=this.branchRoots(group,focus),stack=roots.map(key=>({key,d:0})).reverse();while(stack.length){const {key,d}=stack.pop();if(seen.has(key))continue;seen.add(key);const n=this.map.get(key);if(!n)continue;if(group!=='__ALL__'&&n.group!==group)continue;items.push({n,d});if(all||this.open.has(key)){const kids=this.children.get(key)||[];for(let i=kids.length-1;i>=0;i--)stack.push({key:kids[i],d:d+1})}}return items}
 }
-return {DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe,physicalProjection};
+return {DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe,physicalProjection,parseOccurrence,cardinalityProjection};
 });

@@ -186,3 +186,7 @@ O grupo VA foi complementado pela NT 2021.004 v.1.31, seção 3.4, somente quand
 
 ## V2.3.41 — MOC × XML indicativo
 Em Diagrama XML > Opções avançadas > Comparar hierarquia MOC × XML (indicativa), consulte os pais e níveis das duas estruturas, pesquise ou filtre categorias e exporte o JSON. A ficha técnica e as colunas opcionais do dicionário também mostram essas informações. N0, N1… do diagrama e MOC continuam documentais. Atributos têm nível do proprietário; sequências e controles não possuem caminho físico. A consulta não altera o grafo de navegação, seleção, expansão nem impressão. Nenhum caminho candidato constitui confirmação XSD.
+
+
+### V2.3.42 — Cardinalidades e alternativas CG/CE
+Em Diagrama XML > Opções avançadas > Cardinalidades e alternativas CG/CE (MOC), consulte ocorrências locais, ancestrais opcionais/repetitivos, candidatos CG/CE e baixe JSON. Os candidatos não representam famílias XSD confirmadas; seleção documental permanece livre. O auditor registra compositores e ramos do pacote XSD quando disponível. Execute `node tests/test_cardinalities_v2342.js`, `python -m pytest -q tests/test_xsd_choices_v2342.py` e `python tests/test_browser_cardinalities_v2342.py`.

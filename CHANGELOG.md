@@ -1,3 +1,8 @@
+## V2.3.42-beta.1 — 01/12/2026
+- Consulta de cardinalidades documentais e alternativas CG/CE, independente da seleção.
+- Identificação de contexto opcional, repetitivo e alternativo; evidências de compositores no auditor XSD.
+- Preserva impressão estrita; famílias e cardinalidades efetivas pendentes de XSD oficial.
+
 ## V2.3.41-beta.1 — 01/12/2026
 - Projeção XML indicativa independente da árvore documental MOC, sem transformar sequências e controles em tags.
 - Consulta comparativa, ficha técnica, colunas opcionais no dicionário e exportação JSON; seleção estrita e grafo documental preservados.

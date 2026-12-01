@@ -72,7 +72,7 @@ def inventory(docs):
     def namespace(e,global_decl=False,attr=False):
         root=e.getroottree().getroot(); form=e.get('form',root.get('attributeFormDefault' if attr else 'elementFormDefault','unqualified'))
         return root.get('targetNamespace','') if global_decl or form=='qualified' else ''
-    def record(e,decl,path,ns_chain,ctx,attr=False,glob=False):
+    def record(e,decl,path,ns_chain,ctx,attr=False,glob=False,particles=()):
         nonlocal budget
         budget+=1
         if budget>30000 or len(path)>70: raise ValueError('Limite de expansão estrutural excedido')
@@ -81,7 +81,7 @@ def inventory(docs):
         if attr: mn,mx=('1' if e.get('use')=='required' else '0'),'1'
         else: mn,mx=e.get('minOccurs','1'),e.get('maxOccurs','1')
         if attr and e.get('use')=='prohibited': return
-        paths['/'+ '/'.join(local)].append({'namespacePath':list(qualified),'file':locations[decl.getroottree().getroot()],'line':decl.sourceline,'minOccurs':mn,'maxOccurs':mx,'context':list(ctx),'type':decl.get('type'),'attribute':attr})
+        paths['/'+ '/'.join(local)].append({'namespacePath':list(qualified),'file':locations[decl.getroottree().getroot()],'line':decl.sourceline,'minOccurs':mn,'maxOccurs':mx,'context':list(ctx),'particles':list(particles),'type':decl.get('type'),'attribute':attr})
         if not attr: content(decl,local,qualified,(),set())
     def content(decl,path,nsp,ctx,stack):
         t=decl.get('type')
@@ -91,7 +91,7 @@ def inventory(docs):
             walk(symbols.get(('complexType',ns,name)),path,nsp,ctx,stack)
         else:
             for x in decl.findall(XS+'complexType'): walk(x,path,nsp,ctx,stack)
-    def walk(el,path,nsp,ctx,stack):
+    def walk(el,path,nsp,ctx,stack,particles=()):
         if el is None: raise ValueError('Tipo complexo não resolvido')
         if el in stack: raise ValueError('Ciclo de tipos/grupos: '+ '/'.join(path))
         stack=stack|{el}
@@ -101,26 +101,31 @@ def inventory(docs):
                 for ch in el:
                     if ch.tag in (XS+'extension',XS+'restriction'):
                         for a in ch:
-                            if a.tag in (XS+'attribute',XS+'attributeGroup',XS+'anyAttribute'): walk(a,path,nsp,ctx,stack)
+                            if a.tag in (XS+'attribute',XS+'attributeGroup',XS+'anyAttribute'): walk(a,path,nsp,ctx,stack,particles)
                         warnings.add('simpleContent: atributos herdados podem exigir revisão')
             return
         if kind in ('element','attribute'):
             attr=kind=='attribute'; ref=el.get('ref'); decl=lookup(kind,el,ref) if ref else el
             if not decl.get('name'): raise ValueError('Declaração sem nome')
-            record(el,decl,path,nsp,ctx,attr,bool(ref)); return
+            record(el,decl,path,nsp,ctx,attr,bool(ref),particles); return
         if kind in ('any','anyAttribute'):
             warnings.add('Wildcard não enumerado em /'+'/'.join(path)); return
         if kind in ('group','attributeGroup') and el.get('ref'):
             newctx=ctx+((kind+':'+el.get('ref')+':'+el.get('minOccurs','1')+'-'+el.get('maxOccurs','1')),)
-            walk(lookup(kind,el,el.get('ref')),path,nsp,newctx,stack);return
+            site={'kind':kind,'file':locations[el.getroottree().getroot()],'line':el.sourceline,'declaration':el.getroottree().getpath(el),'minOccurs':el.get('minOccurs','1'),'maxOccurs':el.get('maxOccurs','1')}
+            walk(lookup(kind,el,el.get('ref')),path,nsp,newctx,stack,particles+(site,));return
         if kind=='extension' and el.get('base'):
             ns,name=qname(el,el.get('base')); base=symbols.get(('complexType',ns,name))
-            if base is not None: walk(base,path,nsp,ctx+('extension',),stack)
+            if base is not None: walk(base,path,nsp,ctx+('extension',),stack,particles)
         if kind=='restriction': warnings.add('Restrição de tipo complexo: revisar herança em /'+'/'.join(path))
         if kind in ('sequence','choice','all'):
             ctx=ctx+(kind+':'+el.get('minOccurs','1')+'-'+el.get('maxOccurs','1'),)
-        for ch in el:
-            if isinstance(ch.tag,str) and ch.tag.startswith(XS): walk(ch,path,nsp,ctx,stack)
+        for i,ch in enumerate(el):
+            if not isinstance(ch.tag,str) or not ch.tag.startswith(XS): continue
+            ancestry=particles
+            if kind in ('sequence','choice','all'):
+                ancestry=particles+({'kind':kind,'file':locations[el.getroottree().getroot()],'line':el.sourceline,'declaration':el.getroottree().getpath(el),'minOccurs':el.get('minOccurs','1'),'maxOccurs':el.get('maxOccurs','1'),'branch':i},)
+            walk(ch,path,nsp,ctx,stack,ancestry)
     nfe=symbols[('element',NS,'NFe')];record(nfe,nfe,(),(),(),glob=True)
     return dict(paths),sorted(warnings)
 
@@ -143,9 +148,9 @@ def compare(rows,paths):
         if path and path in paths and len(paths[path])==1:
             r['status']='caminho-correspondente'; r['xsd']=paths[path]; matched.add(path)
             # MOC paths are unqualified; record namespaces without claiming namespace equivalence.
-            x=paths[path][0]; ctx=x['context']; m=re.fullmatch(r'\s*(\d+)\s*-\s*(\d+|n|N|unbounded)\s*',n.get('occur') or '')
+            x=paths[path][0]; ctx=x['context']; r['choiceEvidence']=[p for p in x.get('particles',[]) if p['kind']=='choice']; m=re.fullmatch(r'\s*(\d+)\s*-\s*(\d+|n|N|unbounded)\s*',n.get('occur') or '')
             # Local cardinality is comparable only if surrounding compositors are neutral.
-            if m and all(c in ('sequence:1-1','all:1-1') for c in ctx):
+            if m and n.get('kind') not in ('CG','CE') and all(c in ('sequence:1-1','all:1-1') for c in ctx):
                 mx='unbounded' if m[2].lower() in ('n','unbounded') else m[2]
                 r['cardinality']='local-igual' if (m[1],mx)==(x['minOccurs'],x['maxOccurs']) else 'local-divergente'
             else: r['cardinality']='revisao-contextual'
@@ -214,7 +219,7 @@ def monitor_diagnostic():
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--zip',type=Path);p.add_argument('--entry');p.add_argument('--catalog',type=Path,default=ROOT/'public/data/catalogo_atual.json');p.add_argument('--output',type=Path,default=ROOT/'public/data/auditoria_xsd_nfe.json');a=p.parse_args()
-    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.41','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
+    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.42','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
     report['monitor']=monitor_diagnostic()
     report['reviewQueue']=review_queue(rows)
     report['results']=waiting_rows(rows)
