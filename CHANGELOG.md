@@ -1,3 +1,9 @@
+## V2.3.37-beta.1 — 01/12/2026
+- Etapas Diagrama XML, Leiaute do MOC e Impressão agora são botões de navegação acessíveis.
+- Projeção da seleção no MOC sem expansão automática; acesso à impressão inclusive sem seleção, com orientação.
+- Preservação da seleção, grafo, documento e opções de impressão durante a navegação.
+- Explorador hierárquico: o ponto dos campos sem filhos deixou de ser botão de expansão.
+
 ## V2.3.36-beta.1 — 30/11/2026
 - Níveis hierárquicos compactos N0, N1, N2… nas visualizações e impressão.
 - Mantidos os alertas de sequência documental, contexto e vínculo pendente; auditor XSD V2.3.35 inalterado.
