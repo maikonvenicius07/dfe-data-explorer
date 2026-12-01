@@ -1,0 +1,136 @@
+{
+  "id": "976653b438edc83323ea6f02",
+  "date": "2026-12-01T17:04:21+00:00",
+  "kind": "comparacao-candidata",
+  "title": "Schemas XML NFAg - Pacote de Liberação 1.00b (ZIP) - Publicado em 28/10/2025",
+  "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D",
+  "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=LSY279HSNG8=",
+  "beforeHash": "25f3a593eb462c41d2d875df450a86d74dd20ca7eba5e311fc80a28f01b967c0",
+  "afterHash": "3e7acdb1676873f38dbead2918230c3adccf3bb2f1e404551a0ecf13efd5de84",
+  "changeCount": 7,
+  "changes": [
+    {
+      "file": "PL_NFAg_1.00b/nfagTiposBasico_v1.00.xsd",
+      "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+      "status": "alterado",
+      "before": {
+        "attributes": {
+          "base": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        "children": [
+          "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}whiteSpace[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}pattern[((HTTPS?|https?)://.*\\?chNFAg=[0-9]{6}[A-Z0-9]{12}[0-9]{26}&tpAmb=[1-2](&sign=[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})?)]#1"
+        ],
+        "kind": "{http://www.w3.org/2001/XMLSchema}restriction"
+      },
+      "after": {
+        "kind": "{http://www.w3.org/2001/XMLSchema}restriction",
+        "attributes": {
+          "base": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        "children": [
+          "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}whiteSpace[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}pattern[((HTTPS?|https?)://.*\\?chNFAg=[0-9]{6}[A-Z0-9]{12}[0-9]{26}&tpAmb=[1-2](&sign=[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})?) ]#1"
+        ]
+      }
+    },
+    {
+      "file": "PL_NFAg_1.00b/nfagTiposBasico_v1.00.xsd",
+      "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}pattern[((HTTPS?|https?)://.*\\?chNFAg=[0-9]{6}[A-Z0-9]{12}[0-9]{26}&tpAmb=[1-2](&sign=[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})?) ]#1",
+      "status": "incluído",
+      "before": null,
+      "after": {
+        "kind": "{http://www.w3.org/2001/XMLSchema}pattern",
+        "attributes": {
+          "value": "((HTTPS?|https?)://.*\\?chNFAg=[0-9]{6}[A-Z0-9]{12}[0-9]{26}&tpAmb=[1-2](&sign=[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})?) "
+        }
+      }
+    },
+    {
+      "file": "PL_NFAg_1.00b/nfagTiposBasico_v1.00.xsd",
+      "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAgSupl]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[qrCodNFAg]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}pattern[((HTTPS?|https?)://.*\\?chNFAg=[0-9]{6}[A-Z0-9]{12}[0-9]{26}&tpAmb=[1-2](&sign=[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})?)]#1",
+      "status": "excluído",
+      "before": {
+        "attributes": {
+          "value": "((HTTPS?|https?)://.*\\?chNFAg=[0-9]{6}[A-Z0-9]{12}[0-9]{26}&tpAmb=[1-2](&sign=[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})?)"
+        },
+        "kind": "{http://www.w3.org/2001/XMLSchema}pattern"
+      },
+      "after": null
+    },
+    {
+      "file": "PL_NFAg_1.00b/nfagTiposBasico_v1.00.xsd",
+      "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TNFAg]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFAg]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ide]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[finNFAg]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2",
+      "status": "alterado",
+      "before": {
+        "attributes": {},
+        "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+        "text": "0 - NFAg normal; 3 - NFAg substituição;"
+      },
+      "after": {
+        "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+        "attributes": {},
+        "text": "1 - NFAg normal; 3 - NFAg substituição;"
+      }
+    },
+    {
+      "file": "PL_NFAg_1.00b/nfagTiposBasico_v1.00.xsd",
+      "path": "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+      "status": "alterado",
+      "before": {
+        "attributes": {
+          "base": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        "children": [
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}whiteSpace[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}enumeration[0]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}enumeration[3]#1"
+        ],
+        "kind": "{http://www.w3.org/2001/XMLSchema}restriction"
+      },
+      "after": {
+        "kind": "{http://www.w3.org/2001/XMLSchema}restriction",
+        "attributes": {
+          "base": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        "children": [
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}whiteSpace[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}enumeration[1]#1",
+          "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}enumeration[3]#1"
+        ]
+      }
+    },
+    {
+      "file": "PL_NFAg_1.00b/nfagTiposBasico_v1.00.xsd",
+      "path": "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}enumeration[0]#1",
+      "status": "excluído",
+      "before": {
+        "attributes": {
+          "value": "0"
+        },
+        "kind": "{http://www.w3.org/2001/XMLSchema}enumeration"
+      },
+      "after": null
+    },
+    {
+      "file": "PL_NFAg_1.00b/nfagTiposBasico_v1.00.xsd",
+      "path": "/schema/{http://www.w3.org/2001/XMLSchema}simpleType[TFinNFAg]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}enumeration[1]#1",
+      "status": "incluído",
+      "before": null,
+      "after": {
+        "kind": "{http://www.w3.org/2001/XMLSchema}enumeration",
+        "attributes": {
+          "value": "1"
+        }
+      }
+    }
+  ]
+}
