@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: '22'
       - run: pip install -r requirements.txt pytest
-      - run: python -m pytest -q tests/test_nfe_xsd_audit_v2334.py tests/test_xsd_review_v2335.py
+      - run: python -m pytest -q tests/test_nfe_xsd_audit_v2334.py tests/test_xsd_review_v2335.py tests/test_nfe_xsd_coverage_v2339.py
       - name: Auditar sem atualizar o MOC
         id: audit
         run: |
