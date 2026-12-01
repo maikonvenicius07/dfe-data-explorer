@@ -185,5 +185,17 @@ class DiagramState{
  branchRoots(group,focus){if(focus&&this.map.has(focus))return [focus];if(group==='__ALL__'){const r=this.nodes.filter(n=>n.id==='ROOT');return this.nodes.some(n=>n.sourceSection)?this.nodes.filter(n=>!this.parent.has(n.key)).map(n=>n.key):r.length?r.map(n=>n.key):this.nodes.filter(n=>!this.parent.has(n.key)).map(n=>n.key)}const scoped=this.nodes.filter(n=>n.group===group),set=new Set(scoped.map(n=>n.key));return scoped.filter(n=>!set.has(this.parent.get(n.key))).map(n=>n.key)}
  visible(group,focus,all=false){const items=[],seen=new Set(),roots=this.branchRoots(group,focus),stack=roots.map(key=>({key,d:0})).reverse();while(stack.length){const {key,d}=stack.pop();if(seen.has(key))continue;seen.add(key);const n=this.map.get(key);if(!n)continue;if(group!=='__ALL__'&&n.group!==group)continue;items.push({n,d});if(all||this.open.has(key)){const kids=this.children.get(key)||[];for(let i=kids.length-1;i>=0;i--)stack.push({key:kids[i],d:d+1})}}return items}
 }
-return {DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe,physicalProjection,parseOccurrence,cardinalityProjection,taxAudit};
+// V2.3.44: documentary lifecycle, never a claim of legal validity.
+function versionLifecycle(active,archived,metadata={},history={}){
+ const rows=[...active,...archived].map(n=>{
+  const state=n.historicalReason?'historico-documental':n.variantCode?'variante-vigencia-pendente':n.complementBranch?'complemento-nt-pendente':n.sequenceMarker||n.controlMarker?'controle-documental':n.pathUnverified||n.pendingBranch||n.hierarchyIssue?'vinculo-pendente':'catalogo-consultavel';
+  const notes=[...new Set((String(n.observation||'')+' '+String(n.hierarchyEvidence||'')).match(/(?:NT|Nota Técnica)\s+\d{4}[./]\d{3}(?:\s+v\.?\s*\d+(?:\.\d+)*)?/gi)||[])];
+  return {key:n.key,id:n.id,tag:n.tag,order:n.order,parent:n.parent,kind:n.kind,state,variant:n.variantCode||null,flags:{historical:!!n.historicalReason,variant:!!n.variantCode,complement:!!n.complementBranch,documentaryOnly:!!(n.sequenceMarker||n.controlMarker),pathPending:!!(n.pathUnverified||n.pendingBranch||n.hierarchyIssue)},reason:n.historicalReason||n.hierarchyIssue||n.hierarchyEvidence||null,source:n.source||metadata.source||null,notes,observation:n.observation||'',effectiveFrom:null,effectiveUntil:null,xsdValidated:false};
+ });
+ const counts={};for(const n of rows)counts[n.state]=(counts[n.state]||0)+1;
+ const matches=(history.snapshots||[]).filter(s=>s.id===metadata.snapshotId&&s.sourceHash===metadata.sourceHash&&s.technicalNote===metadata.technicalNote);
+ const field=rows.filter(n=>n.id==='W06d.1');
+ return {schemaVersion:1,reference:metadata.technicalNote||null,snapshotId:metadata.snapshotId||null,metadataMatchesStoredSnapshot:matches.length===1,counts,rows,xsdValidated:false,fieldReview:{id:'W06d.1',tag:'qBCMonoRet',status:field.length?'presente-revisar':'ausente-no-catalogo',currentKeys:field.map(n=>n.key),reviewedAt:'2026-12-01',source:'https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html',ruleSource:'https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/RegrasDeValida%C3%A7%C3%A3o.html',rule:'W06d.1-10',ruleHomologation:'2023-09-25',ruleProduction:'2023-10-30',ruleDateScope:'Datas documentadas da regra de validação, não vigência do campo ou do pacote XSD.',evidence:'Ordem 331.04a; pai W02; E; N; 0-1; 13v2; referência N43a. O formato da ordem é aceito pelo importador atual; causa da ausência histórica não comprovada.',xsdValidated:false}};
+}
+return {DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe,physicalProjection,parseOccurrence,cardinalityProjection,taxAudit,versionLifecycle};
 });

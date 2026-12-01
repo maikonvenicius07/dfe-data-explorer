@@ -219,7 +219,7 @@ def monitor_diagnostic():
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--zip',type=Path);p.add_argument('--entry');p.add_argument('--catalog',type=Path,default=ROOT/'public/data/catalogo_atual.json');p.add_argument('--output',type=Path,default=ROOT/'public/data/auditoria_xsd_nfe.json');a=p.parse_args()
-    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.43','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
+    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.44','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
     report['monitor']=monitor_diagnostic()
     report['reviewQueue']=review_queue(rows)
     report['results']=waiting_rows(rows)

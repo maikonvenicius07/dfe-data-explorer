@@ -5,6 +5,12 @@ from pathlib import Path
 import re, json
 ROOT=Path(__file__).resolve().parents[1];PUBLIC=ROOT/'public'
 html=(PUBLIC/'index.html').read_text(encoding='utf8')
+# Rebuild historical comparison for static and offline variants; raw snapshots remain untouched.
+from nfe_version_history import build
+version_history=json.dumps(build(ROOT),ensure_ascii=False).replace('<','\\u003c')
+html,n=re.subn(r'(<script id="nfeVersionHistory" type="application/json">).*?(</script>)',lambda m:m[1]+version_history+m[2],html,count=1,flags=re.S)
+if n!=1:raise ValueError('Histórico NF-e ausente')
+(PUBLIC/'index.html').write_text(html,encoding='utf8')
 html=re.sub(r'<link rel="stylesheet" href="\./styles\.css(?:\?[^"]*)?">',lambda _:  '<style>'+ (PUBLIC/'styles.css').read_text(encoding='utf8')+'</style>',html)
 for name in ('documents.js','selection.js','diagram-state.js','pdf-export.js','app.js'):
     html=re.sub(r'<script src="\./'+re.escape(name)+r'(?:\?[^"]*)?"></script>',lambda _:  '<script>'+ (PUBLIC/name).read_text(encoding='utf8').replace('</script','<\\/script')+'</script>',html)
