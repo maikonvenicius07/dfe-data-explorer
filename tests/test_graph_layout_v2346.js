@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {layoutVisibleTree,DiagramState,projectNfe}=require('../public/diagram-state.js');
+const fs=require('node:fs'),path=require('node:path');
+const items=ks=>ks.map(key=>({n:{key},d:99}));
+const parents=new Map([['a','r'],['b','r'],['a1','a'],['a2','a'],['b1','b']]);
+function verify(es,ps,vertical=false){const l=layoutVisibleTree(es,ps,{vertical,width:256,height:66,gap:40,step:12});assert.equal(l.coords.size,es.length);for(const [k,a] of l.coords){assert(a.x>=0&&a.y>=0&&a.x+256<=l.w&&a.y+66<=l.h);for(const [q,b] of l.coords){if(k===q)continue;assert(a.x+256<=b.x||b.x+256<=a.x||a.y+66<=b.y||b.y+66<=a.y,`overlap ${k} ${q}`);}}for(const e of l.edges){assert.equal(ps.get(e.child),e.parent);assert.equal(l.coords.get(e.child).depth,l.coords.get(e.parent).depth+1);assert(!e.path.includes('NaN'));}return l;}
+for(const vertical of [false,true]){const l=verify(items(['r','a','a1','a2','b','b1','other']),parents,vertical);assert.equal(l.edges.length,5);const partial=verify(items(['a1','b','b1']),parents,vertical);assert.equal(partial.edges.length,1);assert.equal(partial.coords.get('a1').depth,0);}
+assert.equal(layoutVisibleTree([],parents).coords.size,0);const cyc=verify(items(['a','b','c']),new Map([['a','c'],['b','a'],['c','b']]));assert.equal(cyc.warnings.length,1);assert.equal(cyc.edges.length,2);
+const deep=Array.from({length:10000},(_,i)=>String(i));const dm=new Map(deep.slice(1).map((k,i)=>[k,deep[i]]));const dl=layoutVisibleTree(items(deep),dm);assert.equal(dl.coords.size,10000);assert.equal(dl.edges.length,9999);
+let count=0;for(const file of ['catalogo_atual.json',...fs.readdirSync(path.join(__dirname,'../public/data'),{withFileTypes:true}).filter(x=>x.isDirectory()&&fs.existsSync(path.join(__dirname,'../public/data',x.name,'catalogo_atual.json'))).map(x=>x.name+'/catalogo_atual.json')]){const c=JSON.parse(fs.readFileSync(path.join(__dirname,'../public/data',file)));const g=new DiagramState(file==='catalogo_atual.json'?projectNfe(c.nodes,c.metadata).active:c.nodes);const es=g.nodes.map(n=>({n}));for(const v of [false,true])verify(es,g.parent,v);count++;}
+console.log(`PASS layout horizontal/vertical, partial forests, cycle, 10k deep nodes, ${count} real catalogs`);

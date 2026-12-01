@@ -417,3 +417,6 @@ body:not(.integrated-print-mode) .integrated-sections{display:none!important}
 .integrated-document .print-hierarchy-table .print-branch-lines .print-elbow{border-bottom-width:.85pt}
 .integrated-document .print-hierarchy-table .print-branch-lines .print-tee::after{border-top-width:.85pt}
 .integrated-document .print-hierarchy-table .print-branch-lines .print-block-end{border-left:0}
+
+/* V2.3.46 — focus controls only; compact graphic engine. */
+.diagram-node>rect:first-child{stroke-width:1.3}.diagram-node:hover>rect:first-child{stroke:#d6a23c;stroke-width:2.5}.diagram-node.chosen>rect:first-child{stroke:#e09e15;stroke-width:3}.diagram-check-control,.diagram-expand{cursor:pointer}.diagram-check-control:focus-visible,.diagram-expand:focus-visible{outline:2px solid #17639e;outline-offset:2px}

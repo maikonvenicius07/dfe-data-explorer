@@ -228,5 +228,21 @@ function finalNfeAudit(active,archived,metadata={},history={},Selection){
  const counts={active:active.length,archived:archived.length,rows:all.length,documentary:physical.filter(r=>r.physicalStatus==='somente-documental').length,eligible:physical.filter(r=>r.physicalStatus!=='somente-documental').length,orphans:orphans.length,orphanRows:active.filter(n=>n.pendingBranch).length,warnings:active.filter(n=>n.hierarchyIssue).length,repeatedIds:[...buckets(active,n=>n.id)].filter(([,keys])=>keys.length>1).length,duplicateCandidatePaths:duplicates.length,choices:cardinalities.filter(r=>r.category).length,taxRows:tax.rows.length,taxLinks:tax.links.length,taxLinksLocated:tax.links.filter(l=>l.status==='referencia-documental-localizada').length};
  return {schemaVersion:1,reference:metadata.technicalNote||null,snapshotId:metadata.snapshotId||null,sourceHash:metadata.sourceHash||null,counts,checks,findings,duplicates,rows,fieldReview:lifecycle.fieldReview,internalStatus:checks.some(c=>c.status==='falha')?'falha':checks.some(c=>c.status==='nao-executado')?'incompleto':'ok',fiscalStatus:'nao-certificado',xsdNote:'A auditoria consolidada é documental. Consulte o relatório XSD independente, vinculado ao snapshot; nenhuma vigência ou conformidade fiscal é certificada aqui.'};
 }
-return {finalNfeAudit,DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe,physicalProjection,parseOccurrence,cardinalityProjection,taxAudit,versionLifecycle};
+// V2.3.46: geometry only. Use visible, keyed nodes and real direct links.
+// Iterative forest traversal: no recursive stack limit or invented connections.
+function layoutVisibleTree(items,parent,options={}){
+ const vertical=!!options.vertical,bw=options.width||280,bh=options.height||66,gap=options.gap||36,step=options.step||14,pad=20;
+ const keys=[...new Set(items.map(e=>e.n.key))],set=new Set(keys),parents=new Map(),kids=new Map(),roots=[],coords=new Map(),depths=new Map(),slots=new Map(),visited=new Set(),order=[],warnings=[];
+ for(const k of keys){const p=parent.get(k);if(set.has(p)&&p!==k){parents.set(k,p);if(!kids.has(p))kids.set(p,[]);kids.get(p).push(k);}else roots.push(k);}
+ function walk(root){const stack=[[root,0]];while(stack.length){const [k,d]=stack.pop();if(visited.has(k))continue;visited.add(k);depths.set(k,d);order.push(k);const cs=kids.get(k)||[];for(let i=cs.length-1;i>=0;i--)stack.push([cs[i],d+1]);}}
+ roots.forEach(walk);
+ // Corrupt cycles have no root. Break one display edge, report it, and leave source untouched.
+ for(const k of keys)if(!visited.has(k)){const p=parents.get(k);if(p!==undefined){parents.delete(k);kids.set(p,(kids.get(p)||[]).filter(c=>c!==k));warnings.push(k);}roots.push(k);walk(k);}
+ let cursor=0;for(const k of order)if(!(kids.get(k)||[]).length)slots.set(k,cursor++);
+ for(let i=order.length-1;i>=0;i--){const k=order[i],cs=kids.get(k)||[];if(cs.length)slots.set(k,(slots.get(cs[0])+slots.get(cs[cs.length-1]))/2);}
+ let w=2*pad,h=2*pad;for(const k of keys){const d=depths.get(k),slot=slots.get(k),x=pad+(vertical?slot*(bw+step):d*(bw+gap)),y=pad+(vertical?d*(bh+gap):slot*(bh+step));coords.set(k,{x,y,depth:d});w=Math.max(w,x+bw+pad);h=Math.max(h,y+bh+pad);}
+ const edges=[];for(const [k,p] of parents){const a=coords.get(p),b=coords.get(k);if(vertical){const x=a.x+bw/2,y=a.y+bh,tx=b.x+bw/2,ty=b.y,m=(y+ty)/2;edges.push({parent:p,child:k,path:`M${x} ${y} V${m} H${tx} V${ty}`});}else{const x=a.x+bw,y=a.y+bh/2,tx=b.x,ty=b.y+bh/2,m=(x+tx)/2;edges.push({parent:p,child:k,path:`M${x} ${y} H${m} V${ty} H${tx}`});}}
+ return {coords,edges,w,h,warnings};
+}
+return {layoutVisibleTree,finalNfeAudit,DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe,physicalProjection,parseOccurrence,cardinalityProjection,taxAudit,versionLifecycle};
 });

@@ -1,3 +1,8 @@
+## V2.3.46-beta.1 — 01/12/2026
+- Motor de geometria horizontal/vertical iterativo com conectores ortogonais e níveis relativos ao ramo visível.
+- Caixas compactas, referências de navegação tracejadas, expansão por teclado e preservação da posição do nó ao abrir/recolher.
+- Seleção, MOC, impressão estrita e auditor XSD preservados. Testes de geometria nos 14 catálogos e regressões.
+
 ## V2.3.45.2-beta.1 — 01/12/2026
 - Suporte a inclusão XSD sem targetNamespace e contextos efetivos de namespace distintos; resolução de referências e tipos compartilhados.
 - Comparação executada com pacote monitorado PL_010h_v1.03; evidências de tipo, arquivo e linha.
