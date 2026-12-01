@@ -1,3 +1,5 @@
+> **V2.3.45-beta.1 — Auditoria documental consolidada da NF-e/NFC-e.** Em Central de Atualizações, abra “Auditoria consolidada da NF-e/NFC-e — Fase 1”. Consulte verificações internas, pendências e cada registro; exporte JSON ou CSV. `node scripts/audit_nfe_final.js` gera relatório e retorna erro se as verificações internas falharem, não é aprovação fiscal ou de publicação. O XSD oficial ainda é necessário. Veja `RELATORIO_TECNICO_V2_3_45.md` e a evidência de entrega `docs/auditoria_nfe_v2345.json`.
+
 > **V2.3.30-beta.1 — construtor visual integrado.** Selecione no Diagrama XML, visualize a árvore correspondente no MOC e imprima o leiaute, o diagrama ou ambos. Expansão não marca registros. Consulte o relatório técnico.
 
 > **V2.3.28-beta.1 — monitor de publicações e pacotes XSD.** Verificação diária integrada ao workflow multidocumento. A leitura integral dos pacotes oficiais ainda depende de acesso às fontes e links de download; a central diferencia publicação localizada, pacote lido e falha. O MOC não é sobrescrito pelos XSD. Consulte `RELATORIO_TECNICO_V2_3_28.md`.

@@ -1,3 +1,8 @@
+## V2.3.45-beta.1 — 01/12/2026
+- Auditoria documental consolidada da NF-e/NFC-e, dez verificações de integridade interna e relatório por registro (JSON/CSV).
+- Fase 1 encerrada no roteiro de implementação, sem certificar conformidade fiscal; XSD 010h, W06d.1, variantes e vínculos permanecem na fila de revisão.
+- Comando de auditoria e artefato da CI, preservação integral da seleção e do espaçamento aprovado na V2.3.44.1.
+
 ## V2.3.44.1-beta.1 — 01/12/2026
 - Correção visual pontual: largura da coluna Campo baseada nos nomes e profundidade, recuos compactos, trilhos mais finos, nomes sem divisão de caracteres em tela, prévia e PDF vetorial.
 - Seleção, relações e catálogos preservados. V2.3.45 permanece reservada à auditoria final.
