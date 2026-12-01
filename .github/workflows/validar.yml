@@ -55,3 +55,11 @@ jobs:
 
       - run: python -m pytest -q tests/test_version_history_v2344.py
       - run: node tests/test_version_lifecycle_v2344.js
+
+      - run: node tests/test_final_audit_v2345.js
+      - run: node scripts/audit_nfe_final.js > auditoria-final-documental.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auditoria-final-documental-nfe
+          path: auditoria-final-documental.json
