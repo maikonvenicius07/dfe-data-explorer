@@ -26,7 +26,7 @@ def run():
    p.locator('#printOutputKind').select_option(kind)
    with p.expect_download() as dl:p.locator('#btnDownloadPdf').click()
    with fitz.open(dl.value.path()) as pdf:
-    text=' '.join(x.get_text() for x in pdf);assert 'V2.3.39' in text and 'ICMS' in text and not any(l.strip() in ('NFe','infNFe') for page in pdf for l in page.get_text().splitlines()),text[:1000]
+    text=' '.join(x.get_text() for x in pdf);assert ('V'+(R.parent/'VERSION').read_text().strip().split('-')[0]) in text and 'ICMS' in text and not any(l.strip() in ('NFe','infNFe') for page in pdf for l in page.get_text().splitlines()),text[:1000]
    print('PASS PDF',kind,flush=True)
   assert not errors,errors;print('PASS CSV/JSON, cobertura, seleção estrita, 0 erros JS',flush=True);b.close()
 if __name__=='__main__':run()

@@ -1,3 +1,7 @@
+## V2.3.40-beta.1 — 01/12/2026
+- Recuperação documental condicionada VA01–VA04, com fonte oficial anterior e aviso de XSD pendente. Caminho documental separado do XPath.
+- Um ramo órfão reintegrado documentalmente; não certifica a hierarquia física.
+
 ## V2.3.39-beta.1 — 01/12/2026
 - Auditoria individual de todos os registros da projeção saneada, inclusive na ausência do pacote.
 - Indicadores de cobertura com denominadores explícitos, evidências de candidatos e manifesto SHA-256 dos XSD usados.

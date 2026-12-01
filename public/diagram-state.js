@@ -54,9 +54,27 @@ function resolveNfe(nodes){
  for(const n of nodes){let x=n,parts=[],seen=new Set(),valid=true;while(x){if(seen.has(x.key)||x.hierarchyIssue||x.pathUnverified||x.controlMarker){valid=false;break;}seen.add(x.key);if(!x.sequenceMarker)parts.unshift((['A','ID'].includes(x.kind)?'@':'')+x.tag);if(!x.parentKey){valid=x.id==='ROOT'&&x.tag==='NFe';break;}x=byKey.get(x.parentKey);if(!x)valid=false;}n.xpath=valid&&!n.sequenceMarker?'/'+parts.join('/'):null;}
  return nodes;
 }
+// V2.3.40: bounded documentary complement, never a certified XSD correction.
+const vaSource='https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=cg5YiSwNBcU%3D#page=11';
+function complementVA(rows,metadata){
+ const result=rows.map(n=>({...n}));
+ if(metadata?.technicalNote!=='NT 2026.008 v.1.01')return result;
+ const missing=['VA01','VA02','VA03','VA04'];
+ if(result.some(n=>missing.includes(n.id)))return result; // never overwrite a future MOC correction or partially imported branch
+ const expected=[['H01','98','det','A01','G'],['VA05','325e','obsFisco','VA01','G'],['VA06','325f','xCampo','VA05','A'],['VA07','325g','xTexto','VA05','E']];
+ if(!expected.every(([id,order,tag,parent,kind])=>result.filter(n=>n.id===id).length===1&&result.some(n=>n.id===id&&n.order===order&&n.tag===tag&&n.parent===parent&&n.kind===kind)))return result;
+ const definitions=[['VA01','325a','obsItem','Observações de uso livre do item','G','H01','','0-1',''],['VA02','325b','obsCont','Observações do contribuinte por item','G','VA01','','0-1',''],['VA03','325c','xCampo','Identificação do campo','A','VA02','C','1-1','1-20'],['VA04','325d','xTexto','Conteúdo do campo','E','VA02','C','1-1','1-60']];
+ const additions=definitions.map(([id,order,tag,description,kind,parent,type,occur,length])=>({id,officialId:id,key:id,order,tag,description,kind,parent,type,occur,length,group:'VA',mocGroup:'VA',source:vaSource,observation:'Complemento documental da NT 2021.004 v.1.31, seção 3.4; vigência no pacote alvo não confirmada.',documentaryComplement:true,pathUnverified:true,hierarchyEvidence:'NT 2021.004 v.1.31, seção 3.4; conferir XSD 010h v.1.03.'}));
+ if(additions.some(n=>result.some(r=>r.key===n.key)))return result;
+ additions[0].hierarchyIssue='Grupo VA01 recuperado de NT anterior; vigência e estrutura física dependem do XSD 010h.';
+ result.splice(result.findIndex(n=>n.id==='VA05'),0,...additions);
+ return result;
+}
+// Derive a documentary candidate only from the explicit graph. Never infer via a global tag lookup.
+function documentaryPath(n,map){const seen=new Set(),parts=[];let q=n;while(q){if(seen.has(q.key)||q.controlMarker)return null;seen.add(q.key);if(!q.sequenceMarker)parts.unshift((['A','ID'].includes(q.kind)?'@':'')+q.tag);if(!q.parentKey)return q.id==='ROOT'&&q.tag==='NFe'&&!n.sequenceMarker?'/'+parts.join('/'):null;q=map.get(q.parentKey);}return null;}
 // V2.3.38: documentary classification is separate from source records and selection.
 function projectNfe(rows,metadata){
- const all=resolveNfe(prepareNfe(rows.map(n=>({...n})),metadata));
+ const all=resolveNfe(prepareNfe(complementVA(rows,metadata),metadata));
  const map=new Map(all.map(n=>[n.key,n]));
  const ancestors=n=>{const a=[],seen=new Set([n.key]);let p=map.get(n.parentKey);while(p&&!seen.has(p.key)){a.push(p);seen.add(p.key);p=map.get(p.parentKey);}return a;};
  for(const n of all){
@@ -73,6 +91,9 @@ function projectNfe(rows,metadata){
   if(variant){n.variantCode=variant.variantCode;n.variantLabel=variant.variantCode==='anterior'?'Variante anterior (vigência pendente)':'Variante reformulada (vigência pendente)';}
   // No arbitrary new root or XPath: documentary pending branch stays available for review.
   n.pendingBranch=Boolean(root.parentUnresolved);n.rootStatus=n.pendingBranch?'pendente':n.controlMarker?'controle':n.id==='ROOT'&&n.tag==='NFe'?'raiz':'vinculado';
+  const complement=[n,...chain].find(p=>p.documentaryComplement);
+  if(complement){n.complementBranch=true;n.complementSource=vaSource;n.pathUnverified=true;n.xpath=null;}
+  n.documentaryPath=n.historicalReason?null:documentaryPath(n,map);
   if(n.historicalReason)n.xpath=null;
  }
  const archived=all.filter(n=>n.historicalReason),active=all.filter(n=>!n.historicalReason);

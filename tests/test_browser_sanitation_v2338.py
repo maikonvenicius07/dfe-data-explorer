@@ -24,7 +24,7 @@ def run():
    p.locator('#printOutputKind').select_option(kind)
    with p.expect_download() as dl:p.locator('#btnDownloadPdf').click()
    with fitz.open(dl.value.path()) as pdf:
-    t=' '.join(' '.join(x.get_text().split()) for x in pdf);assert 'V2.3.38' in t and 'Variante anterior' in t and 'Variante reformulada' in t and 'Pendente' in t,(kind,t[:1800])
+    t=' '.join(' '.join(x.get_text().split()) for x in pdf);assert ('V'+(R.parent/'VERSION').read_text().strip().split('-')[0]) in t and 'Variante anterior' in t and 'Variante reformulada' in t and 'Pendente' in t,(kind,t[:1800])
    print('PASS PDF',kind,flush=True)
   p.locator('[data-view="atualizacoes"]').click();p.locator('#nfeSanitation summary').click();assert p.locator('#nfeSanitationDetail tbody tr').count()==10
   with p.expect_download() as dl:p.locator('#nfeArchiveDownload').click()

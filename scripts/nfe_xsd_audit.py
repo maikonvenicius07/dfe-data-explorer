@@ -132,7 +132,7 @@ def compare(rows,paths):
     byname=defaultdict(list);results=[];matched=set()
     for p in paths: byname[p.rsplit('/',1)[-1]].append(p)
     for n in rows:
-        r={k:n.get(k) for k in ('key','id','tag','order','parent','parentKey','xpath','hierarchyIssue','occur','kind','variantCode')}
+        r={k:n.get(k) for k in ('key','id','tag','order','parent','parentKey','xpath','hierarchyIssue','occur','kind','variantCode','documentaryPath','complementBranch','complementSource')}
         if n.get('sequenceMarker') or n.get('controlMarker'):
             r['status']='marcador-documental';results.append(r);continue
         tag=('@' if n.get('kind') in ('A','ID') else '')+n['tag']; path=n.get('xpath'); candidates=byname.get(tag,[])
@@ -159,7 +159,7 @@ def compare(rows,paths):
 
 def waiting_rows(rows):
     """A missing archive is not a negative XSD match. Explicitly enumerate coverage."""
-    return [{**{k:n.get(k) for k in ('key','id','tag','order','parent','parentKey','xpath','hierarchyIssue','occur','kind','variantCode')},
+    return [{**{k:n.get(k) for k in ('key','id','tag','order','parent','parentKey','xpath','hierarchyIssue','occur','kind','variantCode','documentaryPath','complementBranch','complementSource')},
              'status':'marcador-documental' if n.get('sequenceMarker') or n.get('controlMarker') else 'aguardando-pacote',
              'candidates':[]} for n in rows]
 
@@ -200,7 +200,7 @@ def review_queue(rows, results=None, paths=None):
         if not row.get('hierarchyIssue'): continue
         r=results_by_key.get(row['key'],{})
         candidates=[{'path':p,'declarations':(paths or {}).get(p,[])} for p in r.get('candidates',[])]
-        queue.append({**{k:row.get(k) for k in ('key','id','tag','order','parent','xpath','hierarchyIssue')},
+        queue.append({**{k:row.get(k) for k in ('key','id','tag','order','parent','xpath','hierarchyIssue','documentaryPath','complementSource')},
                       'status':r.get('status','aguardando-pacote'), 'candidates':candidates})
     return queue
 
@@ -214,7 +214,7 @@ def monitor_diagnostic():
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--zip',type=Path);p.add_argument('--entry');p.add_argument('--catalog',type=Path,default=ROOT/'public/data/catalogo_atual.json');p.add_argument('--output',type=Path,default=ROOT/'public/data/auditoria_xsd_nfe.json');a=p.parse_args()
-    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.39','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
+    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.40','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
     report['monitor']=monitor_diagnostic()
     report['reviewQueue']=review_queue(rows)
     report['results']=waiting_rows(rows)
