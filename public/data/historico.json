@@ -16,5 +16,14 @@
     "note": "NT 2026.008 v.1.01",
     "changes": 30,
     "snapshot": "2026-11-30T18-15-48+00-00-fb20f0096137.json"
+  },
+  {
+    "id": "2026-12-01T14-31-03+00-00-479bba2b3447",
+    "capturedAt": "2026-12-01T14:31:03+00:00",
+    "hash": "ceea748b064b04a01e3208f0d423fe4ff1f3fc21580ef1e6b5b0db6a476c74ec",
+    "totalRows": 1201,
+    "note": "NT 2026.008 v.1.01",
+    "changes": 25,
+    "snapshot": "2026-12-01T14-31-03+00-00-479bba2b3447.json"
   }
 ]

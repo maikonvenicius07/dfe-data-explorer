@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-01T00:05:44+00:00",
+  "checkedAt": "2026-12-01T14:31:00+00:00",
   "documents": {
     "nfe": {
       "label": "NF-e e NFC-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
-      "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:05:44+00:00",
-      "lastSuccessAt": "2026-12-01T00:05:47+00:00",
+      "status": "atualizado",
+      "lastCheckAt": "2026-12-01T14:31:00+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:03+00:00",
       "rows": 1201,
       "technicalNote": "NT 2026.008 v.1.01",
-      "catalogExtractedAt": "2026-11-30T18:15:48+00:00",
+      "catalogExtractedAt": "2026-12-01T14:31:03+00:00",
       "events": [
         {
           "id": "d35ed4fd05565afa3a51e52f",
@@ -897,16 +897,431 @@
             }
           ],
           "message": "NF-e e NFC-e: 30 diferença(s) de documentação; NT: NT 2026.008 v.1.01"
+        },
+        {
+          "id": "6d940509a0b5c0ea47313bc0",
+          "date": "2026-12-01T14:31:03+00:00",
+          "technicalNote": "NT 2026.008 v.1.01",
+          "previousNote": "NT 2026.008 v.1.01",
+          "previousSnapshot": "2026-11-30T18-15-48+00-00-fb20f0096137",
+          "beforeHash": "2932c327ecba6dbf9ece925fb111cef83b172daff67c333225abed159b6a92d1",
+          "afterHash": "479bba2b3447bc605061b6fec7dba0e0be20b7d52e4cad19fe4c38b3df8e96ea",
+          "counts": {
+            "alterado": 25
+          },
+          "changes": [
+            {
+              "id": "B31",
+              "field": "gCompraGov",
+              "officialId": "B31",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB100|UB99|1",
+              "field": "pDifIBS",
+              "officialId": "UB100",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB101|UB99|1",
+              "field": "vIBSMonoDif",
+              "officialId": "UB101",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB102|UB99|1",
+              "field": "pDifCBS",
+              "officialId": "UB102",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB103|UB99|1",
+              "field": "vCBSMonoDif",
+              "officialId": "UB103",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB84a",
+              "field": "gMonoPadrao",
+              "officialId": "UB84a",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB84|UB14k|1",
+              "field": "gIBSCBSMono",
+              "officialId": "UB84",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB85|UB84a|1",
+              "field": "qBCMono",
+              "officialId": "UB85",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB86|UB84a|1",
+              "field": "adRemIBS",
+              "officialId": "UB86",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB87|UB84a|1",
+              "field": "adRemCBS",
+              "officialId": "UB87",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB88|UB84a|1",
+              "field": "vIBSMono",
+              "officialId": "UB88",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB89|UB84a|1",
+              "field": "vCBSMono",
+              "officialId": "UB89",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB90|UB84|1",
+              "field": "gMonoReten",
+              "officialId": "UB90",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB91|UB90|1",
+              "field": "qBCMonoReten",
+              "officialId": "UB91",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB92|UB90|1",
+              "field": "adRemIBSReten",
+              "officialId": "UB92",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB93a|UB90|1",
+              "field": "adRemCBSReten",
+              "officialId": "UB93a",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB93b",
+              "field": "vCBSMonoReten",
+              "officialId": "UB93b",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB93|UB90|1",
+              "field": "vIBSMonoReten",
+              "officialId": "UB93",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB94|UB84|1",
+              "field": "gMonoRet",
+              "officialId": "UB94",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB95|UB94|1",
+              "field": "qBCMonoRet",
+              "officialId": "UB95",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB96|UB94|1",
+              "field": "adRemIBSRet",
+              "officialId": "UB96",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB97|UB94|1",
+              "field": "vIBSMonoRet",
+              "officialId": "UB97",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB98a|UB94|1",
+              "field": "vCBSMonoRet",
+              "officialId": "UB98a",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB98|UB94|1",
+              "field": "adRemCBSRet",
+              "officialId": "UB98",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            },
+            {
+              "id": "UB99|UB84|1",
+              "field": "gMonoDif",
+              "officialId": "UB99",
+              "status": "alterado",
+              "changes": {
+                "mocHistorical": {
+                  "before": null,
+                  "after": true
+                },
+                "mocHistoricalReason": {
+                  "before": null,
+                  "after": "ID e campo integralmente riscados no MOC"
+                }
+              }
+            }
+          ],
+          "message": "NF-e e NFC-e: 25 diferença(s) de documentação; NT: NT 2026.008 v.1.01"
         }
       ],
-      "message": "Nenhuma alteração técnica identificada"
+      "message": "NF-e e NFC-e: 25 diferença(s) de documentação; NT: NT 2026.008 v.1.01"
     },
     "dce": {
       "label": "DC-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/DCe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:05:47+00:00",
-      "lastSuccessAt": "2026-12-01T00:05:49+00:00",
+      "lastCheckAt": "2026-12-01T14:31:03+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:04+00:00",
       "rows": 111,
       "technicalNote": "NT 2024.001 v.1.21",
       "catalogExtractedAt": "2026-11-27T13:10:08+00:00",
@@ -917,8 +1332,8 @@
       "label": "CT-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:05:49+00:00",
-      "lastSuccessAt": "2026-12-01T00:05:53+00:00",
+      "lastCheckAt": "2026-12-01T14:31:04+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:09+00:00",
       "rows": 978,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:12+00:00",
@@ -929,8 +1344,8 @@
       "label": "CT-e OS",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:05:53+00:00",
-      "lastSuccessAt": "2026-12-01T00:05:55+00:00",
+      "lastCheckAt": "2026-12-01T14:31:09+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:10+00:00",
       "rows": 314,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:13+00:00",
@@ -941,8 +1356,8 @@
       "label": "GTVe",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:05:55+00:00",
-      "lastSuccessAt": "2026-12-01T00:05:56+00:00",
+      "lastCheckAt": "2026-12-01T14:31:10+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:11+00:00",
       "rows": 162,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:13+00:00",
@@ -953,8 +1368,8 @@
       "label": "NF-e ABI",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_ABI/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:05:56+00:00",
-      "lastSuccessAt": "2026-12-01T00:05:57+00:00",
+      "lastCheckAt": "2026-12-01T14:31:11+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:13+00:00",
       "rows": 269,
       "technicalNote": "NT 2026.001 v1.00",
       "catalogExtractedAt": "2026-11-27T13:10:15+00:00",
@@ -965,8 +1380,8 @@
       "label": "NFGAS",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFGAS/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:05:57+00:00",
-      "lastSuccessAt": "2026-12-01T00:06:00+00:00",
+      "lastCheckAt": "2026-12-01T14:31:13+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:15+00:00",
       "rows": 464,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:17+00:00",
@@ -977,8 +1392,8 @@
       "label": "NFAG",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFAG/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:06:00+00:00",
-      "lastSuccessAt": "2026-12-01T00:06:02+00:00",
+      "lastCheckAt": "2026-12-01T14:31:15+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:17+00:00",
       "rows": 350,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:19+00:00",
@@ -989,8 +1404,8 @@
       "label": "NF3-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/NF3e/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:06:02+00:00",
-      "lastSuccessAt": "2026-12-01T00:06:05+00:00",
+      "lastCheckAt": "2026-12-01T14:31:17+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:20+00:00",
       "rows": 507,
       "technicalNote": "NT 2026.004 v1.01",
       "catalogExtractedAt": "2026-11-27T13:10:21+00:00",
@@ -1001,8 +1416,8 @@
       "label": "NFCom",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFCom/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:06:05+00:00",
-      "lastSuccessAt": "2026-12-01T00:06:07+00:00",
+      "lastCheckAt": "2026-12-01T14:31:20+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:22+00:00",
       "rows": 410,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:23+00:00",
@@ -1013,8 +1428,8 @@
       "label": "BP-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:06:07+00:00",
-      "lastSuccessAt": "2026-12-01T00:06:10+00:00",
+      "lastCheckAt": "2026-12-01T14:31:22+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:24+00:00",
       "rows": 293,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:25+00:00",
@@ -1025,8 +1440,8 @@
       "label": "BP-e TM",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:06:10+00:00",
-      "lastSuccessAt": "2026-12-01T00:06:10+00:00",
+      "lastCheckAt": "2026-12-01T14:31:24+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:25+00:00",
       "rows": 228,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:25+00:00",
@@ -1037,8 +1452,8 @@
       "label": "BP-e TA",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:06:10+00:00",
-      "lastSuccessAt": "2026-12-01T00:06:11+00:00",
+      "lastCheckAt": "2026-12-01T14:31:25+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:26+00:00",
       "rows": 246,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:26+00:00",
@@ -1049,8 +1464,8 @@
       "label": "MDF-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/MDFe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-01T00:06:11+00:00",
-      "lastSuccessAt": "2026-12-01T00:06:13+00:00",
+      "lastCheckAt": "2026-12-01T14:31:26+00:00",
+      "lastSuccessAt": "2026-12-01T14:31:28+00:00",
       "rows": 325,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:27+00:00",

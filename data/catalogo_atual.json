@@ -3,15 +3,15 @@
     "title": "Leiaute da NF-e e NFC-e — extração do MOC",
     "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
     "status": "official-html-extracted-unverified-xsd",
-    "extractedAt": "2026-11-30T18:15:48+00:00",
+    "extractedAt": "2026-12-01T14:31:03+00:00",
     "technicalNote": "NT 2026.008 v.1.01",
     "publicationDate": "30/10/2026",
     "totalRows": 1201,
     "tableCount": 84,
     "coverage": "MOC HTML — tabelas encontradas; XSD requer validação separada",
-    "snapshotId": "2026-11-30T18-15-48+00-00-fb20f0096137",
-    "technicalHash": "fb20f0096137a3bcf1e6188b31869bf3968ec8d5fc73075b377ec85ca9e85c9b",
-    "sourceHash": "98b22f2a199f1e5e6897acde98c8a009103b5719deef443d2e0bb07be46be8bd"
+    "snapshotId": "2026-12-01T14-31-03+00-00-479bba2b3447",
+    "technicalHash": "479bba2b3447bc605061b6fec7dba0e0be20b7d52e4cad19fe4c38b3df8e96ea",
+    "sourceHash": "ceea748b064b04a01e3208f0d423fe4ff1f3fc21580ef1e6b5b0db6a476c74ec"
   },
   "groups": [],
   "nodes": [
@@ -605,6 +605,8 @@
       "observation": "Observação: movido para “Grupo BB. Grupo de Compras Governamentais”, para compatibilização com o esquema XML.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "B31"
     },
     {
@@ -13741,6 +13743,8 @@
       "observation": "Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gIBSCBSMono” da tabela de CST do IBS e da CBS.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB84|UB14k|1",
       "idCollision": true
     },
@@ -13758,6 +13762,8 @@
       "observation": "Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gMonoPadrao” da tabela cClassTrib do IBS e da CBS.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB84a"
     },
     {
@@ -13774,6 +13780,8 @@
       "observation": "Informar a BC quantidade conforme unidade de medida estabelecida na legislação para o produto.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB85|UB84a|1",
       "idCollision": true
     },
@@ -13791,6 +13799,8 @@
       "observation": "",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB86|UB84a|1",
       "idCollision": true
     },
@@ -13808,6 +13818,8 @@
       "observation": "",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB87|UB84a|1",
       "idCollision": true
     },
@@ -13825,6 +13837,8 @@
       "observation": "O valor do imposto é obtido pela multiplicação da alíquota ad rem pela quantidade do produto conforme unidade de medida estabelecida na legislação.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB88|UB84a|1",
       "idCollision": true
     },
@@ -13842,6 +13856,8 @@
       "observation": "O valor do imposto é obtido pela multiplicação da alíquota ad rem pela quantidade do produto conforme unidade de medida estabelecida na legislação.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB89|UB84a|1",
       "idCollision": true
     },
@@ -13859,6 +13875,8 @@
       "observation": "Uso em operações com combustíveis derivados de petróleo (Gasolina A) [ou *Óleo Diesel A*] para retenção do imposto sobre o biocombustível a ser misturado. Art. 178 da LC 214/2025 \n Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gMonoReten” da tabela cClassTrib do IBS e da CBS",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB90|UB84|1",
       "idCollision": true
     },
@@ -13876,6 +13894,8 @@
       "observation": "Informar a BC sujeita à retenção em quantidade conforme unidade de medida estabelecida na legislação para o produto.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB91|UB90|1",
       "idCollision": true
     },
@@ -13893,6 +13913,8 @@
       "observation": "",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB92|UB90|1",
       "idCollision": true
     },
@@ -13910,6 +13932,8 @@
       "observation": "Valor do IBS com retenção, a ser somado ao valor de IBS a ser recolhido.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB93|UB90|1",
       "idCollision": true
     },
@@ -13927,6 +13951,8 @@
       "observation": "",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB93a|UB90|1",
       "idCollision": true
     },
@@ -13944,6 +13970,8 @@
       "observation": "Valor da CBS com retenção, a ser somado ao valor de CBS a ser recolhido",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB93b"
     },
     {
@@ -13960,6 +13988,8 @@
       "observation": "Tributação monofásica própria sobre combustíveis cobrada anteriormente \n Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gMonoRet” da tabela cClassTrib do IBS e da CBS.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB94|UB84|1",
       "idCollision": true
     },
@@ -13977,6 +14007,8 @@
       "observation": "Informar a BC do IBS em quantidade conforme unidade de medida estabelecida na legislação.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB95|UB94|1",
       "idCollision": true
     },
@@ -13994,6 +14026,8 @@
       "observation": "Alíquota ad rem do IBS, estabelecida na legislação para o produto",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB96|UB94|1",
       "idCollision": true
     },
@@ -14011,6 +14045,8 @@
       "observation": "O valor do IBS é obtido pela multiplicação da alíquota ad rem pela quantidade do produto conforme unidade de medida estabelecida na legislação",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB97|UB94|1",
       "idCollision": true
     },
@@ -14028,6 +14064,8 @@
       "observation": "Alíquota ad rem da CBS, estabelecida na legislação para o produto.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB98|UB94|1",
       "idCollision": true
     },
@@ -14045,6 +14083,8 @@
       "observation": "O valor da CBS é obtido pela multiplicação da alíquota ad rem pela quantidade do produto conforme unidade de medida estabelecida na legislação",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB98a|UB94|1",
       "idCollision": true
     },
@@ -14062,6 +14102,8 @@
       "observation": "Operações com diferimento, aplicado aos biocombustíveis. Exemplo: operação do produtor de biocombustível (usina). \n Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gMonoDif” da tabela cClassTrib do IBS e da CBS.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB99|UB84|1",
       "idCollision": true
     },
@@ -14079,6 +14121,8 @@
       "observation": "A ser aplicado em vIBSMono.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB100|UB99|1",
       "idCollision": true
     },
@@ -14096,6 +14140,8 @@
       "observation": "A ser deduzido do valor do IBS.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB101|UB99|1",
       "idCollision": true
     },
@@ -14113,6 +14159,8 @@
       "observation": "A ser aplicado em vCBSMono",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB102|UB99|1",
       "idCollision": true
     },
@@ -14130,6 +14178,8 @@
       "observation": "A ser deduzido do valor da CBS.",
       "mocGroup": null,
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
+      "mocHistorical": true,
+      "mocHistoricalReason": "ID e campo integralmente riscados no MOC",
       "key": "UB103|UB99|1",
       "idCollision": true
     },
