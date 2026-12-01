@@ -132,13 +132,14 @@ def compare(rows,paths):
     byname=defaultdict(list);results=[];matched=set()
     for p in paths: byname[p.rsplit('/',1)[-1]].append(p)
     for n in rows:
-        r={k:n.get(k) for k in ('key','id','tag','order','parent','parentKey','xpath','hierarchyIssue','occur')}
+        r={k:n.get(k) for k in ('key','id','tag','order','parent','parentKey','xpath','hierarchyIssue','occur','kind','variantCode')}
         if n.get('sequenceMarker') or n.get('controlMarker'):
             r['status']='marcador-documental';results.append(r);continue
         tag=('@' if n.get('kind') in ('A','ID') else '')+n['tag']; path=n.get('xpath'); candidates=byname.get(tag,[])
         r['candidates']=candidates
+        r['candidateEvidence']=[{'path':p,'declarations':paths[p]} for p in candidates] if not path or path not in paths or n.get('variantCode') or len(paths.get(path,[]))!=1 else []
         if n.get('variantCode'):
-            r.update(status='variante-vigencia-pendente',variantCode=n['variantCode']);results.append(r);continue
+            r.update(status='variante-vigencia-pendente',variantCode=n['variantCode'],pathPresent=bool(path and path in paths));results.append(r);continue
         if path and path in paths and len(paths[path])==1:
             r['status']='caminho-correspondente'; r['xsd']=paths[path]; matched.add(path)
             # MOC paths are unqualified; record namespaces without claiming namespace equivalence.
@@ -155,6 +156,28 @@ def compare(rows,paths):
         else: r['status']='nao-localizado-no-pacote'
         results.append(r)
     return results,sorted(set(paths)-matched)
+
+def waiting_rows(rows):
+    """A missing archive is not a negative XSD match. Explicitly enumerate coverage."""
+    return [{**{k:n.get(k) for k in ('key','id','tag','order','parent','parentKey','xpath','hierarchyIssue','occur','kind','variantCode')},
+             'status':'marcador-documental' if n.get('sequenceMarker') or n.get('controlMarker') else 'aguardando-pacote',
+             'candidates':[]} for n in rows]
+
+def coverage(results):
+    counts=Counter(r['status'] for r in results)
+    eligible=len(results)-counts['marcador-documental']
+    pending=counts['aguardando-pacote']
+    return {'projected':len(results),'documentaryMarkers':counts['marcador-documental'],
+            'eligible':eligible,'compared':eligible-pending,'waiting':pending,
+            'matchingPaths':counts['caminho-correspondente'],
+            'variantPending':counts['variante-vigencia-pendente']}
+
+def file_manifest(raw,docs):
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        names={str(PurePosixPath(e.filename.replace('\\','/'))):e for e in z.infolist() if not e.is_dir()}
+        return [{'file':name,'sha256':hashlib.sha256(z.read(names[name])).hexdigest(),
+                 'namespace':root.get('targetNamespace',''),'bytes':names[name].file_size}
+                for name,root in sorted(docs.items())]
 
 def choose_monitor():
     state=json.loads((ROOT/'public/data/xsd_monitoramento.json').read_bytes());packages=state['families']['nfe']['packages'].values()
@@ -191,9 +214,11 @@ def monitor_diagnostic():
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--zip',type=Path);p.add_argument('--entry');p.add_argument('--catalog',type=Path,default=ROOT/'public/data/catalogo_atual.json');p.add_argument('--output',type=Path,default=ROOT/'public/data/auditoria_xsd_nfe.json');a=p.parse_args()
-    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.38','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
+    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.39','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
     report['monitor']=monitor_diagnostic()
     report['reviewQueue']=review_queue(rows)
+    report['results']=waiting_rows(rows)
+    report['coverage']=coverage(report['results'])
     code=3
     try:
         manual=a.zip or (ROOT/'data/xsd_manual/nfe/010h_v1.03.zip' if (ROOT/'data/xsd_manual/nfe/010h_v1.03.zip').is_file() else None)
@@ -204,9 +229,9 @@ def main():
             raw,meta=(manual.read_bytes(),{'title':manual.name,'source':'arquivo fornecido manualmente; procedência não certificada'}) if manual else choose_monitor()
         if raw is None: report['message']='Nenhum pacote compatível foi lido pelo monitor. Importar o ZIP oficial sem extrair.'
         else:
-            report['package']={'title':meta['title'],'source':meta.get('url') or meta.get('source'),'sha256':hashlib.sha256(raw).hexdigest(),'provenance':'manual' if manual else 'monitor oficial'}
+            report['package']={'title':meta['title'],'source':meta.get('url') or meta.get('source'),'sha256':hashlib.sha256(raw).hexdigest(),'provenance':'manual' if manual else 'monitor oficial','releaseVerifiedByContent':False}
             entry,docs=load(raw,a.entry);paths,warnings=inventory(docs);results,extra=compare(rows,paths)
-            report.update(status='comparacao-executada',entry=entry,files=sorted(docs),schemaCompiled=True,counts=dict(Counter(r['status'] for r in results)),cardinalityCounts=dict(Counter(r['cardinality'] for r in results if 'cardinality' in r)),pathsCount=len(paths),warnings=warnings,results=results,xsdPathsWithoutMocMatch=extra,message='Comparação estrutural por caminho; não certifica todas as regras fiscais, vigência, tipos, escolhas ou cardinalidades efetivas. Nenhuma correção automática.')
+            report.update(status='comparacao-executada',entry=entry,files=sorted(docs),schemaCompiled=True,fileManifest=file_manifest(raw,docs),coverage=coverage(results),counts=dict(Counter(r['status'] for r in results)),cardinalityCounts=dict(Counter(r['cardinality'] for r in results if 'cardinality' in r)),pathsCount=len(paths),warnings=warnings,results=results,xsdPathsWithoutMocMatch=extra,message='Comparação estrutural por caminho; não certifica todas as regras fiscais, vigência, tipos, escolhas ou cardinalidades efetivas. Nenhuma correção automática.')
             report['reviewQueue']=review_queue(rows,results,paths)
             code=0
     except Exception as e: report.update(status='falha',message=str(e)[:1000]);code=2

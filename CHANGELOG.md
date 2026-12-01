@@ -1,3 +1,10 @@
+## V2.3.39-beta.1 — 01/12/2026
+- Auditoria individual de todos os registros da projeção saneada, inclusive na ausência do pacote.
+- Indicadores de cobertura com denominadores explícitos, evidências de candidatos e manifesto SHA-256 dos XSD usados.
+- Exportação CSV na Central de Atualizações e manutenção do JSON.
+- Reutilização segura de cookies normais na coleta XSD.
+- Validação real pendente: ZIP oficial 010h v.1.03 indisponível no ambiente.
+
 ## V2.3.38-beta.1 — 01/12/2026
 - Saneamento documental NF-e: histórico separado, variantes monofásicas identificadas e ramos órfãos sinalizados.
 - Importador preserva marcação de exclusão; auditoria não confirma vigência por coincidência de XPath.

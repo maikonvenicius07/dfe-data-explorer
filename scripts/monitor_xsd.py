@@ -6,7 +6,8 @@ import argparse, copy, gzip, hashlib, io, json, re, sys, zipfile
 from pathlib import Path, PurePosixPath
 from collections import Counter
 from urllib.parse import urljoin, urlsplit, parse_qs
-from urllib.request import Request, build_opener, HTTPRedirectHandler
+from urllib.request import Request, build_opener, HTTPRedirectHandler, HTTPCookieProcessor
+from http.cookiejar import CookieJar
 from bs4 import BeautifulSoup
 from lxml import etree
 from catalog_core import atomic_json, now_utc
@@ -36,13 +37,19 @@ class SafeRedirect(HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
         if not allowed(newurl): raise ValueError('Redirecionamento fora das fontes autorizadas')
         return super().redirect_request(req,fp,code,msg,headers,newurl)
-def fetch(u):
-    if not allowed(u): raise ValueError('Fonte não autorizada')
-    with build_opener(SafeRedirect()).open(Request(u,headers={'User-Agent':'DFE-Data-Explorer-XSD-monitor/1.0','Accept-Encoding':'identity'}),timeout=12) as r:
-        if not allowed(r.geturl()): raise ValueError('Fonte final não autorizada')
-        b=r.read(MAX+1)
-    if len(b)>MAX: raise ValueError('Download acima do limite de 16 MiB')
-    return b
+def session_fetcher():
+    # Cookies normais de sessão, em memória, isolados por execução. Não contorna captcha.
+    opener=build_opener(SafeRedirect(),HTTPCookieProcessor(CookieJar()))
+    def fetch_session(u):
+        if not allowed(u): raise ValueError('Fonte não autorizada')
+        with opener.open(Request(u,headers={'User-Agent':'DFE-Data-Explorer-XSD-monitor/1.1','Accept-Encoding':'identity'}),timeout=12) as r:
+            if not allowed(r.geturl()): raise ValueError('Fonte final não autorizada')
+            b=r.read(MAX+1)
+        if len(b)>MAX: raise ValueError('Download acima do limite de 16 MiB')
+        return b
+    return fetch_session
+
+def fetch(u): return session_fetcher()(u)
 
 def sources(family):
     _,folder,extra=FAMILIES[family]; out=[SV+folder+'/Documentos']
@@ -177,7 +184,8 @@ def monitor_family(family, previous, storage, fetcher, stamp):
     d.update(status='parcial' if errors or not chosen or len(chosen)<len(candidates) or any(not p['url'] for p in pubs) else 'verificado',errors=errors,listedThisCheck=len(pubs),directLinks=len(candidates),packagesChecked=checked,lastPackageCheckAt=stamp if checked else d.get('lastPackageCheckAt'))
     return d
 
-def run(root=ROOT,family='all',fetcher=fetch):
+def run(root=ROOT,family='all',fetcher=None):
+    if fetcher is None: fetcher=session_fetcher()
     file=root/'public/data/xsd_monitoramento.json';state=json.loads(file.read_bytes()) if file.exists() else initial();stamp=now_utc();storage=root/'data/xsd_monitor';ids=FAMILIES if family=='all' else [family]
     for k in ids:
         state['families'][k]=monitor_family(k,state['families'][k],storage,fetcher,stamp)

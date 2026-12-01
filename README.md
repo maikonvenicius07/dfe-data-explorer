@@ -176,3 +176,6 @@ No Portal Nacional NF-e, baixe o pacote original 010h v.1.03 (NT 2026.008 v.1.01
 
 ### V2.3.38 — Saneamento documental
 A Central de Atualizações oferece consulta e exportação do histórico documental excluído da seleção normal. Variantes monofásicas permanecem consultáveis, identificadas com vigência pendente; ramos órfãos não são raízes válidas. O pacote XSD oficial continua necessário. A próxima versão planejada é V2.3.39.
+
+### V2.3.39 — Cobertura e evidências da auditoria XSD
+A Central de Atualizações permite baixar a conferência individual em CSV e JSON. A cobertura distingue os marcadores documentais, os registros elegíveis, os registros examinados contra um pacote e os caminhos correspondentes. A ausência do ZIP é registrada como pendência, nunca como erro de campo ou conformidade. O monitor reutiliza cookies normais de sessão em memória, mantendo a lista de hosts oficiais e os limites de download. Se o portal continuar bloqueando a coleta, baixe o ZIP 010h v.1.03 no Portal Nacional, coloque-o em `data/xsd_manual/nfe/010h_v1.03.zip` e execute `python scripts/nfe_xsd_audit.py` (ou a ação Auditar XSD NF-e). Para visualizar os resultados offline, execute `python scripts/prepare_release.py`. A identidade do pacote manual e a vigência fiscal exigem conferência independente; não há correções automáticas do catálogo.
