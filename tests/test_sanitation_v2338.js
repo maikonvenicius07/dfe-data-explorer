@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const {projectNfe,DiagramState}=require('../public/diagram-state.js');
 const {HierarchicalSelection}=require('../public/selection.js');
-const c=require('../public/data/catalogo_atual.json'),raw=JSON.stringify(c);
+const c=require('../data/snapshots/2026-11-30T18-15-48+00-00-fb20f0096137.json'),raw=JSON.stringify(c);
 const p=projectNfe(c.nodes,c.metadata),d=new DiagramState(p.active),sel=new HierarchicalSelection(p.active);
 assert.equal(JSON.stringify(c),raw);assert.equal(p.active.length+p.archived.length,p.all.length);
 assert.deepEqual(p.archived.map(n=>n.id),['B05','B31','B32','B33','B34','K02','K03','K04','K05','O02']);

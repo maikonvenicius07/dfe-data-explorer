@@ -1,3 +1,9 @@
+## V2.3.45.1-beta.1 — 01/12/2026
+- Sincronização completa antes da validação CI.
+- Testes históricos em snapshot preservado; testes dinâmicos do catálogo corrente.
+- Monitor rejeita push concorrente sem rebase; auditoria independente sincroniza HTML offline; validação explicitamente solicitada após atualizações automáticas.
+- Catálogos e pacotes XSD preservados; correção do auditor XSD reservada à V2.3.45.2.
+
 ## V2.3.45-beta.1 — 01/12/2026
 - Auditoria documental consolidada da NF-e/NFC-e, dez verificações de integridade interna e relatório por registro (JSON/CSV).
 - Fase 1 encerrada no roteiro de implementação, sem certificar conformidade fiscal; XSD 010h, W06d.1, variantes e vínculos permanecem na fila de revisão.

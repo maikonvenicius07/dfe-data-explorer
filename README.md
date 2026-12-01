@@ -1,3 +1,5 @@
+> **V2.3.45.1-beta.1 — Correção de CI e sincronização.** Preserve os catálogos e XSD monitorados; execute `python scripts/prepare_release.py` antes de validar/publicar. Regressões históricas fixadas no snapshot de 30/11/2026; verificações dinâmicas no catálogo corrente. Auditor XSD ainda pendente de suporte a inclusão chameleon.
+
 > **V2.3.45-beta.1 — Auditoria documental consolidada da NF-e/NFC-e.** Em Central de Atualizações, abra “Auditoria consolidada da NF-e/NFC-e — Fase 1”. Consulte verificações internas, pendências e cada registro; exporte JSON ou CSV. `node scripts/audit_nfe_final.js` gera relatório e retorna erro se as verificações internas falharem, não é aprovação fiscal ou de publicação. O XSD oficial ainda é necessário. Veja `RELATORIO_TECNICO_V2_3_45.md` e a evidência de entrega `docs/auditoria_nfe_v2345.json`.
 
 > **V2.3.30-beta.1 — construtor visual integrado.** Selecione no Diagrama XML, visualize a árvore correspondente no MOC e imprima o leiaute, o diagrama ou ambos. Expansão não marca registros. Consulte o relatório técnico.

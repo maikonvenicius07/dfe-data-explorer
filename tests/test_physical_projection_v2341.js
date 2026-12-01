@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const {projectNfe,DiagramState,physicalProjection}=require('../public/diagram-state.js');
 const {HierarchicalSelection}=require('../public/selection.js');
-const raw=require('../public/data/catalogo_atual.json'); const snapshot=JSON.stringify(raw);
+const raw=require('../data/snapshots/2026-11-30T18-15-48+00-00-fb20f0096137.json'); const snapshot=JSON.stringify(raw);
 const p=projectNfe(raw.nodes,raw.metadata), map=new Map(p.physical.map(r=>[r.key,r])), nodes=new Map(p.active.map(n=>[n.key,n]));
 assert.equal(JSON.stringify(raw),snapshot);assert.equal(p.active.length,1192);assert.equal(map.size,1192);assert.equal(p.archived.length,10);
 assert.equal(p.physical.filter(r=>r.category==='sequencia').length,64);assert.equal(p.physical.filter(r=>r.category==='controle').length,1);

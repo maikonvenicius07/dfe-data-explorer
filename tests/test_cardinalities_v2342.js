@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const {projectNfe,parseOccurrence,cardinalityProjection}=require('../public/diagram-state.js');
 const {HierarchicalSelection}=require('../public/selection.js');
-const c=require('../public/data/catalogo_atual.json'),p=projectNfe(c.nodes,c.metadata),m=new Map(p.cardinalities.map(r=>[r.key,r]));
+const c=require('../data/snapshots/2026-11-30T18-15-48+00-00-fb20f0096137.json'),p=projectNfe(c.nodes,c.metadata),m=new Map(p.cardinalities.map(r=>[r.key,r]));
 assert.equal(m.size,1192); assert.deepEqual(parseOccurrence(' 0 - 999 '),{min:0,max:999});assert.deepEqual(parseOccurrence('1-n'),{min:1,max:'unbounded'}); for(const x of ['2-1','abc','',null,'1.5-3'])assert.equal(parseOccurrence(x),null);
 assert.equal(p.cardinalities.filter(r=>r.category).length,100);assert.equal(p.cardinalities.filter(r=>r.category==='CG').length+p.cardinalities.filter(r=>r.category==='CE').length,100);
 assert.equal(m.get('C02').interpretation,'condicional-alternativa');assert(m.get('C02').relatedAlternativeKeys.includes('C02a'));assert.equal(m.get('C02').familyStatus,'candidatos-mesmo-pai-nao-confirmados');
