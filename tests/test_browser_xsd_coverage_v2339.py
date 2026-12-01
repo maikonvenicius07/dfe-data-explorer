@@ -11,8 +11,9 @@ def run():
   p.set_content(html,wait_until='load');p.wait_for_selector('#diagramSvg [data-node-key]')
   p.locator('[data-view="atualizacoes"]').click();p.locator('summary').filter(has_text='Auditoria estrutural MOC').click()
   p.wait_for_function("document.querySelector('#nfeXsdAuditDetail').textContent.includes('Cobertura:')")
-  report=json.loads((R/'data/auditoria_xsd_nfe.json').read_text());c=report['coverage'];assert c['compared']==0
-  assert f"0 de {c['eligible']}" in p.locator('#nfeXsdAuditDetail').inner_text()
+  report=json.loads((R/'data/auditoria_xsd_nfe.json').read_text());c=report['coverage']
+  assert c['compared'] in (0,c['eligible'])
+  assert f"{c['compared']} de {c['eligible']}" in p.locator('#nfeXsdAuditDetail').inner_text()
   with p.expect_download() as dl:p.locator('#downloadNfeAuditCsv').click()
   with open(dl.value.path(),encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f,delimiter=';'))
   assert len(rows)==c['projected'] and sum(x['Situação']=='aguardando-pacote' for x in rows)==c['waiting']

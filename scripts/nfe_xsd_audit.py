@@ -30,26 +30,36 @@ def load(raw,entry=None):
         if len(choices)!=1: raise ValueError('Entrada NF-e 4.00 ausente ou ambígua; informe --entry')
         entry=choices[0]
     if entry not in choices: raise ValueError('Entrada deve ser nfe_v4.00.xsd existente no ZIP')
-    docs={}; deps={}
-    def visit(p):
-        if p in docs: return
-        root=E.fromstring(files[p],parser()); docs[p]=root; deps[p]=[]
+    # A no-targetNamespace include adopts the effective namespace of its includer.
+    # Key by physical file AND effective namespace: the same file may be reused
+    # in distinct namespace contexts. Keep original bytes for compilation/evidence.
+    docs={}
+    def visit(p,effective):
+        key=(p,effective)
+        if key in docs: return
+        root=E.fromstring(files[p],parser()); docs[key]=root
+        if len(docs)>256: raise ValueError('Limite de contextos XSD excedido')
         for el in root:
             if el.tag not in (XS+'include',XS+'import',XS+'redefine',XS+'override'): continue
             if el.tag in (XS+'redefine',XS+'override'): raise ValueError('Redefine/override não suportado')
             loc=el.get('schemaLocation',''); u=urlsplit(loc)
-            if not loc or u.scheme or u.netloc or u.query or u.fragment or loc.startswith('/') or '\\' in loc or '%' in loc: raise ValueError('Dependência XSD não local: '+loc)
+            if not loc or u.scheme or u.netloc or u.query or u.fragment or loc.startswith('/') or chr(92) in loc or '%' in loc: raise ValueError('Dependência XSD não local: '+loc)
             target=posixpath.normpath(posixpath.join(posixpath.dirname(p),loc))
             if target not in files: raise ValueError('Dependência ausente: '+target)
             other=E.fromstring(files[target],parser()); ns=other.get('targetNamespace','')
-            if el.tag==XS+'include' and ns!=root.get('targetNamespace',''): raise ValueError('Include sem namespace equivalente (chameleon não suportado)')
-            if el.tag==XS+'import' and ns!=el.get('namespace',''): raise ValueError('Namespace importado divergente')
-            deps[p].append(target); visit(target)
-    visit(entry)
+            if el.tag==XS+'include':
+                if ns and ns!=effective: raise ValueError('Include com namespace incompatível')
+                next_ns=effective
+            else:
+                if ns!=el.get('namespace','') or ns==effective: raise ValueError('Namespace importado divergente')
+                next_ns=ns
+            visit(target,next_ns)
+    visit(entry,NS)
+    reachable={file for file,ns in docs}
     class Local(E.Resolver):
         def resolve(self,url,pubid,context):
             u=urlsplit(url); name=unquote(u.path).removeprefix('/schemas/')
-            if u.scheme!='file' or u.netloc or not u.path.startswith('/schemas/') or name not in docs: raise IOError('Dependência fora do pacote: '+url)
+            if u.scheme!='file' or u.netloc or not u.path.startswith('/schemas/') or name not in reachable: raise IOError('Dependência fora do pacote: '+url)
             return self.resolve_string(files[name],context,base_url='file:///schemas/'+name)
     p=parser(); p.resolvers.add(Local()); root=E.fromstring(files[entry],p,base_url='file:///schemas/'+entry)
     if root.get('targetNamespace')!=NS or not any(e.get('name')=='NFe' for e in root.findall(XS+'element')): raise ValueError('Entrada não declara a raiz NFe no namespace fiscal')
@@ -57,21 +67,27 @@ def load(raw,entry=None):
     return entry,docs
 
 def inventory(docs):
-    symbols={}; locations={}; warnings=set(); paths=defaultdict(list); budget=0
-    for file,root in docs.items():
-        ns=root.get('targetNamespace',''); locations[root]=file
+    symbols={}; locations={}; effective_ns={}; warnings=set(); paths=defaultdict(list); budget=0
+    for (file,ns),root in docs.items():
+        locations[root]=file; effective_ns[root]=ns
         for e in root:
             if e.tag in [XS+x for x in ('element','attribute','complexType','simpleType','group','attributeGroup')] and e.get('name'):
                 key=(e.tag[ len(XS):],ns,e.get('name'))
                 if key in symbols: raise ValueError('Declaração global ambígua: '+str(key))
                 symbols[key]=e
+    def resolve_name(e,value):
+        ns,name=qname(e,value)
+        root=e.getroottree().getroot()
+        if not ns and not root.get('targetNamespace') and ':' not in value:
+            ns=effective_ns[root]
+        return ns,name
     def lookup(kind,e,value):
-        ns,n=qname(e,value); k=(kind,ns,n)
+        ns,n=resolve_name(e,value); k=(kind,ns,n)
         if k not in symbols: raise ValueError('Referência não resolvida: '+str(k))
         return symbols[k]
     def namespace(e,global_decl=False,attr=False):
         root=e.getroottree().getroot(); form=e.get('form',root.get('attributeFormDefault' if attr else 'elementFormDefault','unqualified'))
-        return root.get('targetNamespace','') if global_decl or form=='qualified' else ''
+        return effective_ns[root] if global_decl or form=='qualified' else ''
     def record(e,decl,path,ns_chain,ctx,attr=False,glob=False,particles=()):
         nonlocal budget
         budget+=1
@@ -81,12 +97,18 @@ def inventory(docs):
         if attr: mn,mx=('1' if e.get('use')=='required' else '0'),'1'
         else: mn,mx=e.get('minOccurs','1'),e.get('maxOccurs','1')
         if attr and e.get('use')=='prohibited': return
-        paths['/'+ '/'.join(local)].append({'namespacePath':list(qualified),'file':locations[decl.getroottree().getroot()],'line':decl.sourceline,'minOccurs':mn,'maxOccurs':mx,'context':list(ctx),'particles':list(particles),'type':decl.get('type'),'attribute':attr})
+        type_info=None
+        if decl.get('type'):
+            tns,tname=resolve_name(decl,decl.get('type'))
+            td=symbols.get(('simpleType',tns,tname))
+            if td is None: td=symbols.get(('complexType',tns,tname))
+            type_info={'namespace':tns,'name':tname,'file':locations[td.getroottree().getroot()] if td is not None else None,'line':td.sourceline if td is not None else None}
+        paths['/'+ '/'.join(local)].append({'namespacePath':list(qualified),'file':locations[decl.getroottree().getroot()],'line':decl.sourceline,'minOccurs':mn,'maxOccurs':mx,'context':list(ctx),'particles':list(particles),'type':decl.get('type'),'typeEvidence':type_info,'attribute':attr})
         if not attr: content(decl,local,qualified,(),set())
     def content(decl,path,nsp,ctx,stack):
         t=decl.get('type')
         if t:
-            ns,name=qname(decl,t)
+            ns,name=resolve_name(decl,t)
             if ns==XS[1:-1] or ('simpleType',ns,name) in symbols: return
             walk(symbols.get(('complexType',ns,name)),path,nsp,ctx,stack)
         else:
@@ -115,7 +137,7 @@ def inventory(docs):
             site={'kind':kind,'file':locations[el.getroottree().getroot()],'line':el.sourceline,'declaration':el.getroottree().getpath(el),'minOccurs':el.get('minOccurs','1'),'maxOccurs':el.get('maxOccurs','1')}
             walk(lookup(kind,el,el.get('ref')),path,nsp,newctx,stack,particles+(site,));return
         if kind=='extension' and el.get('base'):
-            ns,name=qname(el,el.get('base')); base=symbols.get(('complexType',ns,name))
+            ns,name=resolve_name(el,el.get('base')); base=symbols.get(('complexType',ns,name))
             if base is not None: walk(base,path,nsp,ctx+('extension',),stack,particles)
         if kind=='restriction': warnings.add('Restrição de tipo complexo: revisar herança em /'+'/'.join(path))
         if kind in ('sequence','choice','all'):
@@ -181,8 +203,8 @@ def file_manifest(raw,docs):
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         names={str(PurePosixPath(e.filename.replace('\\','/'))):e for e in z.infolist() if not e.is_dir()}
         return [{'file':name,'sha256':hashlib.sha256(z.read(names[name])).hexdigest(),
-                 'namespace':root.get('targetNamespace',''),'bytes':names[name].file_size}
-                for name,root in sorted(docs.items())]
+                 'namespace':root.get('targetNamespace',''),'effectiveNamespace':ns,'chameleon':not root.get('targetNamespace') and bool(ns),'bytes':names[name].file_size}
+                for (name,ns),root in sorted(docs.items())]
 
 def choose_monitor():
     state=json.loads((ROOT/'public/data/xsd_monitoramento.json').read_bytes());packages=state['families']['nfe']['packages'].values()
@@ -219,7 +241,7 @@ def monitor_diagnostic():
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--zip',type=Path);p.add_argument('--entry');p.add_argument('--catalog',type=Path,default=ROOT/'public/data/catalogo_atual.json');p.add_argument('--output',type=Path,default=ROOT/'public/data/auditoria_xsd_nfe.json');a=p.parse_args()
-    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.44','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
+    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.45.2','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
     report['monitor']=monitor_diagnostic()
     report['reviewQueue']=review_queue(rows)
     report['results']=waiting_rows(rows)
@@ -236,7 +258,7 @@ def main():
         else:
             report['package']={'title':meta['title'],'source':meta.get('url') or meta.get('source'),'sha256':hashlib.sha256(raw).hexdigest(),'provenance':'manual' if manual else 'monitor oficial','releaseVerifiedByContent':False}
             entry,docs=load(raw,a.entry);paths,warnings=inventory(docs);results,extra=compare(rows,paths)
-            report.update(status='comparacao-executada',entry=entry,files=sorted(docs),schemaCompiled=True,fileManifest=file_manifest(raw,docs),coverage=coverage(results),counts=dict(Counter(r['status'] for r in results)),cardinalityCounts=dict(Counter(r['cardinality'] for r in results if 'cardinality' in r)),pathsCount=len(paths),warnings=warnings,results=results,xsdPathsWithoutMocMatch=extra,message='Comparação estrutural por caminho; não certifica todas as regras fiscais, vigência, tipos, escolhas ou cardinalidades efetivas. Nenhuma correção automática.')
+            report.update(status='comparacao-executada',entry=entry,files=sorted({file for file,ns in docs}),schemaCompiled=True,fileManifest=file_manifest(raw,docs),coverage=coverage(results),counts=dict(Counter(r['status'] for r in results)),cardinalityCounts=dict(Counter(r['cardinality'] for r in results if 'cardinality' in r)),pathsCount=len(paths),warnings=warnings,results=results,xsdPathsWithoutMocMatch=extra,message='Comparação estrutural por caminho; não certifica todas as regras fiscais, vigência, tipos, escolhas ou cardinalidades efetivas. Nenhuma correção automática.')
             report['reviewQueue']=review_queue(rows,results,paths)
             code=0
     except Exception as e: report.update(status='falha',message=str(e)[:1000]);code=2

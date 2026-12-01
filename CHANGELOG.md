@@ -1,3 +1,8 @@
+## V2.3.45.2-beta.1 — 01/12/2026
+- Suporte a inclusão XSD sem targetNamespace e contextos efetivos de namespace distintos; resolução de referências e tipos compartilhados.
+- Comparação executada com pacote monitorado PL_010h_v1.03; evidências de tipo, arquivo e linha.
+- Testes de regressão sintéticos e pacote real quando disponível. Nenhuma alteração fiscal automática.
+
 ## V2.3.45.1-beta.1 — 01/12/2026
 - Sincronização completa antes da validação CI.
 - Testes históricos em snapshot preservado; testes dinâmicos do catálogo corrente.

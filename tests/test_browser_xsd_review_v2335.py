@@ -11,8 +11,7 @@ def run():
         p.set_content(html,wait_until='load');p.wait_for_selector('#diagramSvg [data-node-key]')
         p.locator('[data-view="atualizacoes"]').click();p.locator('summary').filter(has_text='Auditoria estrutural MOC').click()
         p.wait_for_function("document.querySelector('#nfeXsdAuditDetail').textContent.includes('Vínculos prioritários')")
-        assert 'Aguardando pacote XSD' in p.locator('#nfeXsdAuditStatus').inner_text()
-        report=json.loads((R/'data/auditoria_xsd_nfe.json').read_text());assert p.locator('#nfeXsdAuditDetail tbody tr').count()==len(report['reviewQueue'])
+        report=json.loads((R/'data/auditoria_xsd_nfe.json').read_text());assert {'comparacao-executada':'Comparação por caminho executada','aguardando-pacote':'Aguardando pacote XSD','falha':'Falha na auditoria'}[report['status']] in p.locator('#nfeXsdAuditStatus').inner_text();assert p.locator('#nfeXsdAuditDetail tbody tr').count()==len(report['reviewQueue'])
         with p.expect_download() as dl:p.locator('#downloadNfeAudit').click()
         assert json.loads(Path(dl.value.path()).read_text())==report
         assert not errors,errors
