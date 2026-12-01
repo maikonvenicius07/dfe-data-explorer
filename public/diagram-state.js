@@ -72,6 +72,25 @@ function complementVA(rows,metadata){
 }
 // Derive a documentary candidate only from the explicit graph. Never infer via a global tag lookup.
 function documentaryPath(n,map){const seen=new Set(),parts=[];let q=n;while(q){if(seen.has(q.key)||q.controlMarker)return null;seen.add(q.key);if(!q.sequenceMarker)parts.unshift((['A','ID'].includes(q.kind)?'@':'')+q.tag);if(!q.parentKey)return q.id==='ROOT'&&q.tag==='NFe'&&!n.sequenceMarker?'/'+parts.join('/'):null;q=map.get(q.parentKey);}return null;}
+// V2.3.41: independent indicative XML projection. Never modify documentary edges or selection.
+function physicalProjection(rows){
+ const map=new Map(rows.map(n=>[n.key,n]));
+ const kind=n=>n.controlMarker||n.kind==='RC'?'controle':n.sequenceMarker||isSequence(n)?'sequencia': ['A','ID'].includes(n.kind)?'atributo':n.id==='ROOT'&&n.tag==='NFe'?'raiz':isStructural(n)?'grupo':'elemento';
+ return rows.map(n=>{
+  const chain=[],seen=new Set();let q=n,connected=false;
+  while(q&&!seen.has(q.key)){seen.add(q.key);chain.unshift(q);if(!q.parentKey){connected=kind(q)==='raiz';break;}q=map.get(q.parentKey);}
+  const category=kind(n),onlyDoc=['controle','sequencia'].includes(category),physical=chain.filter(x=>!['controle','sequencia'].includes(kind(x)));
+  const invalid=chain.some((x,i)=>i<chain.length-1&&['atributo','elemento','controle'].includes(kind(x)));
+  const usable=connected&&!invalid&&!onlyDoc;
+  const parent=usable?physical.at(-2):null,attr=category==='atributo';
+  const uncertain=chain.some(x=>x.hierarchyIssue||x.pathUnverified||x.pendingBranch||x.complementBranch||x.variantCode);
+  return {key:n.key,category,documentaryDepth:connected?chain.length-1:null,documentaryParentKey:n.parentKey||null,
+   physicalParentKey:parent?.key||null,physicalParentTag:parent?.tag||null,physicalDepth:usable&&!attr?physical.length-1:null,ownerDepth:usable&&attr?physical.length-2:null,
+   physicalPath:usable?'/'+physical.map(x=>(kind(x)==='atributo'?'@':'')+x.tag).join('/'):null,
+   sequenceKeys:chain.filter(x=>kind(x)==='sequencia').map(x=>x.key),
+   physicalStatus:onlyDoc?'somente-documental':!usable?'sem-caminho-resolvido':uncertain?'candidato-pendente':'indicativo-moc',xsdValidated:false};
+ });
+}
 // V2.3.38: documentary classification is separate from source records and selection.
 function projectNfe(rows,metadata){
  const all=resolveNfe(prepareNfe(complementVA(rows,metadata),metadata));
@@ -97,7 +116,8 @@ function projectNfe(rows,metadata){
   if(n.historicalReason)n.xpath=null;
  }
  const archived=all.filter(n=>n.historicalReason),active=all.filter(n=>!n.historicalReason);
- return {active,archived,all};
+ const physical=physicalProjection(active);
+ return {active,archived,all,physical};
 }
 class DiagramState{
  constructor(nodes){this.reset(nodes)}
@@ -111,5 +131,5 @@ class DiagramState{
  branchRoots(group,focus){if(focus&&this.map.has(focus))return [focus];if(group==='__ALL__'){const r=this.nodes.filter(n=>n.id==='ROOT');return this.nodes.some(n=>n.sourceSection)?this.nodes.filter(n=>!this.parent.has(n.key)).map(n=>n.key):r.length?r.map(n=>n.key):this.nodes.filter(n=>!this.parent.has(n.key)).map(n=>n.key)}const scoped=this.nodes.filter(n=>n.group===group),set=new Set(scoped.map(n=>n.key));return scoped.filter(n=>!set.has(this.parent.get(n.key))).map(n=>n.key)}
  visible(group,focus,all=false){const items=[],seen=new Set(),roots=this.branchRoots(group,focus),stack=roots.map(key=>({key,d:0})).reverse();while(stack.length){const {key,d}=stack.pop();if(seen.has(key))continue;seen.add(key);const n=this.map.get(key);if(!n)continue;if(group!=='__ALL__'&&n.group!==group)continue;items.push({n,d});if(all||this.open.has(key)){const kids=this.children.get(key)||[];for(let i=kids.length-1;i>=0;i--)stack.push({key:kids[i],d:d+1})}}return items}
 }
-return {DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe};
+return {DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe,physicalProjection};
 });

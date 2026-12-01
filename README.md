@@ -182,3 +182,7 @@ A Central de Atualizações permite baixar a conferência individual em CSV e JS
 
 ### V2.3.40 — Correção hierárquica parcial
 O grupo VA foi complementado pela NT 2021.004 v.1.31, seção 3.4, somente quando o padrão exato de omissão do MOC alvo é encontrado. Os sete registros do ramo são identificados como complemento documental (vigência XSD pendente), e nenhum recebe XPath confirmado. A ficha técnica distingue caminho documental e XPath. O pacote oficial 010h v.1.03 permanece necessário.
+
+
+## V2.3.41 — MOC × XML indicativo
+Em Diagrama XML > Opções avançadas > Comparar hierarquia MOC × XML (indicativa), consulte os pais e níveis das duas estruturas, pesquise ou filtre categorias e exporte o JSON. A ficha técnica e as colunas opcionais do dicionário também mostram essas informações. N0, N1… do diagrama e MOC continuam documentais. Atributos têm nível do proprietário; sequências e controles não possuem caminho físico. A consulta não altera o grafo de navegação, seleção, expansão nem impressão. Nenhum caminho candidato constitui confirmação XSD.

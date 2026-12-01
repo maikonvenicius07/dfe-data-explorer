@@ -1,3 +1,7 @@
+## V2.3.41-beta.1 — 01/12/2026
+- Projeção XML indicativa independente da árvore documental MOC, sem transformar sequências e controles em tags.
+- Consulta comparativa, ficha técnica, colunas opcionais no dicionário e exportação JSON; seleção estrita e grafo documental preservados.
+
 ## V2.3.40-beta.1 — 01/12/2026
 - Recuperação documental condicionada VA01–VA04, com fonte oficial anterior e aviso de XSD pendente. Caminho documental separado do XPath.
 - Um ramo órfão reintegrado documentalmente; não certifica a hierarquia física.
