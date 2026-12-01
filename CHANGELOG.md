@@ -1,3 +1,8 @@
+## V2.3.43-beta.1 — 01/12/2026
+- Auditoria documental dos grupos tributários NF-e/NFC-e por contexto hierárquico, com pesquisa, filtros, modalidades e exportação JSON.
+- Referências item × totalizador com escopo e fonte; alerta de ausência de W06d.1 no catálogo local comparado ao MOC online.
+- Mantém seleção estrita, catálogos e hierarquia; certificação XSD e regras fiscais completas pendentes.
+
 ## V2.3.42-beta.1 — 01/12/2026
 - Consulta de cardinalidades documentais e alternativas CG/CE, independente da seleção.
 - Identificação de contexto opcional, repetitivo e alternativo; evidências de compositores no auditor XSD.
