@@ -1,3 +1,8 @@
+## V2.3.38-beta.1 — 01/12/2026
+- Saneamento documental NF-e: histórico separado, variantes monofásicas identificadas e ramos órfãos sinalizados.
+- Importador preserva marcação de exclusão; auditoria não confirma vigência por coincidência de XPath.
+- Seleção e impressão estritas da V2.3.37.1 preservadas.
+
 ## V2.3.37.1-beta.1 — 01/12/2026
 - Hotfix: MOC selecionado, prévia, mapa opcional e PDF usam exclusivamente os registros marcados.
 - Ancestrais continuam disponíveis no grafo e como referência mínima de navegação no diagrama, sem registros extras no relatório.

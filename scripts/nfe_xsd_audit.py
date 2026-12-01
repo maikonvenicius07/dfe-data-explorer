@@ -125,7 +125,7 @@ def inventory(docs):
     return dict(paths),sorted(warnings)
 
 def project(catfile):
-    js="""const fs=require('node:fs');const {prepareNfe,resolveNfe}=require('./public/diagram-state.js');const c=JSON.parse(fs.readFileSync(process.argv[1]));console.log(JSON.stringify(resolveNfe(prepareNfe(c.nodes.map(n=>({...n,group:n.mocGroup||'MOC'})),c.metadata))));"""
+    js="""const fs=require('node:fs');const {projectNfe}=require('./public/diagram-state.js');const c=JSON.parse(fs.readFileSync(process.argv[1]));console.log(JSON.stringify(projectNfe(c.nodes.map(n=>({...n,group:n.mocGroup||'MOC'})),c.metadata).active));"""
     return json.loads(subprocess.check_output(['node','-e',js,str(catfile.resolve())],cwd=ROOT))
 
 def compare(rows,paths):
@@ -137,6 +137,8 @@ def compare(rows,paths):
             r['status']='marcador-documental';results.append(r);continue
         tag=('@' if n.get('kind') in ('A','ID') else '')+n['tag']; path=n.get('xpath'); candidates=byname.get(tag,[])
         r['candidates']=candidates
+        if n.get('variantCode'):
+            r.update(status='variante-vigencia-pendente',variantCode=n['variantCode']);results.append(r);continue
         if path and path in paths and len(paths[path])==1:
             r['status']='caminho-correspondente'; r['xsd']=paths[path]; matched.add(path)
             # MOC paths are unqualified; record namespaces without claiming namespace equivalence.
@@ -189,7 +191,7 @@ def monitor_diagnostic():
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--zip',type=Path);p.add_argument('--entry');p.add_argument('--catalog',type=Path,default=ROOT/'public/data/catalogo_atual.json');p.add_argument('--output',type=Path,default=ROOT/'public/data/auditoria_xsd_nfe.json');a=p.parse_args()
-    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.35','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
+    cat=json.loads(a.catalog.read_bytes());rows=project(a.catalog);report={'schemaVersion':1,'engine':'2.3.38','catalogReference':cat['metadata'].get('technicalNote'),'catalogSourceHash':cat['metadata'].get('sourceHash'),'catalogSha256':hashlib.sha256(a.catalog.read_bytes()).hexdigest(),'projectedRows':len(rows),'mocWarnings':[{'id':r['id'],'tag':r['tag'],'order':r.get('order'),'issue':r['hierarchyIssue']} for r in rows if r.get('hierarchyIssue')],'xsdValidated':False,'targetRelease':'010h v.1.03 / NT 2026.008 v.1.01','status':'aguardando-pacote'}
     report['monitor']=monitor_diagnostic()
     report['reviewQueue']=review_queue(rows)
     code=3

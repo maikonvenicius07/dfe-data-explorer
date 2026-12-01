@@ -27,7 +27,7 @@ def run():
     text='\n'.join(pg.get_text() for pg in f)
     for v in expected:assert v in text,(v,text[:1200])
     for v in absent:assert v not in text,(v,text[:1200])
-    assert 'V2.3.37.1' in text
+    assert 'V'+(R.parent/'VERSION').read_text().strip().split('-')[0] in text
   assert count()==0;step('impressao');assert p.locator('#btnDownloadPdf').is_disabled() and not keys('#printDocument tr[data-key]');step('diagrama')
   p.locator('#diagramSearchPanel summary').click();pick('N01');assert count()==1
   step('moc');assert keys('#mocTables tr[data-key]')=={'N01'};assert p.locator('[data-moc-print="N01"]').is_checked()

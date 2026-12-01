@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "engine": "2.3.35",
+  "engine": "2.3.38",
   "catalogReference": "NT 2026.008 v.1.01",
   "catalogSourceHash": "98b22f2a199f1e5e6897acde98c8a009103b5719deef443d2e0bb07be46be8bd",
   "catalogSha256": "6925389325b8ed76b133d00ebfb0626b027c83f5782d3e384d1acaeee0ea8110",
-  "projectedRows": 1198,
+  "projectedRows": 1188,
   "mocWarnings": [
     {
       "id": "N26b",
@@ -41,7 +41,7 @@
   "targetRelease": "010h v.1.03 / NT 2026.008 v.1.01",
   "status": "aguardando-pacote",
   "monitor": {
-    "lastCheckAt": "2026-12-01T00:06:14+00:00",
+    "lastCheckAt": "2026-11-30T18:18:02+00:00",
     "status": "parcial",
     "publications": 28,
     "directLinks": 0,

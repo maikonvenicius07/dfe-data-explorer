@@ -26,6 +26,14 @@ def text_of(cell):
     val=cell.get_text(' ',strip=False).replace('\xa0',' ')
     return re.sub(r'\n\s*\n+', '\n', re.sub(r'[ \t]+',' ',val)).strip()
 
+def fully_struck(cell):
+    """Only classify when every non-whitespace character belongs to struck markup."""
+    from bs4 import NavigableString
+    def marked(node):
+        return any(getattr(a,'name',None) in ('s','strike','del') or re.search(r'text-decoration(?:-line)?\s*:[^;]*line-through',str(getattr(a,'attrs',{}).get('style','')),re.I) for a in [node.parent,*node.parents] if getattr(a,'name',None))
+    parts=[x for x in cell.descendants if isinstance(x,NavigableString) and x.strip()]
+    return bool(parts) and all(marked(x) for x in parts)
+
 def is_group_title(txt):
     m=re.match(r'^Grupo\s+([A-Z]{1,3}\d*[a-z]?)\s*[.\-–:]\s*(.*)$',txt,re.I)
     return m
@@ -63,6 +71,7 @@ def parse_moc(html_text: str, url: str=OFFICIAL_URL):
         for tr in trs:
             cells=tr.find_all(['td','th'],recursive=False)
             if len(cells)<10:continue
+            struck=fully_struck(cells[1]) and fully_struck(cells[2])
             vals=[text_of(c) for c in cells[:10]]
             order,idv,field,desc,ele,pai,typ,ocor,tam,obs=vals
             if not idv or (idv=='ID' and field=='Campo') or order.startswith('---'):continue
@@ -76,6 +85,8 @@ def parse_moc(html_text: str, url: str=OFFICIAL_URL):
                 'kind':ele,'parent':pai,'type':typ,'occur':ocor,'length':tam,
                 'observation':obs,'mocGroup':group,'source':url
             }
+            if struck:
+                row.update(mocHistorical=True,mocHistoricalReason="ID e campo integralmente riscados no MOC")
             rows.append(row)
     if not rows: raise ValueError('Nenhuma tabela oficial de dez colunas encontrada. Preservada a versão anterior.')
     # Distinguish duplicate official IDs without pretending there is a canonical unique ID
@@ -144,7 +155,7 @@ def quality_gate(new,old=None,min_rows=350,min_ratio=.70):
     return True
 
 def comparable(node):
-    return {k:node.get(k,'') for k in ('order','officialId','tag','description','kind','parent','type','occur','length','observation','mocGroup')}
+    return {k:node.get(k,'') for k in ('order','officialId','tag','description','kind','parent','type','occur','length','observation','mocGroup','mocHistorical','mocHistoricalReason')}
 
 def diff_catalogs(old,new):
     a={x['key']:comparable(x) for x in old.get('nodes',[]) if x.get('key')}

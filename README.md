@@ -173,3 +173,6 @@ Pacote de referência: 010h v.1.03, NT 2026.008 v.1.01. A auditoria não altera 
 ### V2.3.35 — Auditoria independente XSD NF-e
 
 No Portal Nacional NF-e, baixe o pacote original 010h v.1.03 (NT 2026.008 v.1.01). Envie o ZIP sem extrair para `data/xsd_manual/nfe/010h_v1.03.zip` na branch main. A ação **Auditar XSD NF-e** executa automaticamente nesse push ou manualmente em Actions, sem atualizar todos os manuais. O relatório fica no artefato `auditoria-xsd-nfe` e, após publicação, na Central de Atualizações > Auditoria estrutural MOC × XSD. A fila de revisão mostra candidatos, não correções automáticas. O auditor não certifica a procedência de arquivo manual, vigência ou regras fiscais. A referência alvo deve coincidir com o MOC.
+
+### V2.3.38 — Saneamento documental
+A Central de Atualizações oferece consulta e exportação do histórico documental excluído da seleção normal. Variantes monofásicas permanecem consultáveis, identificadas com vigência pendente; ramos órfãos não são raízes válidas. O pacote XSD oficial continua necessário. A próxima versão planejada é V2.3.39.

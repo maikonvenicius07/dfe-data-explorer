@@ -11,7 +11,7 @@ from import_documents import SOURCES, url, fetch, extract, validate_source_cover
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCUMENTS = {'nfe': ('NF-e e NFC-e', OFFICIAL_URL), **{k:(v[0],url(k)) for k,v in SOURCES.items()}}
-FIELDS = ('order','officialId','tag','description','kind','parent','officialParent','type','occur','length','observation','mocGroup','sourceSection','sourceLevel','sourceHierarchyPath','sourceValues','original','hierarchyIssue','nonXmlMarker','sourceRootWrapper')
+FIELDS = ('order','officialId','tag','description','kind','parent','officialParent','type','occur','length','observation','mocGroup','sourceSection','sourceLevel','sourceHierarchyPath','sourceValues','original','hierarchyIssue','nonXmlMarker','sourceRootWrapper','mocHistorical','mocHistoricalReason')
 META = ('technicalNote','publicationDate','manualReference')
 
 def load(path, default=None):

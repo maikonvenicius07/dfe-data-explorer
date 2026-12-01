@@ -54,6 +54,30 @@ function resolveNfe(nodes){
  for(const n of nodes){let x=n,parts=[],seen=new Set(),valid=true;while(x){if(seen.has(x.key)||x.hierarchyIssue||x.pathUnverified||x.controlMarker){valid=false;break;}seen.add(x.key);if(!x.sequenceMarker)parts.unshift((['A','ID'].includes(x.kind)?'@':'')+x.tag);if(!x.parentKey){valid=x.id==='ROOT'&&x.tag==='NFe';break;}x=byKey.get(x.parentKey);if(!x)valid=false;}n.xpath=valid&&!n.sequenceMarker?'/'+parts.join('/'):null;}
  return nodes;
 }
+// V2.3.38: documentary classification is separate from source records and selection.
+function projectNfe(rows,metadata){
+ const all=resolveNfe(prepareNfe(rows.map(n=>({...n})),metadata));
+ const map=new Map(all.map(n=>[n.key,n]));
+ const ancestors=n=>{const a=[],seen=new Set([n.key]);let p=map.get(n.parentKey);while(p&&!seen.has(p.key)){a.push(p);seen.add(p.key);p=map.get(p.parentKey);}return a;};
+ for(const n of all){
+  const obs=String(n.observation||'');
+  if(n.mocHistorical===true)n.historicalReason=n.mocHistoricalReason||'Registro riscado na fonte MOC';
+  else if(/\bexclu[ií]do no leiaute 4[.,]0\b/i.test(obs))n.historicalReason='Excluído no leiaute 4.00 conforme MOC';
+  else if(n.id==='B31'&&n.tag==='gCompraGov'&&/movido para.*grupo BB/i.test(obs)&&all.some(r=>r.id==='BB01'&&r.tag==='gCompraGov'&&r.parent==='B01'))n.historicalReason='Transferido para BB01 conforme MOC';
+ }
+ const variants=all.filter(n=>n.id==='UB84'&&n.tag==='gIBSCBSMono');
+ // Identify by branch content, not by order or the shared ID. Unknown versions remain unclassified.
+ if(variants.length===2){for(const v of variants){const direct=all.filter(n=>n.parentKey===v.key);if(direct.some(n=>n.tag==='gMonoPadrao'))v.variantCode='anterior';else if(all.some(n=>n.tag==='gIBSMonoAdRem'&&ancestors(n).includes(v)))v.variantCode='reformulado';}}
+ for(const n of all){const chain=ancestors(n),history=chain.find(p=>p.historicalReason),variant=[n,...chain].find(p=>p.variantCode),root=chain.at(-1)||n;
+  if(!n.historicalReason&&history)n.historicalReason='Descendente de '+history.id+' — '+history.historicalReason;
+  if(variant){n.variantCode=variant.variantCode;n.variantLabel=variant.variantCode==='anterior'?'Variante anterior (vigência pendente)':'Variante reformulada (vigência pendente)';}
+  // No arbitrary new root or XPath: documentary pending branch stays available for review.
+  n.pendingBranch=Boolean(root.parentUnresolved);n.rootStatus=n.pendingBranch?'pendente':n.controlMarker?'controle':n.id==='ROOT'&&n.tag==='NFe'?'raiz':'vinculado';
+  if(n.historicalReason)n.xpath=null;
+ }
+ const archived=all.filter(n=>n.historicalReason),active=all.filter(n=>!n.historicalReason);
+ return {active,archived,all};
+}
 class DiagramState{
  constructor(nodes){this.reset(nodes)}
  reset(nodes){this.nodes=nodes||[];this.map=new Map(this.nodes.map(n=>[n.key,n]));this.parent=new Map();this.children=new Map();const ids=new Map();for(const n of this.nodes){if(!ids.has(n.id))ids.set(n.id,[]);ids.get(n.id).push(n)}for(const n of this.nodes){const candidates=Object.prototype.hasOwnProperty.call(n,"parentKey")?(this.map.has(n.parentKey)?[this.map.get(n.parentKey)]:[]):ids.get(n.parentRef)||[];if(candidates.length!==1||candidates[0].key===n.key)continue;const p=candidates[0];this.parent.set(n.key,p.key);const arr=this.children.get(p.key)||[];arr.push(n.key);this.children.set(p.key,arr)}this.open=new Set();for(const n of this.nodes)if(n.id==='ROOT'||n.id==='A01')this.open.add(n.key)}
@@ -66,5 +90,5 @@ class DiagramState{
  branchRoots(group,focus){if(focus&&this.map.has(focus))return [focus];if(group==='__ALL__'){const r=this.nodes.filter(n=>n.id==='ROOT');return this.nodes.some(n=>n.sourceSection)?this.nodes.filter(n=>!this.parent.has(n.key)).map(n=>n.key):r.length?r.map(n=>n.key):this.nodes.filter(n=>!this.parent.has(n.key)).map(n=>n.key)}const scoped=this.nodes.filter(n=>n.group===group),set=new Set(scoped.map(n=>n.key));return scoped.filter(n=>!set.has(this.parent.get(n.key))).map(n=>n.key)}
  visible(group,focus,all=false){const items=[],seen=new Set(),roots=this.branchRoots(group,focus),stack=roots.map(key=>({key,d:0})).reverse();while(stack.length){const {key,d}=stack.pop();if(seen.has(key))continue;seen.add(key);const n=this.map.get(key);if(!n)continue;if(group!=='__ALL__'&&n.group!==group)continue;items.push({n,d});if(all||this.open.has(key)){const kids=this.children.get(key)||[];for(let i=kids.length-1;i>=0;i--)stack.push({key:kids[i],d:d+1})}}return items}
 }
-return {DiagramState,resolveNfe,isSequence,prepareNfe};
+return {DiagramState,resolveNfe,isSequence,prepareNfe,projectNfe};
 });
