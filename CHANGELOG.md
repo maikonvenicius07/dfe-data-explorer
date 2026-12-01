@@ -1,3 +1,8 @@
+## V2.3.37.1-beta.1 — 01/12/2026
+- Hotfix: MOC selecionado, prévia, mapa opcional e PDF usam exclusivamente os registros marcados.
+- Ancestrais continuam disponíveis no grafo e como referência mínima de navegação no diagrama, sem registros extras no relatório.
+- Mantidos níveis reais, expansão, seleção, fontes fiscais e roteiro a partir da V2.3.38.
+
 ## V2.3.37-beta.1 — 01/12/2026
 - Etapas Diagrama XML, Leiaute do MOC e Impressão agora são botões de navegação acessíveis.
 - Projeção da seleção no MOC sem expansão automática; acesso à impressão inclusive sem seleção, com orientação.

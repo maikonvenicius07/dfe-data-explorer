@@ -17,15 +17,15 @@ def run():
   for k in ('I05','I08','N02','N04','Q01'):
    p.locator('#diagramSearch').fill(k);p.locator(f'[data-result-reveal="{k}"]').click();p.locator(f'[data-result-check="{k}"]').check()
   assert count()==5
-  step('moc');assert p.locator('#mocOnlySelected').is_checked();assert p.locator('[data-moc-print="I05"]').is_checked();assert p.locator('[data-moc-print="N02"]').is_checked();assert not p.locator('[data-moc-print="H01"]').is_checked()
-  p.locator('[data-moc-toggle="I01"]').click();assert p.locator('[data-moc-print="I05"]').count()==0
+  step('moc');assert p.locator('#mocOnlySelected').is_checked();assert p.locator('[data-moc-print="I05"]').is_checked();assert p.locator('[data-moc-print="N02"]').is_checked();assert p.locator('[data-moc-print="H01"]').count()==0
+  step('diagrama');p.locator('#diagramSvg [data-expand-key="I01"]').click();step('moc');assert p.locator('[data-moc-print="I05"]').count()==0
   for name in ('diagrama','impressao','moc','impressao','diagrama','moc'):
    step(name);assert count()==5;assert 'NF-e e NFC-e' in p.locator('#activeDocumentTitle').inner_text()
    if name=='diagrama':p.wait_for_function('!document.querySelector("#diagramSvg [data-node-key=I05]") && !!document.querySelector("#diagramSvg [data-node-key=N02]")')
    if name=='moc':assert p.locator('[data-moc-print="I05"]').count()==0 and p.locator('[data-moc-print="N02"]').is_checked()
    if name=='impressao':assert p.locator('#printDocument [data-integrated-section=moc] tr[data-key="I05"]').count()==1
    print('Navegação:',name,'OK; seleção 5',flush=True)
-  p.locator('[data-moc-toggle="I01"]').click();assert p.locator('[data-moc-print="I05"]').is_checked();p.locator('[data-moc-toggle="I01"]').click()
+  step('diagrama');p.locator('#diagramSvg [data-expand-key="I01"]').click();step('moc');assert p.locator('[data-moc-print="I05"]').is_checked();step('diagrama');p.locator('#diagramSvg [data-expand-key="I01"]').click();step('moc')
   step('impressao');p.locator('#printVisibility').select_option('visible');assert p.locator('#printDocument tr[data-key="I05"]').count()==0
   step('moc');step('impressao');assert p.locator('#printVisibility').input_value()=='visible';p.locator('#printVisibility').select_option('all')
   for mode in ('moc','diagram','both'):
