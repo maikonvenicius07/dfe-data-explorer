@@ -21,7 +21,7 @@ def run():
   edges=p.locator('#printDocument [data-print-edge]').evaluate_all('(els)=>els.map(e=>e.getAttribute("d"))');assert edges and all(' H' in x and ' V' in x and ' C' not in x for x in edges)
   with p.expect_download() as dl:p.locator('#btnDownloadPdf').click()
   with fitz.open(dl.value.path()) as doc:
-   text='\n'.join(pg.get_text() for pg in doc);assert 'ICMS00' in text and 'V2.3.47' in text and 'infNFe' not in text
+   text='\n'.join(pg.get_text() for pg in doc);assert 'ICMS00' in text and ('V'+(R.parent/'VERSION').read_text().strip().split('-')[0]) in text and 'infNFe' not in text
   # Multi-page branch report: exact set, no implicit ancestors, title unbroken.
   p.locator('button[data-flow-step="diagrama"]').click();p.locator('#diagramSearchPanel summary').click();p.locator('#diagramSearch').fill('N02');p.locator('[data-result-branch="N02"]').click();p.locator('#diagramSearch').fill('ICMS20');p.locator('[data-result-branch]').first.click();p.locator('#diagramSearchPanel summary').click()
   p.locator('button[data-flow-step="impressao"]').click();p.locator('#printOutputKind').select_option('moc');expected=set(p.locator('#printDocument tr[data-key]').evaluate_all('(els)=>els.map(e=>e.dataset.key)'));assert len(expected)>10

@@ -1,3 +1,8 @@
+## V2.3.48-beta.1 — 02/12/2026
+- Paginação vertical e compacta: altura individual das caixas, título em uma linha, referência apenas de pais selecionados, contagem de registros primários e continuação por fragmento.
+- Aproveitamento do papel com agrupamento de fragmentos quando HTML e PDF vetorial cabem na mesma página; reserva para o cabeçalho inicial e aviso de fonte pequena.
+- Navegação na prévia por página sem mudar a seleção; preservados MOC, XSD, impressão estrita e dados.
+
 ## V2.3.47-beta.1 — 02/12/2026
 - Controles compactos de zoom, ajuste e centralização fora das opções avançadas; disponíveis em tela cheia.
 - Zoom ancorado, sem reconstrução SVG; pesquisa paginada com correspondências exatas priorizadas; arraste seguro.
