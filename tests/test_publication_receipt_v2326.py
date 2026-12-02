@@ -24,7 +24,7 @@ def test_real_catalogs_and_bytes(package):
     p,r=package
     assert set(r['documents'])==set(DOCS)
     assert sum(d['rows'] for d in r['documents'].values())==sum(len(json.loads((p/d['path']).read_bytes())['nodes']) for d in r['documents'].values())
-    assert r['version']==(R/'VERSION').read_text().strip() and len(r['files'])==24+int((p/'data/auditoria_xsd_nfe.json').exists())
+    assert r['version']==(R/'VERSION').read_text().strip() and len(r['files'])==24+int((p/'data/auditoria_xsd_nfe.json').exists())+int((p/'data/saude_monitoramento.json').exists())
     assert verify_once('https://example.test/dfe-data-explorer/public/',r,server(p))==len(r['files'])
 
 def test_old_commit_and_receipt_rejected(package):

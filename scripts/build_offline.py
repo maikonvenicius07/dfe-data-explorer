@@ -40,5 +40,9 @@ audit=PUBLIC/'data/auditoria_xsd_nfe.json'
 if audit.exists():
     payload=json.dumps(json.loads(audit.read_text(encoding='utf8')),ensure_ascii=False).replace('<','\\u003c')
     html=html.replace('</head>','<script id="offlineNfeXsdAudit" type="application/json">'+payload+'</script></head>',1)
+health=PUBLIC/'data/saude_monitoramento.json'
+if health.exists():
+    payload=json.dumps(json.loads(health.read_text(encoding='utf8')),ensure_ascii=False).replace('<','\\u003c')
+    html=html.replace('</head>','<script id="offlineMonitorHealth" type="application/json">'+payload+'</script></head>',1)
 (PUBLIC/'EXPLORADOR_OFFLINE_COMPLETO.html').write_text(html,encoding='utf8')
 print('HTML offline gerado:',len(html),'caracteres')

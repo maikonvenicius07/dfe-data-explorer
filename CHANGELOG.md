@@ -1,3 +1,11 @@
+## V2.3.52-beta.1 — 02/12/2026
+
+- Manifesto determinístico de saúde e sincronização do MOC, XSD e auditoria NF-e/NFC-e.
+- Painel recolhido inicialmente, evidências SHA-256, indicação de antiguidade e bloqueio de diagnósticos incompatíveis.
+- Correção de métricas da rodada XSD em caso de falha e descarte de links inválidos sem inferir tokens.
+- Integração com workflows, comprovante Pages e versão offline.
+- Preservação integral dos 160 arquivos de dados recebidos.
+
 ## V2.3.51-beta.1 — 02/12/2026
 - Revisão do pai físico, marcadores documentais e namespaces.
 - Envelope por ocorrência do pai, distinguindo cardinalidade local e alternativas.

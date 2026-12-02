@@ -31,6 +31,7 @@ MAX_DOWNLOADS=4 # por família e rodada; não implica cobertura de todos os paco
 def sha(b): return hashlib.sha256(b).hexdigest()
 def canonical(x): return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
 def allowed(u):
+    if any(c.isspace() or ord(c)<32 or ord(c)==127 for c in u):return False
     p=urlsplit(u)
     return p.scheme=='https' and p.hostname in HOSTS and not p.username and not p.password and p.port in (None,443)
 class SafeRedirect(HTTPRedirectHandler):
@@ -69,12 +70,12 @@ def extract_publications(family, source, raw):
         if source==CTE:
             patterns={'cte':r'\bCT\s*-?\s*e\b','bpe':r'\bBP\s*-?\s*e\b','mdfe':r'\bMDF\s*-?\s*e\b'}
             if not re.search(patterns[family],title,re.I):continue
-        href=a.get('href','').strip(); link=urljoin(source,href) if href and not href.startswith(('#','javascript:')) else ''
+        href=a.get('href','').strip(); link=urljoin(source,href) if href and not href.startswith(('#','javascript:')) and not any(c.isspace() or ord(c)<32 or ord(c)==127 for c in href) else ''
         if link and (not allowed(link) or not (urlsplit(link).path.lower().endswith('.zip') or ('exibirarquivo.aspx' in urlsplit(link).path.lower() and 'conteudo' in {k.lower() for k in parse_qs(urlsplit(link).query)}))):link=''
         # Some SVRS download controls have a direct data-href or data-url.
         if not link:
             for attr in ('data-url','data-href','data-download-url'):
-                v=a.get(attr,''); u=urljoin(source,v) if v else ''
+                v=a.get(attr,''); u=urljoin(source,v) if v and not any(c.isspace() or ord(c)<32 or ord(c)==127 for c in v) else ''
                 if u and allowed(u) and urlsplit(u).path.lower().endswith('.zip'):link=u;break
         key=(title,link)
         if key in seen:continue
@@ -135,7 +136,7 @@ def compare(before,after):
 def initial():return {'schemaVersion':1,'checkedAt':None,'families':{k:{'label':LABELS[k],'documents':v[0],'status':'aguardando','lastCheckAt':None,'lastSuccessAt':None,'publications':[],'packages':{},'events':[]} for k,v in FAMILIES.items()}}
 
 def monitor_family(family, previous, storage, fetcher, stamp):
-    d=copy.deepcopy(previous);baseline_packages=copy.deepcopy(previous['packages']);d['lastCheckAt']=stamp;errors=[];pubs=[];ok_sources=[]
+    d=copy.deepcopy(previous);baseline_packages=copy.deepcopy(previous['packages']);d['lastCheckAt']=stamp;d.update(listedThisCheck=0,directLinks=0,packagesChecked=0);errors=[];pubs=[];ok_sources=[]
     for source in sources(family):
         try:pubs.extend(extract_publications(family,source,fetcher(source)));ok_sources.append(source)
         except Exception as e:errors.append(source+': '+str(e)[:300])

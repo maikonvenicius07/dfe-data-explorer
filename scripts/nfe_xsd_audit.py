@@ -208,8 +208,8 @@ def file_manifest(raw,docs):
                  'namespace':root.get('targetNamespace',''),'effectiveNamespace':ns,'chameleon':not root.get('targetNamespace') and bool(ns),'bytes':names[name].file_size}
                 for (name,ns),root in sorted(docs.items())]
 
-def choose_monitor():
-    state=json.loads((ROOT/'public/data/xsd_monitoramento.json').read_bytes());packages=state['families']['nfe']['packages'].values()
+def choose_monitor(root=ROOT):
+    state=json.loads((root/'public/data/xsd_monitoramento.json').read_bytes());packages=state['families']['nfe']['packages'].values()
     # Match release and NT explicitly; do not pick the latest event or older schema.
     candidates=[p for p in packages if re.search(r'\b010h\b',p['title'],re.I) and re.search(r'v\s*\.?\s*1\.03\b',p['title'],re.I) and '2026.008' in p['title'] and p.get('url') and allowed(p['url'])]
     if not candidates: return None,None
@@ -217,7 +217,7 @@ def choose_monitor():
     if len(hashes)!=1: raise ValueError('Pacotes de mesma referência com hashes divergentes; selecione manualmente')
     p=candidates[0]; h=p['hash'];
     if not re.fullmatch('[0-9a-f]{64}',h): raise ValueError('Hash monitor inválido')
-    raw=(ROOT/'data/xsd_monitor/nfe'/(h+'.zip')).read_bytes()
+    raw=(root/'data/xsd_monitor/nfe'/(h+'.zip')).read_bytes()
     if analyze(raw)['hash']!=h: raise ValueError('Hash estrutural do pacote não coincide com monitor')
     return raw,p
 

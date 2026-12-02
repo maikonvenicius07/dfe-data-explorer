@@ -42,6 +42,13 @@ def make(public, version, commit):
         if monitor['documents'][doc].get('rows') != len(cat['nodes']):
             raise ValueError(f'Contagem do monitor diverge do catálogo: {doc}')
         docs[doc] = {'rows':len(cat['nodes']), 'path':rel}
+    health=public/'data/saude_monitoramento.json'
+    if health.is_file():
+        from monitor_health import verify_public
+        manifest=json.loads(health.read_bytes())
+        if manifest.get('version')!=version:raise ValueError('Versão do manifesto diverge do pacote')
+        verify_public(public,manifest)
+        paths.append('data/saude_monitoramento.json')
     return {'schemaVersion':1,'version':version,'commit':commit,
             'preparedAt':datetime.now(timezone.utc).isoformat(), 'checkedAt':monitor.get('checkedAt'),
             'documents':docs, 'files':{p:digest((public/p).read_bytes()) for p in paths}}
