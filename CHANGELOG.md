@@ -1,3 +1,11 @@
+## V2.3.53-beta.1 — 02/12/2026
+
+- Reutilização do grafo hierárquico, índices por grupo, pesquisa e cache de auditorias por catálogo.
+- Validação de importações JSON e exportação CSV defensiva; presets isolados.
+- Servidor opcional: atualização administrativa serializada, cabeçalhos defensivos e bloqueio de listagem de diretórios e links simbólicos externos.
+- Monitor XSD: URLs malformadas não interrompem a leitura de publicações válidas.
+- Testes de segurança, regressão e compatibilidade com os 14 catálogos. Nenhuma regra fiscal alterada.
+
 ## V2.3.52-beta.1 — 02/12/2026
 
 - Manifesto determinístico de saúde e sincronização do MOC, XSD e auditoria NF-e/NFC-e.

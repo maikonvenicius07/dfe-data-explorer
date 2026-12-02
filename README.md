@@ -1,3 +1,5 @@
+> **V2.3.53-beta.1 — Desempenho, segurança e regressão.** Índices por catálogo, reaproveitamento do grafo, cache das auditorias e leitura offline sob demanda. Validação de importações JSON, proteção do servidor opcional contra atualizações simultâneas e URLs XSD malformadas. Veja `RELATORIO_TECNICO_V2_3_53.md`.
+
 > **V2.3.52-beta.1 — Saúde da sincronização MOC × XSD.** Central de Atualizações → Saúde da sincronização MOC × XSD: situação por catálogo/família, SHA-256 dos arquivos publicados, pacote de referência, data da última tentativa e do último sucesso, aviso após 48 horas. Diagnóstico desatualizado não é exibido como válido. A coleta parcial dos XSD não equivale a validação de vigência. Veja `RELATORIO_TECNICO_V2_3_52.md`.
 
 > **V2.3.51-beta.1 — Revisão de hierarquia e cardinalidades.** Central de Atualizações → Auditoria estrutural MOC × XSD → Revisão hierárquica e cardinalidades. Evidência por pai físico, ocorrências locais e envelope estrutural; nenhuma correção automática.

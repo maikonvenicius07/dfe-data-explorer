@@ -32,8 +32,10 @@ def sha(b): return hashlib.sha256(b).hexdigest()
 def canonical(x): return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
 def allowed(u):
     if any(c.isspace() or ord(c)<32 or ord(c)==127 for c in u):return False
-    p=urlsplit(u)
-    return p.scheme=='https' and p.hostname in HOSTS and not p.username and not p.password and p.port in (None,443)
+    try:
+        p=urlsplit(u)
+        return p.scheme=='https' and p.hostname in HOSTS and not p.username and not p.password and p.port in (None,443)
+    except ValueError:return False
 class SafeRedirect(HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
         if not allowed(newurl): raise ValueError('Redirecionamento fora das fontes autorizadas')
@@ -57,6 +59,10 @@ def sources(family):
     if extra: out.append(extra if extra.startswith('https:') else NFE+extra)
     return out
 
+def safe_join(base,href):
+    try:return urljoin(base,href)
+    except ValueError:return ''
+
 def clean(s): return ' '.join(s.split())
 def extract_publications(family, source, raw):
     soup=BeautifulSoup(raw,'html.parser'); result=[]; seen=set()
@@ -70,12 +76,12 @@ def extract_publications(family, source, raw):
         if source==CTE:
             patterns={'cte':r'\bCT\s*-?\s*e\b','bpe':r'\bBP\s*-?\s*e\b','mdfe':r'\bMDF\s*-?\s*e\b'}
             if not re.search(patterns[family],title,re.I):continue
-        href=a.get('href','').strip(); link=urljoin(source,href) if href and not href.startswith(('#','javascript:')) and not any(c.isspace() or ord(c)<32 or ord(c)==127 for c in href) else ''
+        href=a.get('href','').strip(); link=safe_join(source,href) if href and not href.startswith(('#','javascript:')) and not any(c.isspace() or ord(c)<32 or ord(c)==127 for c in href) else ''
         if link and (not allowed(link) or not (urlsplit(link).path.lower().endswith('.zip') or ('exibirarquivo.aspx' in urlsplit(link).path.lower() and 'conteudo' in {k.lower() for k in parse_qs(urlsplit(link).query)}))):link=''
         # Some SVRS download controls have a direct data-href or data-url.
         if not link:
             for attr in ('data-url','data-href','data-download-url'):
-                v=a.get(attr,''); u=urljoin(source,v) if v and not any(c.isspace() or ord(c)<32 or ord(c)==127 for c in v) else ''
+                v=a.get(attr,''); u=safe_join(source,v) if v and not any(c.isspace() or ord(c)<32 or ord(c)==127 for c in v) else ''
                 if u and allowed(u) and urlsplit(u).path.lower().endswith('.zip'):link=u;break
         key=(title,link)
         if key in seen:continue

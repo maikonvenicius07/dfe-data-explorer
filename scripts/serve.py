@@ -2,6 +2,8 @@
 import json
 import os
 import sys
+import threading
+import hmac
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
@@ -9,6 +11,7 @@ from monitor import synchronize,ROOT,DATA,load
 from xlsx_export import build_xlsx
 
 PUBLIC=ROOT/'public'
+UPDATE_LOCK=threading.Lock()
 ENDPOINTS={
  '/api/catalogo':DATA/'catalogo_atual.json',
  '/api/status':DATA/'status.json',
@@ -19,10 +22,26 @@ ENDPOINTS={
 }
 class Handler(SimpleHTTPRequestHandler):
  def __init__(self,*args,**kwargs):super().__init__(*args,directory=str(PUBLIC),**kwargs)
+ def end_headers(self):
+  self.send_header('X-Content-Type-Options','nosniff')
+  self.send_header('X-Frame-Options','SAMEORIGIN')
+  self.send_header('Referrer-Policy','no-referrer')
+  super().end_headers()
+ def list_directory(self,path):
+  self.send_error(403,'Listagem de diretórios desabilitada')
+  return None
+ def send_head(self):
+  try:
+   target=Path(self.translate_path(self.path)).resolve()
+   if not target.is_relative_to(PUBLIC.resolve()):
+    self.send_error(403);return None
+  except (OSError,ValueError,RuntimeError):
+   self.send_error(400);return None
+  return super().send_head()
  def reply(self,body,code=200):
   blob=json.dumps(body,ensure_ascii=False).encode('utf8')
   self.send_response(code);self.send_header('Content-Type','application/json; charset=utf-8')
-  self.send_header('Content-Length',str(len(blob)));self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.end_headers();self.wfile.write(blob)
+  self.send_header('Content-Length',str(len(blob)));self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(blob)
  def do_GET(self):
   path=urlparse(self.path).path
   if path=='/api/exportar/xlsx':
@@ -43,11 +62,13 @@ class Handler(SimpleHTTPRequestHandler):
   if path!='/api/atualizar':return self.reply({'error':'Endpoint não encontrado'},404)
   token=os.environ.get('ADMIN_TOKEN','')
   if not token:return self.reply({'error':'Operação bloqueada: defina ADMIN_TOKEN no ambiente'},403)
-  import hmac
-  if not hmac.compare_digest(self.headers.get('Authorization',''), 'Bearer '+token):
+  if not hmac.compare_digest(self.headers.get('Authorization','').encode('utf-8'), ('Bearer '+token).encode('utf-8')):
    return self.reply({'error':'Não autorizado'},401)
-  result=synchronize()
-  return self.reply(result,500 if result.get('error') else 200)
+  if not UPDATE_LOCK.acquire(blocking=False):return self.reply({'error':'Atualização já em andamento'},409)
+  try:
+   result=synchronize()
+   return self.reply(result,500 if result.get('error') else 200)
+  finally:UPDATE_LOCK.release()
 
 if __name__=='__main__':
  port=int(os.environ.get('PORT','8000'))

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2.3.52-beta.1",
+  "version": "2.3.53-beta.1",
   "inputs": {
     "data/monitoramento.json": "c214848063702bc13ab605f8d9bbecc0877624af082641900c4d30d072ac02eb",
     "data/xsd_monitoramento.json": "728d22eeb6de1a3aa74f91af2e72c9fc0404153cb50b74b1912a761015266360",
