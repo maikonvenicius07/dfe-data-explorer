@@ -1,3 +1,8 @@
+## V2.3.50-beta.1 — 02/12/2026
+- Triagem rastreável de ambiguidades, vínculos, divergências, cardinalidades e vigências.
+- Filtro, paginação e CSV da fila e dos caminhos XSD sem correspondência única.
+- Catálogos e regras fiscais preservados; auditoria estrutural, não certificação.
+
 ## V2.3.49-beta.1 — 02/12/2026
 - Diagrama horizontal: cada registro primário uma vez, referências ao pai direto marcado, aviso de fonte pequena e agrupamento de fragmentos curtos.
 - MOC: orçamento físico de colunas conforme conteúdo e profundidade, reserva para descrições e aviso de tags reduzidas.

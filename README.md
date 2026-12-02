@@ -1,3 +1,5 @@
+> **V2.3.50-beta.1 — Triagem MOC × XSD.** Central de Atualizações → Auditoria estrutural MOC × XSD → Triagem: evidência por declaração, contexto, filtro e CSV. Nenhuma correção fiscal automática.
+
 > **V2.3.49-beta.1 — Paginação horizontal e legibilidade do MOC.** Registros primários únicos, referências de continuação restritas ao pai direto marcado e colunas calculadas pelo conteúdo.
 
 > **V2.3.47-beta.1 — Navegação gráfica e impressão.** Zoom sem recriar nós, controles acessíveis inclusive em tela cheia, pesquisa paginada e conectores ortogonais no PDF horizontal. Veja `RELATORIO_TECNICO_V2_3_47.md`.
