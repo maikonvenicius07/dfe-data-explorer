@@ -1,3 +1,5 @@
+> **V2.3.51-beta.1 — Revisão de hierarquia e cardinalidades.** Central de Atualizações → Auditoria estrutural MOC × XSD → Revisão hierárquica e cardinalidades. Evidência por pai físico, ocorrências locais e envelope estrutural; nenhuma correção automática.
+
 > **V2.3.50-beta.1 — Triagem MOC × XSD.** Central de Atualizações → Auditoria estrutural MOC × XSD → Triagem: evidência por declaração, contexto, filtro e CSV. Nenhuma correção fiscal automática.
 
 > **V2.3.49-beta.1 — Paginação horizontal e legibilidade do MOC.** Registros primários únicos, referências de continuação restritas ao pai direto marcado e colunas calculadas pelo conteúdo.

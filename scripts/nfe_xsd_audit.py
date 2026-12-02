@@ -8,6 +8,7 @@ from lxml import etree as E
 from monitor_xsd import analyze, allowed, MAX
 from catalog_core import atomic_json
 from nfe_xsd_review import build_review
+from nfe_xsd_context import build_context
 ROOT=Path(__file__).resolve().parents[1]
 XS='{http://www.w3.org/2001/XMLSchema}'
 NS='http://www.portalfiscal.inf.br/nfe'
@@ -147,7 +148,7 @@ def inventory(docs):
             if not isinstance(ch.tag,str) or not ch.tag.startswith(XS): continue
             ancestry=particles
             if kind in ('sequence','choice','all'):
-                ancestry=particles+({'kind':kind,'file':locations[el.getroottree().getroot()],'line':el.sourceline,'declaration':el.getroottree().getpath(el),'minOccurs':el.get('minOccurs','1'),'maxOccurs':el.get('maxOccurs','1'),'branch':i},)
+                ancestry=particles+({'kind':kind,'file':locations[el.getroottree().getroot()],'line':el.sourceline,'declaration':el.getroottree().getpath(el),'minOccurs':el.get('minOccurs','1'),'maxOccurs':el.get('maxOccurs','1'),'branch':i,'branchCount':sum(1 for child in el if isinstance(child.tag,str) and child.tag in (XS+'element',XS+'group',XS+'choice',XS+'sequence',XS+'all',XS+'any'))},)
             walk(ch,path,nsp,ctx,stack,ancestry)
     nfe=symbols[('element',NS,'NFe')];record(nfe,nfe,(),(),(),glob=True)
     return dict(paths),sorted(warnings)
@@ -262,6 +263,7 @@ def main():
             report.update(status='comparacao-executada',entry=entry,files=sorted({file for file,ns in docs}),schemaCompiled=True,fileManifest=file_manifest(raw,docs),coverage=coverage(results),counts=dict(Counter(r['status'] for r in results)),cardinalityCounts=dict(Counter(r['cardinality'] for r in results if 'cardinality' in r)),pathsCount=len(paths),warnings=warnings,results=results,xsdPathsWithoutMocMatch=extra,message='Comparação estrutural por caminho; não certifica todas as regras fiscais, vigência, tipos, escolhas ou cardinalidades efetivas. Nenhuma correção automática.')
             report['reviewQueue']=review_queue(rows,results,paths)
             report['divergenceReview']=build_review(results,paths,extra)
+            report['contextReview']=build_context(results,paths)
             code=0
     except Exception as e: report.update(status='falha',message=str(e)[:1000]);code=2
     atomic_json(a.output,report);print(report['status'],report.get('counts',{}),report.get('message'));return code

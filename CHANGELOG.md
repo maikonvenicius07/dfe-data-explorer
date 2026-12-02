@@ -1,3 +1,8 @@
+## V2.3.51-beta.1 — 02/12/2026
+- Revisão do pai físico, marcadores documentais e namespaces.
+- Envelope por ocorrência do pai, distinguindo cardinalidade local e alternativas.
+- Filtros e exportação CSV; nenhuma alteração fiscal automática.
+
 ## V2.3.50-beta.1 — 02/12/2026
 - Triagem rastreável de ambiguidades, vínculos, divergências, cardinalidades e vigências.
 - Filtro, paginação e CSV da fila e dos caminhos XSD sem correspondência única.
