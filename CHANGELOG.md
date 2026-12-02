@@ -1,3 +1,8 @@
+## V2.3.47-beta.1 — 02/12/2026
+- Controles compactos de zoom, ajuste e centralização fora das opções avançadas; disponíveis em tela cheia.
+- Zoom ancorado, sem reconstrução SVG; pesquisa paginada com correspondências exatas priorizadas; arraste seguro.
+- Formato de impressão selecionável e conectores ortogonais no diagrama horizontal, preservando paginação e seleção estrita.
+
 ## V2.3.46-beta.1 — 01/12/2026
 - Motor de geometria horizontal/vertical iterativo com conectores ortogonais e níveis relativos ao ramo visível.
 - Caixas compactas, referências de navegação tracejadas, expansão por teclado e preservação da posição do nó ao abrir/recolher.

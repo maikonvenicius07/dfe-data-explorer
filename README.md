@@ -1,3 +1,5 @@
+> **V2.3.47-beta.1 — Navegação gráfica e impressão.** Zoom sem recriar nós, controles acessíveis inclusive em tela cheia, pesquisa paginada e conectores ortogonais no PDF horizontal. Veja `RELATORIO_TECNICO_V2_3_47.md`.
+
 > **V2.3.46-beta.1 — Motor gráfico do Diagrama XML (início da Fase 2).** Árvore horizontal/vertical compacta, conectores ortogonais, geometria calculada a partir dos vínculos internos visíveis, expansão por teclado e preservação da seleção. Auditor XSD permanece no motor 2.3.45.2; pendências fiscais não alteradas. Veja `RELATORIO_TECNICO_V2_3_46.md`.
 
 > **V2.3.45.2-beta.1 — Auditor XSD com inclusão chameleon.** O pacote monitorado 010h v.1.03 é compilado e inventariado localmente. Consulte a auditoria estrutural na Central de Atualizações. A comparação por caminho não equivale a certificação fiscal; não modifica os vínculos MOC. Para renovar o diagnóstico sem atualizar o catálogo, execute `python scripts/nfe_xsd_audit.py` e `python scripts/prepare_release.py`.
@@ -22,7 +24,7 @@
 
 # DF-e Data Explorer — plataforma multidocumento
 
-**Versão do aplicativo:** V2.3.46-beta.1 · **Base embutida:** catálogo NF-e/NFC-e com 1.173 registros; demais catálogos independentes.
+**Versão do aplicativo:** V2.3.47-beta.1 · **Base embutida:** catálogo NF-e/NFC-e com 1.173 registros; demais catálogos independentes.
 
 > Projeto independente de documentação técnica. Não é uma publicação oficial do Fisco. A fonte de referência é o [MOC NF-e/NFC-e](https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html). Nenhum resultado do catálogo parcial deve ser confundido com cobertura oficial completa.
 
