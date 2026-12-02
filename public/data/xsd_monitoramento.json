@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T09:01:25+00:00",
+  "checkedAt": "2026-12-02T15:03:19+00:00",
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
@@ -8,8 +8,8 @@
         "nfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Pacote de schemas - NT 2022.002 v1.30",
@@ -976,6 +976,132 @@
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=P3TfrfqQ38U=",
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
           "id": "a2bf16e4cc4492bd50c5b5c8"
+        },
+        {
+          "title": "Esquema XML NF-e/NFC-e - Schema dos eventos da NT 2025.002 v.1.40 - RTC (ZIP). Publicado em 27/07/2026",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "01ca917656292777097c8471"
+        },
+        {
+          "title": "Schemas XML NF-e/NFC-e - Pacote de Liberação 010d_v.1.03(ZIP) CNPJ Alfanumérico- NT 2026.004.v.1.01- (Publicado em 10/07/2026)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "2ef0512a9f80738f90be8456"
+        },
+        {
+          "title": "Esquemas XML NF-e / NFC-e - Evento Cancelamento (Atualizado em 21/12/2018) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "8f3c08cd6a9b5a9c72397375"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação Evento CCe v1.01 (30/05/2014) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "409a9972a13a24a921d15c91"
+        },
+        {
+          "title": "Esquemas XML NF-e - Evento Cancelamento( Atualizado em 05/04/2012) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "9aa26b14518c9ed6639978e0"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 6j (21/10/2011) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "5aa9f53ca397a7160181345d"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 6g(29/06/2010) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "d5beebb5451487ac73224318"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 6e(24/03/2010) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "587e521a8efb73fb6f42ad9d"
+        },
+        {
+          "title": "Esquema XML NF-e/NFC-e - Pacote de Liberação nº 010b (Novo leiaute da NF-e, NT 2025.002 v.1.20, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 30/07/2025",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "c8f4e546564949b1ffee0842"
+        },
+        {
+          "title": "Esquema XML NF-e/NFC-e - Pacote de Liberação nº 9p1 (Novo leiaute da NF-e, NT 2024.003 v.1.02) (ZIP). Publicado em 23/10/2024",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "889c97a546d89d987b5b4ada"
+        },
+        {
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação nº 9n (Novo leiaute da NF-e, NT 2023.004 v.1.11 e NT 2019.001 v.1.62). Publicado em 19/03/2024",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "7e58692db14d61efec44b886"
+        },
+        {
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação nº 9m (Novo leiaute da NF-e, NT 2023.004 v.1.01 e NT 2019.001 v.1.60). Publicado em 07/02/2024.",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "0326e617dbeab0683363ce75"
+        },
+        {
+          "title": "Esquema XML NF-e - Pacote de Liberação nº 9k (Novo leiaute da NF-e, NT 2023.001 v.1.00). Publicado em 16/02/2023",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "6146275fd528ce994dddc91a"
+        },
+        {
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação nº 9 (novo Leiaute da NF-e, NT 2020.006 v.1.20) Válido a partir de 01/09/2021. Publicado em 17/03/2021. Substituido pelo PL_009f_V4_00_NT_2020_005_v100.zip",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "dd66c11d344f8db556b123a3"
+        },
+        {
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação nº 9 (Novo leiaute da NF-e, NT 2020.005 v.1.10). Publicado em 22/12/2020",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "d8638f10263d8f5e2729ab43"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 6d(12/03/2010) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "a35c7f6400691149980b1b22"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 006pre (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "58e2dd85d7b318fb5d953607"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 5a(01/11/07) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "50dcf46c37f1d7c09482c187"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 8c (21/03/2014) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "3055a6231130128ec18e672d"
+        },
+        {
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.20) (28/07/2017) (ZIP)",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "e45c300dd4a6a3e5ea393584"
+        },
+        {
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação No. 9 (Novo leiaute da NF-e, NT 2018.005 v.1.00). Publicado em 02/01/2019",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "290760266d3874fcd7e1f51f"
         }
       ],
       "packages": {
@@ -998,7 +1124,7 @@
             "PL_010h_v1.03/NFe/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 7261,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "5776af44dd72c8fc62303e39": {
           "title": "Schemas XML NF-e - Pacote de Liberação nº 010g v.1.03 - NT 2026.006 v.1.00 e NT 2026.008 v.1.00 (Publicado em 26/10/26)",
@@ -1018,7 +1144,7 @@
             "PL_010g_v1.03/NFe/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 7093,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "2ec6283cca4b6d3e7ea0566b": {
           "title": "Schemas XML NF-e - Pacote de Liberação nº 010f v.1.04 - NT 2025.002 v.1.50 e NT 2026.007 v.1.00 (Publicado em 31/08/26)",
@@ -1053,6 +1179,23 @@
           ],
           "declarations": 6036,
           "lastCheckAt": "2026-12-01T14:48:45+00:00"
+        },
+        "a88c6a4e7469293b55fd5539": {
+          "title": "Esquemas XML NF-e - Pacote de Liberação Distribuição de DF-e v.1.04. Publicado em 03/07/2026 (ZIP)",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=IzuP2y0G6hk=",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "id": "e56a8a708044cc201ec82d71",
+          "hash": "c13c6f79103c8b9c5d8067dd3c7da79b4a3d2966dddad6aafa69fd83cb2f979f",
+          "fileCount": 5,
+          "fileNames": [
+            "PL_NFeDistDFe_104/distDFeInt_v1.01.xsd",
+            "PL_NFeDistDFe_104/resEvento_v1.01.xsd",
+            "PL_NFeDistDFe_104/resNFe_v1.01.xsd",
+            "PL_NFeDistDFe_104/retDistDFeInt_v1.01.xsd",
+            "PL_NFeDistDFe_104/tiposDistDFe_v1.01.xsd"
+          ],
+          "declarations": 381,
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         }
       },
       "events": [
@@ -2252,16 +2395,204 @@
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=P3TfrfqQ38U=",
           "changes": []
+        },
+        {
+          "id": "7d462f098e13e8f8fc1400b2",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquema XML NF-e/NFC-e - Schema dos eventos da NT 2025.002 v.1.40 - RTC (ZIP). Publicado em 27/07/2026",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "2e34fb1812c06779c88ac0a5",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas XML NF-e/NFC-e - Pacote de Liberação 010d_v.1.03(ZIP) CNPJ Alfanumérico- NT 2026.004.v.1.01- (Publicado em 10/07/2026)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "1e696a10a15fb6db3f55885e",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e / NFC-e - Evento Cancelamento (Atualizado em 21/12/2018) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "6f24d4981cb5a30810b1d2ca",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação Evento CCe v1.01 (30/05/2014) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "ca171da139d05d48c49ed651",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Evento Cancelamento( Atualizado em 05/04/2012) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "eba502971e657a44e39a68f7",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 6j (21/10/2011) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "d660432f17df1e7b626aedbd",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 6g(29/06/2010) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "cb786214d7db94d7a15f0e10",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 6e(24/03/2010) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "78a94d421b9fd61c815e9df2",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquema XML NF-e/NFC-e - Pacote de Liberação nº 010b (Novo leiaute da NF-e, NT 2025.002 v.1.20, NT 2024.003 e NT 2025.001) (ZIP). Publicado em 30/07/2025",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "c9b88246fa22f34a2d692752",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquema XML NF-e/NFC-e - Pacote de Liberação nº 9p1 (Novo leiaute da NF-e, NT 2024.003 v.1.02) (ZIP). Publicado em 23/10/2024",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "88a2d9c3110f98d70c3ae012",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação nº 9n (Novo leiaute da NF-e, NT 2023.004 v.1.11 e NT 2019.001 v.1.62). Publicado em 19/03/2024",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "75216a5ac7e4a2d1b8decfa6",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação nº 9m (Novo leiaute da NF-e, NT 2023.004 v.1.01 e NT 2019.001 v.1.60). Publicado em 07/02/2024.",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "d98cf17cd13b17e815139db7",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquema XML NF-e - Pacote de Liberação nº 9k (Novo leiaute da NF-e, NT 2023.001 v.1.00). Publicado em 16/02/2023",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "61d4780237e3e850ec0fa944",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação nº 9 (novo Leiaute da NF-e, NT 2020.006 v.1.20) Válido a partir de 01/09/2021. Publicado em 17/03/2021. Substituido pelo PL_009f_V4_00_NT_2020_005_v100.zip",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "98530ab75a9723a8417ec7dc",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação nº 9 (Novo leiaute da NF-e, NT 2020.005 v.1.10). Publicado em 22/12/2020",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "bfdfc9d6bb532a85a1bd13d1",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 6d(12/03/2010) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "40453a561386bd2e140ebde6",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 006pre (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "3bbd507b2ee4325dc1168131",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 5a(01/11/07) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "f3629d9e35f85b6f604b4695",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 8c (21/03/2014) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "183d1d8f8021e49bd45779f0",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e - Pacote de Liberação No. 9 (novo leiaute da NF-e, NT 2016.002 v.1.20) (28/07/2017) (ZIP)",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "44476138c6597301b3ce5d2d",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Esquemas XML NF-e/NFC-e - Pacote de Liberação No. 9 (Novo leiaute da NF-e, NT 2018.005 v.1.00). Publicado em 02/01/2019",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D",
+          "url": "",
+          "changes": []
         }
       ],
       "errors": [
-        "Esquema XML NF-e/NFC-e - Schema dos eventos da NT 2025.002 v.1.40 - RTC (ZIP). Publicado em 27/07/2026: URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=kp0SXLu ZdI=' (found at least ' ')",
-        "Schemas XML NF-e/NFC-e - Pacote de Liberação 010d_v.1.03(ZIP) CNPJ Alfanumérico- NT 2026.004.v.1.01- (Publicado em 10/07/2026): URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo= pBOYTXBtbk=' (found at least ' ')"
+        "Schemas XML NF-e 010d_v1.01 - CNPJ Alfanumérico - NT 2026.004.v.1.01, Eventos e ws de Consulta CCC. (Publicado em 08/06/2026): Pacote sem XSD ou acima dos limites"
       ],
-      "listedThisCheck": 161,
-      "directLinks": 133,
-      "packagesChecked": 2,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "listedThisCheck": 160,
+      "directLinks": 111,
+      "packagesChecked": 3,
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     },
     "dce": {
       "label": "DC-e",
@@ -2269,8 +2600,8 @@
         "dce"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Schemas BT 2024.001 - SVD",
@@ -2307,8 +2638,8 @@
         "gtve"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -2687,6 +3018,30 @@
           "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=kksmKsigLAA=",
           "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
           "id": "0e3428050624117cee8dd9c3"
+        },
+        {
+          "title": "Schemas NT 2026.005 SN 1.01",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
+          "id": "11a3492aaee884c0dfb49ca6"
+        },
+        {
+          "title": "Schemas NT 2026.004 RTC v1.02",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
+          "id": "e15c749c41d4d44ad67f7873"
+        },
+        {
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026)",
+          "url": "",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "c2c79b450637570d84497330"
+        },
+        {
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.01) (Publicado em 23/04/2025)",
+          "url": "",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "53437f5cdbb9e4628d56043d"
         }
       ],
       "packages": {
@@ -2749,7 +3104,7 @@
             "PL_CTe_400_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8741,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "07fede8e7046e7f347701d30": {
           "title": "Schemas XML CT-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -2808,7 +3163,7 @@
             "PL_CTe_400_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8632,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "0a60f119560a1d82f7d05ac9": {
           "title": "Schemas XML CT-e - NT 2026.004 - v.1.00 (Republicado em 16/10/2026)",
@@ -3830,6 +4185,117 @@
           ],
           "declarations": 7884,
           "lastCheckAt": "2026-12-02T09:01:25+00:00"
+        },
+        "cfa4c13b3244641feab5e168": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.01) (Publicado em 14/04/2025)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=EOKGFW69ehw=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "9ff4cb08900e06fd28b19611",
+          "hash": "f6005ec3e6909626bfd651fbabc4bb52b64e98f63994b8a2d8a7ed15a31c7f32",
+          "fileCount": 44,
+          "fileNames": [
+            "PL_CTe_400_NT2025.001 RTC_1.01/DFeTiposBasicos_v1.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/GTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/consSitCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/consSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/consStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/consStatServTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteModalAereo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteModalAquaviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteModalDutoviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteModalFerroviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteModalRodoviarioOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteModalRodoviario_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteMultiModal_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cteTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/cte_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evCCeCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evCancCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evCancCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evCancIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evCancPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evEPECCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evGTV_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/evRegMultimodal_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/eventoCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/eventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/procCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/procCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/procCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/procEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/procGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/retCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/retCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/retCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/retConsSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/retConsStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/retEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/retGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/tiposGeralCTe_v4.00.xsd",
+            "PL_CTe_400_NT2025.001 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 7878,
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
+        },
+        "a113101ea674582e05efd187": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2024.002 v.1.05) (Publicado em 10/10/2024)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=EVgbCM4IxII=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "d64c720575312dd3f5412bc5",
+          "hash": "180127f2336247f018f377fd9c3efadb02c72a0359a1e747f3a682ff15129310",
+          "fileCount": 43,
+          "fileNames": [
+            "PL_CTe_400_NT2024.002_1.05/GTVe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/consSitCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/consSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/consStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/consStatServTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteModalAereo_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteModalAquaviario_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteModalDutoviario_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteModalFerroviario_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteModalRodoviarioOS_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteModalRodoviario_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteMultiModal_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteOS_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteSimp_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cteTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/cte_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evCCeCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evCancCECTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evCancCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evCancIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evCancPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evEPECCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evGTV_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evIECTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evPrestDesacordo_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/evRegMultimodal_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/eventoCTeTiposBasico_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/eventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/procCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/procCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/procCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/procEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/procGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/retCTeOS_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/retCTeSimp_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/retCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/retConsSitCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/retConsStatServCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/retEventoCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/retGTVe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/tiposGeralCTe_v4.00.xsd",
+            "PL_CTe_400_NT2024.002_1.05/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 7238,
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         }
       },
       "events": [
@@ -3910,15 +4376,49 @@
               }
             }
           ]
+        },
+        {
+          "id": "38509ae856b24f02a67c490b",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2026.005 SN 1.01",
+          "source": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "fc67a865bf49da7c1df9ff96",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2026.004 RTC v1.02",
+          "source": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "a5ebe917adbf73df4e1bb34a",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026)",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "7e186b3e0fbbd6332aca14bd",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.01) (Publicado em 23/04/2025)",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "url": "",
+          "changes": []
         }
       ],
-      "errors": [
-        "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026): URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=J8IFYRbf2 E=' (found at least ' ')"
-      ],
+      "errors": [],
       "listedThisCheck": 63,
-      "directLinks": 55,
-      "packagesChecked": 3,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "directLinks": 53,
+      "packagesChecked": 4,
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     },
     "abi": {
       "label": "NF-e ABI",
@@ -3926,8 +4426,8 @@
         "abi"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
@@ -3980,7 +4480,7 @@
             "PL_NFeABI_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 2930,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "2a600ed33df5605be8f953bb": {
           "title": "Schemas XML NFeABI - Pacote de Liberação nº 001 (ZIP) - Publicado em 02/09/2026",
@@ -4012,7 +4512,7 @@
             "PL_NFeABI_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 2693,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         }
       },
       "events": [
@@ -4039,7 +4539,7 @@
       "listedThisCheck": 3,
       "directLinks": 2,
       "packagesChecked": 2,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     },
     "nfgas": {
       "label": "NFGAS",
@@ -4047,8 +4547,8 @@
         "nfgas"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.002 RTC",
@@ -4115,6 +4615,12 @@
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=4eijQpstDYM=",
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D",
           "id": "3381da3aecc8abd618608c77"
+        },
+        {
+          "title": "Schemas XML NFGas - Pacote de Liberação 1.00d 2026.001 v.1.00 (ZIP) - Publicado em 04/02/2026",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D",
+          "id": "3fb33571fe493d715334fd80"
         }
       ],
       "packages": {
@@ -4148,7 +4654,7 @@
             "PL_NFGas_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4356,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "306fbb3f32383100df13732c": {
           "title": "Schemas XML NFGas - Pacote de Liberação 1.00d 2026.002 v.1.01 (ZIP) - Publicado em 29/06/2026",
@@ -4180,7 +4686,7 @@
             "PL_NFGas_NT2026.002 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4301,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "194206a63e5aed5827abffcd": {
           "title": "Schemas XML NFGas - Pacote de Liberação 1.00d 2026.001 v.1.01 (ZIP) - Publicado em 03/06/2026",
@@ -4212,7 +4718,7 @@
             "PL_NFGas_1.00d_NT2026.001 RTC_VincPgto_v1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4016,
-          "lastCheckAt": "2026-12-01T17:04:21+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "1a08a825e39b96ba3775d697": {
           "title": "Schemas XML NFGas - Pacote de Liberação 1.00e (ZIP) - Publicado em 07/04/2026",
@@ -4334,7 +4840,7 @@
             "PL_NFGas_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 3892,
-          "lastCheckAt": "2026-12-01T16:34:31+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         }
       },
       "events": [
@@ -4409,15 +4915,22 @@
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D",
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=4eijQpstDYM=",
           "changes": []
+        },
+        {
+          "id": "9803d69e0800624d25bb4175",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas XML NFGas - Pacote de Liberação 1.00d 2026.001 v.1.00 (ZIP) - Publicado em 04/02/2026",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D",
+          "url": "",
+          "changes": []
         }
       ],
-      "errors": [
-        "Schemas XML NFGas - Pacote de Liberação 1.00d 2026.001 v.1.00 (ZIP) - Publicado em 04/02/2026: URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=oxxb5Winy k=' (found at least ' ')"
-      ],
+      "errors": [],
       "listedThisCheck": 11,
-      "directLinks": 8,
-      "packagesChecked": 3,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "directLinks": 7,
+      "packagesChecked": 4,
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     },
     "nfag": {
       "label": "NFAG",
@@ -4425,8 +4938,8 @@
         "nfag"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Schema NT 2026.002 RTC",
@@ -4505,6 +5018,12 @@
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=lfrOVdQivIc=",
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D",
           "id": "f0b9e011198ab245b75005bf"
+        },
+        {
+          "title": "Schemas XML NFAg - Pacote de Liberação NT 2026.004 v.1.00 (ZIP) - Publicado em 05/10/2026",
+          "url": "",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D",
+          "id": "0a48c27543bdba6c438fe20a"
         }
       ],
       "packages": {
@@ -4538,7 +5057,7 @@
             "PL_NFAg_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 3862,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "6ed1a7331bb48400c29823d7": {
           "title": "Schemas XML NFAg - Pacote de Liberação 1.00d 2026.002 v.1.01 (ZIP) - Publicado em 29/06/2026",
@@ -4571,7 +5090,7 @@
             "PL_NFAg_NT2026.002 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4673,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "12b47ae6579ef7c6a578f200": {
           "title": "Schemas XML NFAg - Pacote de Liberação 1.00d 2026.001 v.1.01 (ZIP) - Publicado em 03/06/2026",
@@ -4665,7 +5184,7 @@
             "PL_NFAg_1.00d_NT2026.001 RTC_VincPgto_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 3555,
-          "lastCheckAt": "2026-12-01T15:09:41+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "d637da9bf4178ebbba317a87": {
           "title": "Schemas XML NFAg - Pacote de Liberação 1.00d (ZIP) - Publicado em 13/11/2025",
@@ -4695,7 +5214,7 @@
             "PL_NFAg_1.00d/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 3439,
-          "lastCheckAt": "2026-12-01T15:21:04+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "fba419a1e8e9898fdfbba9ab": {
           "title": "Schemas XML NFAg - Pacote de Liberação 1.00c (ZIP) - Publicado em 10/11/2025",
@@ -5014,15 +5533,22 @@
               }
             }
           ]
+        },
+        {
+          "id": "19852098ce6511929302ac2d",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas XML NFAg - Pacote de Liberação NT 2026.004 v.1.00 (ZIP) - Publicado em 05/10/2026",
+          "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D",
+          "url": "",
+          "changes": []
         }
       ],
-      "errors": [
-        "Schemas XML NFAg - Pacote de Liberação NT 2026.004 v.1.00 (ZIP) - Publicado em 05/10/2026: URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo= g qgeXW7ZY=' (found at least ' ')"
-      ],
+      "errors": [],
       "listedThisCheck": 13,
-      "directLinks": 10,
-      "packagesChecked": 3,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "directLinks": 9,
+      "packagesChecked": 4,
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     },
     "nf3e": {
       "label": "NF3-e",
@@ -5030,8 +5556,8 @@
         "nf3e"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.004 RTC v1.01",
@@ -5104,6 +5630,12 @@
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=QBOC2idkdlk=",
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D",
           "id": "c2f9d73e9fba91d0fe2d082f"
+        },
+        {
+          "title": "Schemas NT 2026.004 RTC v1.02",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos",
+          "id": "e15c749c41d4d44ad67f7873"
         }
       ],
       "packages": {
@@ -5140,7 +5672,7 @@
             "PL_NF3E_1.00a_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4728,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "3a1b5951fb3639c26feacb2b": {
           "title": "Esquema XML NF3e - Pacote de Liberação NT 2026.002 v.1.01 (ZIP) - Publicado em 29/06/2026",
@@ -5175,7 +5707,7 @@
             "PL_NF3E_1.00a_NT2026.002 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4690,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "fdcf431dd9784892f56c8268": {
           "title": "Esquema XML NF3e - Pacote de Liberação NT 2026.001 v.1.01 (ZIP) - Publicado em 13/03/2026",
@@ -5210,7 +5742,7 @@
             "PL_NF3E_1.00a_NT2026_001 - RTC_VincPgto_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4451,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "7742c2a404079d1920423e80": {
           "title": "Esquema XML NF3e - Pacote de Liberação NT 2025.001 v.1.14 (ZIP) - Publicado em 13/03/2026",
@@ -5243,7 +5775,7 @@
             "PL_NF3E_1.00a_NT2025_001 - RTC_1.14/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4392,
-          "lastCheckAt": "2026-12-01T18:03:42+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "108a89a35a28a20435e0bdb9": {
           "title": "Esquema XML NF3e - Pacote de Liberação NT 2026.004 v.1.00 (ZIP) - Publicado em 05/10/2026",
@@ -5326,13 +5858,22 @@
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D",
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=QBOC2idkdlk=",
           "changes": []
+        },
+        {
+          "id": "f9102d7842c61d7366b7bba2",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2026.004 RTC v1.02",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
       "errors": [],
       "listedThisCheck": 12,
       "directLinks": 5,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     },
     "nfcom": {
       "label": "NFCom",
@@ -5340,8 +5881,8 @@
         "nfcom"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -5426,6 +5967,12 @@
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=0asPQM1w2cU=",
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D",
           "id": "e62da965f8a7f76344554f88"
+        },
+        {
+          "title": "Schemas NT 2026.005 SN 1.01",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos",
+          "id": "11a3492aaee884c0dfb49ca6"
         }
       ],
       "packages": {
@@ -5461,7 +6008,7 @@
             "PL_NFCOM_1.00_NT2026.005 RTC SN 1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4109,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "e8b86736abaecb2317012c25": {
           "title": "Esquema XML NFCom - Pacote de Liberação NT 2026.004 v.1.01 (ZIP) - Publicado em 04/11/2026",
@@ -5493,7 +6040,7 @@
             "PL_NFCOM_1.00_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4008,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "71ef3261759fab9404f3aceb": {
           "title": "Esquema XML NFCom - Pacote de Liberação NT 2026.002 v.1.01 (ZIP) - Publicado em 29/06/2026",
@@ -5525,7 +6072,7 @@
             "PL_NFCOM_1.00_NT2026.002 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 3963,
-          "lastCheckAt": "2026-12-01T18:03:42+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "3f0587dd12ed580d4dc604d6": {
           "title": "Esquema XML NFCom - Pacote de Liberação NT 2026.001 v.1.01 (ZIP) - Publicado em 12/05/2026",
@@ -5557,7 +6104,7 @@
             "PL_NFCOM_1.00_NT2026.001 RTC_VincPgto_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 3719,
-          "lastCheckAt": "2026-12-01T18:03:42+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "fd20786409c03232a81ea7a2": {
           "title": "Esquema XML NFCom - Pacote de Liberação NT 2025.001 v.1.14 (ZIP) - Publicado em 12/05/2026",
@@ -5676,13 +6223,22 @@
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D",
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=0asPQM1w2cU=",
           "changes": []
+        },
+        {
+          "id": "34a21368d6f662c3d90c4e13",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2026.005 SN 1.01",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
       "errors": [],
       "listedThisCheck": 14,
       "directLinks": 6,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     },
     "bpe": {
       "label": "BP-e / TM / TA",
@@ -5692,8 +6248,8 @@
         "bpeta"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -5826,6 +6382,30 @@
           "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=GkF2jmevSVw=",
           "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
           "id": "3e645dd3eb475ec3a600ae27"
+        },
+        {
+          "title": "Schemas NT 2026.005 SN 1.01",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos",
+          "id": "11a3492aaee884c0dfb49ca6"
+        },
+        {
+          "title": "Schemas NT 2026.004 v1.02",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos",
+          "id": "39e69d7665ae8a5aacc9f879"
+        },
+        {
+          "title": "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026)",
+          "url": "",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "cafa4c129e249e50cab2f59d"
+        },
+        {
+          "title": "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 05/02/2026)",
+          "url": "",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "777ff6369a4e2909a62cc61f"
         }
       ],
       "packages": {
@@ -5867,7 +6447,7 @@
             "PL_BPe_100b_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4685,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "483e6542abd0435299401a55": {
           "title": "Schemas XML BP-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -5905,7 +6485,7 @@
             "PL_BPe_100b_NT2026.004 RTC 1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4576,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         },
         "598ba87085d6c84190315481": {
           "title": "Schemas XML BP-e - NT 2026.004 - v.1.00 (Publicado em 05/10/2026)",
@@ -6055,17 +6635,123 @@
           ],
           "declarations": 4157,
           "lastCheckAt": "2026-11-29T19:14:47+00:00"
+        },
+        "8ef7f815b4206b11906fee47": {
+          "title": "Schemas XML BP-e - Pacote de Liberação 1.00b (ZIP) (ref. NT 2025.001 v.1.13 e NT 2025.002 v.1.05 (Publicado em 26/01/2026)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=473DaYd6uIc=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "e0cfad79b0c486d9d2852ce8",
+          "hash": "19d3c243a4b1ce0564f9205a5a06d2321a4e0b5097a21d4d17de7233d68b2bbf",
+          "fileCount": 24,
+          "fileNames": [
+            "PL_BPe_100b_NT2025.001 RTC_1.13/DFeTiposBasicos_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/bpeTA_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/bpeTM_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/bpeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/bpe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/consSitBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/consSitBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/consStatServBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/consStatServBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/evAlteracaoPoltrona_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/evCancBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/evExcessoBagagem_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/evNaoEmbBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/eventoBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/eventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/procBPeTM_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/procBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/procEventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/retBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/retConsSitBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/retConsStatServBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/retEventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/tiposGeralBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.13/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 4154,
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
+        },
+        "884a0d3580ea9242823e7b58": {
+          "title": "Schemas XML BP-e - Pacote de Liberação 1.00b (ZIP) (ref. NT 2025.001 v.1.11 e NT 2025.002 v.1.00) (Publicado em 16/01/2026)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=duJPOLxX8cQ=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "6769cdbc48afc34847de2946",
+          "hash": "462366729595d32b1898f7559569c3563c9710eec4b82806b8bc31f39d8199a7",
+          "fileCount": 24,
+          "fileNames": [
+            "PL_BPe_100b_NT2025.001 RTC_1.11/DFeTiposBasicos_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/bpeTA_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/bpeTM_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/bpeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/bpe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/consSitBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/consSitBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/consStatServBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/consStatServBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/evAlteracaoPoltrona_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/evCancBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/evExcessoBagagem_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/evNaoEmbBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/eventoBPeTiposBasico_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/eventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/procBPeTM_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/procBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/procEventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/retBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/retConsSitBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/retConsStatServBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/retEventoBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/tiposGeralBPe_v1.00.xsd",
+            "PL_BPe_100b_NT2025.001 RTC_1.11/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 4154,
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         }
       },
-      "events": [],
-      "errors": [
-        "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026): URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=9GL6 7kvbsc=' (found at least ' ')",
-        "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 05/02/2026): URL can't contain control characters. '/portal/exibirArquivo.aspx?conteudo=g/6T7 FDxUI=' (found at least ' ')"
+      "events": [
+        {
+          "id": "1ee43dfa0176f896727af79a",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2026.005 SN 1.01",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "d087ea746ec7bc54de013115",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2026.004 v1.02",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "c5e2a77fd99f5af30b480434",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 02/03/2026)",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "url": "",
+          "changes": []
+        },
+        {
+          "id": "f4c8da4c6a7fccecb498dfa3",
+          "date": "2026-12-02T15:03:19+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2026.001 v.1.00) (Publicado em 05/02/2026)",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "url": "",
+          "changes": []
+        }
       ],
+      "errors": [],
       "listedThisCheck": 22,
-      "directLinks": 12,
-      "packagesChecked": 2,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "directLinks": 10,
+      "packagesChecked": 4,
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     },
     "mdfe": {
       "label": "MDF-e",
@@ -6073,8 +6759,8 @@
         "mdfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T09:01:25+00:00",
-      "lastSuccessAt": "2026-12-02T09:01:25+00:00",
+      "lastCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
       "publications": [
         {
           "title": "Schemas NT 2025.001 v 1.04",
@@ -6171,7 +6857,7 @@
             "PL_MDFe_300b_NT012025_1.03/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4161,
-          "lastCheckAt": "2026-12-02T09:01:25+00:00"
+          "lastCheckAt": "2026-12-02T15:03:19+00:00"
         }
       },
       "events": [],
@@ -6179,7 +6865,7 @@
       "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
-      "lastPackageCheckAt": "2026-12-02T09:01:25+00:00"
+      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
     }
   }
 }
