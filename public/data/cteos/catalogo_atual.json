@@ -5,8 +5,8 @@
     "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
     "status": "official-html-extracted-unverified-xsd",
     "coverage": "Tabelas reconhecidas da seção Leiaute extraídas; cobertura integral e XSD não certificados. Colunas Domínio/Exp. Reg. preservadas em Observação e JSON. 5 vínculos requerem revisão; 0 tabelas não estruturais ou não reconhecidas foram registradas para auditoria.",
-    "extractedAt": "2026-11-27T13:10:13+00:00",
-    "sourceHash": "89a96c9303af5cb00f7d1208fd54b9bef6e5bb3fbe9f8773d5f22ead8c58dfae",
+    "extractedAt": "2026-12-02T18:27:32+00:00",
+    "sourceHash": "1711ea641fc9ca017f55db1f96ded7f963d2865f6522e12a3b4f5382e674b85b",
     "totalRows": 314,
     "tableCount": 2,
     "hierarchyIssues": 5,
@@ -82,7 +82,9 @@
     ],
     "technicalNote": null,
     "manualReference": "Leiaute do CT-e, CT-e OS e GTV-e — MOC on-line CT-e",
-    "sourceCoverageCheck": "Seções principais e raiz reconhecidas; conferência de cobertura e XSD ainda pendentes."
+    "sourceCoverageCheck": "Seções principais e raiz reconhecidas; conferência de cobertura e XSD ainda pendentes.",
+    "snapshotId": "2026-12-02T18-27-32+00-00-f3eb2e1f1f75",
+    "technicalHash": "f3eb2e1f1f7534f8ba0ac4736ba78b11026e1eed494bb1d14707dd420de0c0c9"
   },
   "groups": [
     {
@@ -5147,7 +5149,7 @@
         "length": "13v2",
         "domain": "",
         "regex": "ER27",
-        "observation": "15 posições, sendo 13 inteiras e 2 casas decimais. Pode conter zeros quando o CTe for de complemento\n                  de ICMS Observação: A partir 2027, os valores de IBS e CBS compõem o Valor Total da Prestação"
+        "observation": "15 posições, sendo 13 inteiras e 2 casas decimais. Pode conter zeros quando o CTe for de complemento\n                  de ICMS"
       },
       "sourceValues": {
         "order": "95",

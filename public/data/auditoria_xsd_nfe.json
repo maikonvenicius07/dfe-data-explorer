@@ -41,13 +41,13 @@
   "targetRelease": "010h v.1.03 / NT 2026.008 v.1.01",
   "status": "comparacao-executada",
   "monitor": {
-    "lastCheckAt": "2026-12-02T15:03:19+00:00",
+    "lastCheckAt": "2026-12-02T18:27:51+00:00",
     "status": "parcial",
     "publications": 182,
-    "directLinks": 111,
+    "directLinks": 0,
     "storedPackages": 5,
     "errors": [
-      "Schemas XML NF-e 010d_v1.01 - CNPJ Alfanumérico - NT 2026.004.v.1.01, Eventos e ws de Consulta CCC. (Publicado em 08/06/2026): Pacote sem XSD ou acima dos limites"
+      "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     ]
   },
   "reviewQueue": [

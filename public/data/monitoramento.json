@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T15:02:47+00:00",
+  "checkedAt": "2026-12-02T18:27:23+00:00",
   "documents": {
     "nfe": {
       "label": "NF-e e NFC-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:47+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:50+00:00",
+      "lastCheckAt": "2026-12-02T18:27:23+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:25+00:00",
       "rows": 1201,
       "technicalNote": "NT 2026.008 v.1.01",
       "catalogExtractedAt": "2026-12-01T14:31:03+00:00",
@@ -1320,8 +1320,8 @@
       "label": "DC-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/DCe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:50+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:51+00:00",
+      "lastCheckAt": "2026-12-02T18:27:25+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:26+00:00",
       "rows": 111,
       "technicalNote": "NT 2024.001 v.1.21",
       "catalogExtractedAt": "2026-11-27T13:10:08+00:00",
@@ -1331,33 +1331,2380 @@
     "cte": {
       "label": "CT-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
-      "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:51+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:57+00:00",
-      "rows": 978,
+      "status": "atualizado",
+      "lastCheckAt": "2026-12-02T18:27:27+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:31+00:00",
+      "rows": 986,
       "technicalNote": null,
-      "catalogExtractedAt": "2026-11-27T13:10:12+00:00",
-      "events": [],
-      "message": "Nenhuma alteração técnica identificada"
+      "catalogExtractedAt": "2026-12-02T18:27:31+00:00",
+      "events": [
+        {
+          "id": "462f1796726b5a5fe4b53369",
+          "date": "2026-12-02T18:27:31+00:00",
+          "technicalNote": null,
+          "previousNote": null,
+          "previousSnapshot": null,
+          "beforeHash": "82a24ca22a0663fc09d3140acce62c6d6077d265535a99a1f38725d6f28f66ed",
+          "afterHash": "68bc9a191d40270fde0de4c66d63350008ce47e28d728613d17ccefa61c5fc93",
+          "counts": {
+            "alterado": 101,
+            "incluído": 8
+          },
+          "changes": [
+            {
+              "id": "cte:014c3c802a6c837114646e71",
+              "field": "nOCA",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:047651ba5bec6031bc4d1227",
+              "field": "nProt",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:04787449bd49cbe702678962",
+              "field": "vIBSSNtot",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:04eec8eb354958b8a3e8e7c1",
+              "field": "xSeg",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:054a1910563d52ff73d352f5",
+              "field": "vCBSSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:0649a934614e87fdd1f06595",
+              "field": "nAver",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:107c54a1ddfe423d491681bd",
+              "field": "fone",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:1235be89fa84c2d657424acf",
+              "field": "chave",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:127cf19045b9a018e30ea271",
+              "field": "ferrEmi",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S046",
+                  "after": "S047"
+                }
+              }
+            },
+            {
+              "id": "cte:1456b72bb301ee881f4b032f",
+              "field": "xNavio",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:148fd7d3deaaccc184745ba8",
+              "field": "seg",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:1747eecc3ed67e5cc6bea898",
+              "field": "pIBSSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:18bb8c15d19f3d3341e14e6d",
+              "field": "dPrevAereo",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:18df99b54e3d3180632dcac7",
+              "field": "nLacre",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:1a0d5d48b76502b2f3d4e04d",
+              "field": "vPrest",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "original": {
+                  "before": {
+                    "order": "106",
+                    "tag": "vPrest",
+                    "level": "2",
+                    "officialParent": "det",
+                    "description": "Valor da Prestação do Serviço",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1 - 1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "ER27",
+                    "observation": "15 posições, sendo 13 inteiras e 2 casas decimais. Pode conter zeros quando o CT-e for de complemento de ICMS Observação: A partir 2027, os valores de IBS e CBS compõem o Valor Total da Prestação"
+                  },
+                  "after": {
+                    "order": "106",
+                    "tag": "vPrest",
+                    "level": "2",
+                    "officialParent": "det",
+                    "description": "Valor da Prestação do Serviço",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1 - 1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "ER27",
+                    "observation": "15 posições, sendo 13 inteiras e 2 casas decimais. Pode conter zeros quando o CT-e for de complemento de ICMS"
+                  }
+                }
+              }
+            },
+            {
+              "id": "cte:1abc744a1daf31d191a37b29",
+              "field": "vTPrest",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "original": {
+                  "before": {
+                    "order": "201",
+                    "tag": "vTPrest",
+                    "level": "2",
+                    "officialParent": "vPrest",
+                    "description": "Valor Total da Prestação do Serviço",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1 - 1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "ER27",
+                    "observation": "15 posições, sendo 13 inteiras e 2 casas decimais. Pode conter zeros quando o CTe for de complemento\n                  de ICMS Observação: A partir 2027, os valores de IBS e CBS compõem o Valor Total da Prestação"
+                  },
+                  "after": {
+                    "order": "201",
+                    "tag": "vTPrest",
+                    "level": "2",
+                    "officialParent": "vPrest",
+                    "description": "Valor Total da Prestação do Serviço",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1 - 1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "ER27",
+                    "observation": "15 posições, sendo 13 inteiras e 2 casas decimais. Pode conter zeros quando o CTe for de complemento\n                  de ICMS"
+                  }
+                }
+              }
+            },
+            {
+              "id": "cte:1abe8e848c7fb4e1ea2056af",
+              "field": "rodo",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:1b57e3daf932f58c65a83918",
+              "field": "nMinu",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:21f00827f1dbbdb13a540612",
+              "field": "cTar",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:24bb0c7e9fa800e08308bb93",
+              "field": "nOcc",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:26c6861b30683a95c1e304c4",
+              "field": "RNTRC",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:2aaa03afb7163270842e552f",
+              "field": "CNPJ",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:336424a26902a1ac4640748e",
+              "field": "UF",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:34715a72d90b2caf6daf3853",
+              "field": "descEvento",
+              "officialId": "—",
+              "status": "incluído",
+              "new": {
+                "key": "cte:34715a72d90b2caf6daf3853",
+                "order": "IP02",
+                "officialId": "—",
+                "tag": "descEvento",
+                "description": "Descrição do Evento: “Estorno da Apropriação do Crédito Presumido”",
+                "kind": "E",
+                "parent": "cte:416f1392d160f2e5de417752",
+                "officialParent": "evEstornoApropCredPres",
+                "type": "C",
+                "occur": "1-1",
+                "length": "44",
+                "observation": "",
+                "mocGroup": "S042",
+                "sourceSection": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57 / 2.2.1. Evento de Solicitação Estorno do Evento de Apropriação de Crédito Presumido — Modelo 57",
+                "sourceLevel": "1",
+                "sourceHierarchyPath": "evEstornoApropCredPres/descEvento",
+                "sourceValues": {
+                  "order": "IP02",
+                  "tag": "descEvento",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Descrição do Evento: “Estorno da Apropriação do Crédito Presumido”",
+                  "kind": "E",
+                  "type": "C",
+                  "occur": "1-1",
+                  "length": "44",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "original": {
+                  "order": "IP02",
+                  "tag": "descEvento",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Descrição do Evento: “Estorno da Apropriação do Crédito Presumido”",
+                  "kind": "E",
+                  "type": "C",
+                  "occur": "1-1",
+                  "length": "44",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "hierarchyIssue": null,
+                "nonXmlMarker": null,
+                "sourceRootWrapper": null,
+                "mocHistorical": null,
+                "mocHistoricalReason": null
+              }
+            },
+            {
+              "id": "cte:362b5f21123418d93ea84f3b",
+              "field": "qTotEmb",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:36fd9198206b091a5d74da31",
+              "field": "tpTraf",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S046",
+                  "after": "S047"
+                }
+              }
+            },
+            {
+              "id": "cte:39e11ce8628a9291ad22c6f9",
+              "field": "unidRat",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:3a69ce96a80bbb1dd28ee59f",
+              "field": "infSeg",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:3d076f12a50f96832d110b55",
+              "field": "vCBSSNtot",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:3dc22d82eec98d809921a7cd",
+              "field": "occ",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:416f1392d160f2e5de417752",
+              "field": "evEstornoApropCredPres",
+              "officialId": "—",
+              "status": "incluído",
+              "new": {
+                "key": "cte:416f1392d160f2e5de417752",
+                "order": "IP01",
+                "officialId": "—",
+                "tag": "evEstornoApropCredPres",
+                "description": "TAG raiz",
+                "kind": "G",
+                "parent": null,
+                "officialParent": "detEvento",
+                "type": "-",
+                "occur": "-",
+                "length": "-",
+                "observation": "",
+                "mocGroup": "S042",
+                "sourceSection": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57 / 2.2.1. Evento de Solicitação Estorno do Evento de Apropriação de Crédito Presumido — Modelo 57",
+                "sourceLevel": "0",
+                "sourceHierarchyPath": "evEstornoApropCredPres",
+                "sourceValues": {
+                  "order": "IP01",
+                  "tag": "evEstornoApropCredPres",
+                  "level": "0",
+                  "officialParent": "detEvento",
+                  "description": "TAG raiz",
+                  "kind": "G",
+                  "type": "-",
+                  "occur": "-",
+                  "length": "-",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "original": {
+                  "order": "IP01",
+                  "tag": "evEstornoApropCredPres",
+                  "level": "0",
+                  "officialParent": "detEvento",
+                  "description": "TAG raiz",
+                  "kind": "G",
+                  "type": "-",
+                  "occur": "-",
+                  "length": "-",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "hierarchyIssue": null,
+                "nonXmlMarker": null,
+                "sourceRootWrapper": null,
+                "mocHistorical": null,
+                "mocHistoricalReason": null
+              }
+            },
+            {
+              "id": "cte:434d67a34d13cff3842ac372",
+              "field": "xDime",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:437516859c00ba0e655ed279",
+              "field": "tpRBSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:43aa8ca4885d2ab055cc7eb0",
+              "field": "nItem",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:450b3fd54f8c9782553584f6",
+              "field": "dRefPgto",
+              "officialId": "—",
+              "status": "incluído",
+              "new": {
+                "key": "cte:450b3fd54f8c9782553584f6",
+                "order": "",
+                "officialId": "—",
+                "tag": "dRefPgto",
+                "description": "Data de referência do pagamento",
+                "kind": "E",
+                "parent": "cte:7cdee07992b065a5d3ac3cb9",
+                "officialParent": "duto",
+                "type": "D",
+                "occur": "0-1",
+                "length": "",
+                "observation": "",
+                "mocGroup": "S049",
+                "sourceSection": "3. Leiautes Específicos dos Modais / 3.5. Modal Dutoviário",
+                "sourceLevel": "1",
+                "sourceHierarchyPath": "duto/dRefPgto",
+                "sourceValues": {
+                  "order": "",
+                  "tag": "dRefPgto",
+                  "level": "1",
+                  "officialParent": "duto",
+                  "description": "Data de referência do pagamento",
+                  "kind": "E",
+                  "type": "D",
+                  "occur": "0-1",
+                  "length": "",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "original": {
+                  "order": "",
+                  "tag": "dRefPgto",
+                  "level": "1",
+                  "officialParent": "duto",
+                  "description": "Data de referência do pagamento",
+                  "kind": "E",
+                  "type": "D",
+                  "occur": "0-1",
+                  "length": "",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "hierarchyIssue": null,
+                "nonXmlMarker": null,
+                "sourceRootWrapper": null,
+                "mocHistorical": null,
+                "mocHistoricalReason": null
+              }
+            },
+            {
+              "id": "cte:450e8d948e3698ecfbee7ac6",
+              "field": "nProt",
+              "officialId": "—",
+              "status": "incluído",
+              "new": {
+                "key": "cte:450e8d948e3698ecfbee7ac6",
+                "order": "IP03",
+                "officialId": "—",
+                "tag": "nProt",
+                "description": "Informar o número do protocolo de autorização do DFe",
+                "kind": "E",
+                "parent": "cte:416f1392d160f2e5de417752",
+                "officialParent": "evEstornoApropCredPres",
+                "type": "N",
+                "occur": "1-1",
+                "length": "15",
+                "observation": "",
+                "mocGroup": "S042",
+                "sourceSection": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57 / 2.2.1. Evento de Solicitação Estorno do Evento de Apropriação de Crédito Presumido — Modelo 57",
+                "sourceLevel": "1",
+                "sourceHierarchyPath": "evEstornoApropCredPres/nProt",
+                "sourceValues": {
+                  "order": "IP03",
+                  "tag": "nProt",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Informar o número do protocolo de autorização do DFe",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "15",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "original": {
+                  "order": "IP03",
+                  "tag": "nProt",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Informar o número do protocolo de autorização do DFe",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "15",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "hierarchyIssue": null,
+                "nonXmlMarker": null,
+                "sourceRootWrapper": null,
+                "mocHistorical": null,
+                "mocHistoricalReason": null
+              }
+            },
+            {
+              "id": "cte:485ef1ecd906e3019d227b83",
+              "field": "qTotProd",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:4a8ffa40fb2bb54c06470d8c",
+              "field": "idEvento",
+              "officialId": "—",
+              "status": "incluído",
+              "new": {
+                "key": "cte:4a8ffa40fb2bb54c06470d8c",
+                "order": "IP05",
+                "officialId": "—",
+                "tag": "idEvento",
+                "description": "Identificação do evento composta por Chave de Acesso do CTe (tam. 44) + Código do tipo de evento (tam. 60 + Número sequencial (tam. 3)",
+                "kind": "E",
+                "parent": "cte:416f1392d160f2e5de417752",
+                "officialParent": "evEstornoApropCredPres",
+                "type": "N",
+                "occur": "1-1",
+                "length": "53",
+                "observation": "",
+                "mocGroup": "S042",
+                "sourceSection": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57 / 2.2.1. Evento de Solicitação Estorno do Evento de Apropriação de Crédito Presumido — Modelo 57",
+                "sourceLevel": "1",
+                "sourceHierarchyPath": "evEstornoApropCredPres/idEvento",
+                "sourceValues": {
+                  "order": "IP05",
+                  "tag": "idEvento",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Identificação do evento composta por Chave de Acesso do CTe (tam. 44) + Código do tipo de evento (tam. 60 + Número sequencial (tam. 3)",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "53",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "original": {
+                  "order": "IP05",
+                  "tag": "idEvento",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Identificação do evento composta por Chave de Acesso do CTe (tam. 44) + Código do tipo de evento (tam. 60 + Número sequencial (tam. 3)",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "53",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "hierarchyIssue": null,
+                "nonXmlMarker": null,
+                "sourceRootWrapper": null,
+                "mocHistorical": null,
+                "mocHistoricalReason": null
+              }
+            },
+            {
+              "id": "cte:51d6006ba98e5fa0f5e70147",
+              "field": "tarifa",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:55051b5b5e39457d0c825138",
+              "field": "respFat",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S046",
+                  "after": "S047"
+                }
+              }
+            },
+            {
+              "id": "cte:591cd9b3f568c48458072e7c",
+              "field": "codPontoSaida",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "cte:599a90e17c9ec7ad34a6ff6a",
+              "field": "tpNav",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:5bef7a737d96c5308c29ddfa",
+              "field": "dEmi",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:6312abdd644f5f6fac34caa8",
+              "field": "aereo",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:66ed87ec41f9ba9acaf87eac",
+              "field": "COTM",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:68d39f0170f63f93e805b5e1",
+              "field": "natCarga",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:6c5efa735a0573db062a3ef0",
+              "field": "balsa",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:6e3856b91d7866c346a13819",
+              "field": "nONU",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:6e4b6836b72459b19b302055",
+              "field": "vIBSPendSusp",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:6f34ebbe991e7d49554d131c",
+              "field": "multimodal",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:6f8666a2f48e3b6a7a767c52",
+              "field": "nProtApropCredPres",
+              "officialId": "—",
+              "status": "incluído",
+              "new": {
+                "key": "cte:6f8666a2f48e3b6a7a767c52",
+                "order": "IP04",
+                "officialId": "—",
+                "tag": "nProtApropCredPres",
+                "description": "Informar o número do protocolo de autorização do evento de apropriação de crédito presumido que será cancelado",
+                "kind": "E",
+                "parent": "cte:416f1392d160f2e5de417752",
+                "officialParent": "evEstornoApropCredPres",
+                "type": "N",
+                "occur": "1-1",
+                "length": "15",
+                "observation": "",
+                "mocGroup": "S042",
+                "sourceSection": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57 / 2.2.1. Evento de Solicitação Estorno do Evento de Apropriação de Crédito Presumido — Modelo 57",
+                "sourceLevel": "1",
+                "sourceHierarchyPath": "evEstornoApropCredPres/nProtApropCredPres",
+                "sourceValues": {
+                  "order": "IP04",
+                  "tag": "nProtApropCredPres",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Informar o número do protocolo de autorização do evento de apropriação de crédito presumido que será cancelado",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "15",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "original": {
+                  "order": "IP04",
+                  "tag": "nProtApropCredPres",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Informar o número do protocolo de autorização do evento de apropriação de crédito presumido que será cancelado",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "15",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "hierarchyIssue": null,
+                "nonXmlMarker": null,
+                "sourceRootWrapper": null,
+                "mocHistorical": null,
+                "mocHistoricalReason": null
+              }
+            },
+            {
+              "id": "cte:71c7848a087f2e7fb123f47f",
+              "field": "codPontoEntrada",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "cte:7287bb88e81b51d23d4aaec7",
+              "field": "vCBSSNtotPendSusp",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:75cf7e91c7577032c5e0dbf4",
+              "field": "vTar",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "cte:784ce54f978018acee37d605",
+              "field": "serie",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:7c0bf63019a571bc67bb4d80",
+              "field": "CNPJ",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:7cdee07992b065a5d3ac3cb9",
+              "field": "duto",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "cte:7d0e5d6642411b1bfd45d1fc",
+              "field": "vCredPresIBS",
+              "officialId": "—",
+              "status": "incluído",
+              "new": {
+                "key": "cte:7d0e5d6642411b1bfd45d1fc",
+                "order": "IP10",
+                "officialId": "—",
+                "tag": "vCredPresIBS",
+                "description": "Valor do Estorno de Crédito Presumido IBS",
+                "kind": "E",
+                "parent": "cte:416f1392d160f2e5de417752",
+                "officialParent": "evEstornoApropCredPres",
+                "type": "N",
+                "occur": "1-1",
+                "length": "13v2",
+                "observation": "",
+                "mocGroup": "S042",
+                "sourceSection": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57 / 2.2.1. Evento de Solicitação Estorno do Evento de Apropriação de Crédito Presumido — Modelo 57",
+                "sourceLevel": "1",
+                "sourceHierarchyPath": "evEstornoApropCredPres/vCredPresIBS",
+                "sourceValues": {
+                  "order": "IP10",
+                  "tag": "vCredPresIBS",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Valor do Estorno de Crédito Presumido IBS",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "13v2",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "original": {
+                  "order": "IP10",
+                  "tag": "vCredPresIBS",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Valor do Estorno de Crédito Presumido IBS",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "13v2",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "hierarchyIssue": null,
+                "nonXmlMarker": null,
+                "sourceRootWrapper": null,
+                "mocHistorical": null,
+                "mocHistoricalReason": null
+              }
+            },
+            {
+              "id": "cte:7f0cf4a7da3736ac17e74ba9",
+              "field": "ferrov",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S046",
+                  "after": "S047"
+                }
+              }
+            },
+            {
+              "id": "cte:7ff22e39dbf6a723c5d108c1",
+              "field": "vPrest",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:85085f847662a5ef386906e7",
+              "field": "unidRat",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:856e2a65649f419d4d5b6176",
+              "field": "trafMut",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S046",
+                  "after": "S047"
+                }
+              }
+            },
+            {
+              "id": "cte:8c9404d52df1a6498b8946dc",
+              "field": "infTotAP",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:92c4d1b10f32e5013eb265ee",
+              "field": "nProt",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S043",
+                  "after": "S044"
+                }
+              }
+            },
+            {
+              "id": "cte:938aead8b1d11fa9b29eb916",
+              "field": "infDoc",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:970f40ed3837165eb896b7cd",
+              "field": "pCBSSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:98b11124db6d8bab0c02b874",
+              "field": "nCont",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:98b36114ad9c618e0659d579",
+              "field": "evCancTribSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S043",
+                  "after": "S044"
+                }
+              }
+            },
+            {
+              "id": "cte:99c6a810e99d09a436319f06",
+              "field": "evTribSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:9dd6bcc40a2976fd6fe6b279",
+              "field": "vAFRMM",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:a027cd89c4077dde9557b103",
+              "field": "detCont",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:a06b5cba55c41d006ad65c59",
+              "field": "gTribItemSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:a1316f130686fc55d70388b3",
+              "field": "nContrato",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "cte:a4e820424c70c2183c6511e4",
+              "field": "classDuto",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "cte:a84087e2ecbeee5acbdbc4dc",
+              "field": "nViag",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:a9054bca4de87293ec8a4bd3",
+              "field": "cInfManu",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:a959b7a67b35197b6ba5aef6",
+              "field": "direc",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:ad06629ea43714401d7f1ae5",
+              "field": "nDoc",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:b11655092916a6e097fe13d3",
+              "field": "tpContratacao",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "cte:b20237a3f32cc918fe1b448f",
+              "field": "CL",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:b2c64096de970f562203044d",
+              "field": "xBalsa",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:b47969f1d55b9911e9b3d092",
+              "field": "vRBSNitem",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:b67a18f2ff7fa1158c222bb8",
+              "field": "dFim",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "cte:b81003bcc03392f55adf2684",
+              "field": "infNF",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:be7487bfd6ced8e430f38407",
+              "field": "cInt",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:bf7fbf41f08f5da644b39c90",
+              "field": "gTotalSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:c84c2c603e2dc06bb40a387b",
+              "field": "vCredPresCBS",
+              "officialId": "—",
+              "status": "incluído",
+              "new": {
+                "key": "cte:c84c2c603e2dc06bb40a387b",
+                "order": "IP13",
+                "officialId": "—",
+                "tag": "vCredPresCBS",
+                "description": "Valor do Estorno de Crédito Presumido CBS",
+                "kind": "E",
+                "parent": "cte:416f1392d160f2e5de417752",
+                "officialParent": "evEstornoApropCredPres",
+                "type": "N",
+                "occur": "1-1",
+                "length": "13v2",
+                "observation": "",
+                "mocGroup": "S042",
+                "sourceSection": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57 / 2.2.1. Evento de Solicitação Estorno do Evento de Apropriação de Crédito Presumido — Modelo 57",
+                "sourceLevel": "1",
+                "sourceHierarchyPath": "evEstornoApropCredPres/vCredPresCBS",
+                "sourceValues": {
+                  "order": "IP13",
+                  "tag": "vCredPresCBS",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Valor do Estorno de Crédito Presumido CBS",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "13v2",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "original": {
+                  "order": "IP13",
+                  "tag": "vCredPresCBS",
+                  "level": "1",
+                  "officialParent": "evEstornoApropCredPres",
+                  "description": "Valor do Estorno de Crédito Presumido CBS",
+                  "kind": "E",
+                  "type": "N",
+                  "occur": "1-1",
+                  "length": "13v2",
+                  "domain": "",
+                  "regex": "",
+                  "observation": ""
+                },
+                "hierarchyIssue": null,
+                "nonXmlMarker": null,
+                "sourceRootWrapper": null,
+                "mocHistorical": null,
+                "mocHistoricalReason": null
+              }
+            },
+            {
+              "id": "cte:c987b66ab46135fba3ed3057",
+              "field": "serie",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:cb4361c4c0b236cbc4954429",
+              "field": "aquav",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:cd0df299f0391f3f4f098c0b",
+              "field": "infNFe",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:cf8a366c26b33745d697636b",
+              "field": "IE",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:d075614c84d21291ce2872e5",
+              "field": "descEvento",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:d0f8a181f1b965e4c6bebdce",
+              "field": "irin",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:d26997de0bd8a2d93b8b1e5f",
+              "field": "vRBSNtot",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:d77b0b2ce900763fe14ced0e",
+              "field": "peri",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:d851a064b7519e33501245f1",
+              "field": "vBCCredPres",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "description": {
+                  "before": "Valor da base de cálculo do item \n Valor total da base de cálculo da operação do crédito presumido \n Valor total do crédito presumido do IBS. Informar zero quando não houver crédito presumido de IBS. \n Valor total do crédito presumido da CBS. Informar zero quando não houver crédito presumido de CBS.",
+                  "after": "Valor total da base de cálculo da operação do crédito presumido"
+                },
+                "sourceValues": {
+                  "before": {
+                    "order": "",
+                    "tag": "vBCCredPres",
+                    "level": "1",
+                    "officialParent": "evApropriaCredPres",
+                    "description": "Valor da base de cálculo do item \n Valor total da base de cálculo da operação do crédito presumido \n Valor total do crédito presumido do IBS. Informar zero quando não houver crédito presumido de IBS. \n Valor total do crédito presumido da CBS. Informar zero quando não houver crédito presumido de CBS.",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1-1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "",
+                    "observation": ""
+                  },
+                  "after": {
+                    "order": "",
+                    "tag": "vBCCredPres",
+                    "level": "1",
+                    "officialParent": "evApropriaCredPres",
+                    "description": "Valor total da base de cálculo da operação do crédito presumido",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1-1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "",
+                    "observation": ""
+                  }
+                },
+                "original": {
+                  "before": {
+                    "order": "",
+                    "tag": "vBCCredPres",
+                    "level": "1",
+                    "officialParent": "evApropriaCredPres",
+                    "description": "Valor da base de cálculo do item Valor total da base de cálculo da operação do crédito presumido Valor total do crédito presumido do IBS. Informar zero quando não houver crédito presumido de IBS. Valor total do crédito presumido da CBS. Informar zero quando não houver crédito presumido de CBS.",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1-1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "",
+                    "observation": ""
+                  },
+                  "after": {
+                    "order": "",
+                    "tag": "vBCCredPres",
+                    "level": "1",
+                    "officialParent": "evApropriaCredPres",
+                    "description": "Valor total da base de cálculo da operação do crédito presumido",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1-1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "",
+                    "observation": ""
+                  }
+                }
+              }
+            },
+            {
+              "id": "cte:d85f674787039ba8bd0a8555",
+              "field": "uniAP",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:d89a71399c17bf5d0eaa19eb",
+              "field": "vIBSSNtotPendSusp",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:da00de805aaaac7b3572ea92",
+              "field": "lacre",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S047",
+                  "after": "S048"
+                }
+              }
+            },
+            {
+              "id": "cte:e4d7ee45e00d9768482ebfec",
+              "field": "vTar",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S045",
+                  "after": "S046"
+                }
+              }
+            },
+            {
+              "id": "cte:e6d006172f16afbbd1ace28c",
+              "field": "indNegociavel",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:e91584c7778abac0b052f578",
+              "field": "vCBSPendSusp",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:ecc4deb01300a8351fbb474f",
+              "field": "nApol",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S049",
+                  "after": "S050"
+                }
+              }
+            },
+            {
+              "id": "cte:ee845dc2fdeae2f89e521d82",
+              "field": "descEvento",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S043",
+                  "after": "S044"
+                }
+              }
+            },
+            {
+              "id": "cte:ef656046f1c9ce11a51b8605",
+              "field": "vIBSSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S042",
+                  "after": "S043"
+                }
+              }
+            },
+            {
+              "id": "cte:f6759aed4d53998e3615e6d7",
+              "field": "emiOcc",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S044",
+                  "after": "S045"
+                }
+              }
+            },
+            {
+              "id": "cte:f88a297a8941e89cc0f89d5b",
+              "field": "nProtEvTribSN",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S043",
+                  "after": "S044"
+                }
+              }
+            },
+            {
+              "id": "cte:fc3aceb4a39ac40b2c14e3e7",
+              "field": "dIni",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "mocGroup": {
+                  "before": "S048",
+                  "after": "S049"
+                }
+              }
+            },
+            {
+              "id": "groups",
+              "field": "Grupos editoriais",
+              "status": "alterado",
+              "changes": {
+                "groups": {
+                  "before": [
+                    {
+                      "id": "S001",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57",
+                      "order": 1
+                    },
+                    {
+                      "id": "S002",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — versao",
+                      "order": 2
+                    },
+                    {
+                      "id": "S003",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — Id",
+                      "order": 3
+                    },
+                    {
+                      "id": "S004",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — ide",
+                      "order": 4
+                    },
+                    {
+                      "id": "S005",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — compl",
+                      "order": 5
+                    },
+                    {
+                      "id": "S006",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — emit",
+                      "order": 6
+                    },
+                    {
+                      "id": "S007",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — rem",
+                      "order": 7
+                    },
+                    {
+                      "id": "S008",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — exped",
+                      "order": 8
+                    },
+                    {
+                      "id": "S009",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — receb",
+                      "order": 9
+                    },
+                    {
+                      "id": "S010",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — dest",
+                      "order": 10
+                    },
+                    {
+                      "id": "S011",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — vPrest",
+                      "order": 11
+                    },
+                    {
+                      "id": "S012",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — imp",
+                      "order": 12
+                    },
+                    {
+                      "id": "S013",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infCTeNorm",
+                      "order": 13
+                    },
+                    {
+                      "id": "S014",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infCteComp",
+                      "order": 14
+                    },
+                    {
+                      "id": "S015",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — autXML",
+                      "order": 15
+                    },
+                    {
+                      "id": "S016",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infRespTec",
+                      "order": 16
+                    },
+                    {
+                      "id": "S017",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infSolicNFF",
+                      "order": 17
+                    },
+                    {
+                      "id": "S018",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infPAA",
+                      "order": 18
+                    },
+                    {
+                      "id": "S019",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — pgtoVinc",
+                      "order": 19
+                    },
+                    {
+                      "id": "S020",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infCTeSupl",
+                      "order": 20
+                    },
+                    {
+                      "id": "S021",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57",
+                      "order": 21
+                    },
+                    {
+                      "id": "S022",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — versao",
+                      "order": 22
+                    },
+                    {
+                      "id": "S023",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — Id",
+                      "order": 23
+                    },
+                    {
+                      "id": "S024",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — ide",
+                      "order": 24
+                    },
+                    {
+                      "id": "S025",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — compl",
+                      "order": 25
+                    },
+                    {
+                      "id": "S026",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — emit",
+                      "order": 26
+                    },
+                    {
+                      "id": "S027",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — toma",
+                      "order": 27
+                    },
+                    {
+                      "id": "S028",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infCarga",
+                      "order": 28
+                    },
+                    {
+                      "id": "S029",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — det",
+                      "order": 29
+                    },
+                    {
+                      "id": "S030",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infModal",
+                      "order": 30
+                    },
+                    {
+                      "id": "S031",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — cobr",
+                      "order": 31
+                    },
+                    {
+                      "id": "S032",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infCteSub",
+                      "order": 32
+                    },
+                    {
+                      "id": "S033",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — imp",
+                      "order": 33
+                    },
+                    {
+                      "id": "S034",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — total",
+                      "order": 34
+                    },
+                    {
+                      "id": "S035",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — autXML",
+                      "order": 35
+                    },
+                    {
+                      "id": "S036",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infRespTec",
+                      "order": 36
+                    },
+                    {
+                      "id": "S037",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infSolicNFF",
+                      "order": 37
+                    },
+                    {
+                      "id": "S038",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infPAA",
+                      "order": 38
+                    },
+                    {
+                      "id": "S039",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — pgtoVinc",
+                      "order": 39
+                    },
+                    {
+                      "id": "S040",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infCTeSupl",
+                      "order": 40
+                    },
+                    {
+                      "id": "S041",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57",
+                      "order": 41
+                    },
+                    {
+                      "id": "S042",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.3. Evento de Tributação do Simples Nacional",
+                      "order": 42
+                    },
+                    {
+                      "id": "S043",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.4. Evento de Cancelamento da Tributação do Simples Nacional",
+                      "order": 43
+                    },
+                    {
+                      "id": "S044",
+                      "description": "3. Leiautes Específicos dos Modais / 3.1. Modal Rodoviário",
+                      "order": 44
+                    },
+                    {
+                      "id": "S045",
+                      "description": "3. Leiautes Específicos dos Modais / 3.2. Modal Aéreo",
+                      "order": 45
+                    },
+                    {
+                      "id": "S046",
+                      "description": "3. Leiautes Específicos dos Modais / 3.3. Modal Ferroviário",
+                      "order": 46
+                    },
+                    {
+                      "id": "S047",
+                      "description": "3. Leiautes Específicos dos Modais / 3.4. Modal Aquaviário",
+                      "order": 47
+                    },
+                    {
+                      "id": "S048",
+                      "description": "3. Leiautes Específicos dos Modais / 3.5. Modal Dutoviário",
+                      "order": 48
+                    },
+                    {
+                      "id": "S049",
+                      "description": "3. Leiautes Específicos dos Modais / 3.6. Multimodal",
+                      "order": 49
+                    }
+                  ],
+                  "after": [
+                    {
+                      "id": "S001",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57",
+                      "order": 1
+                    },
+                    {
+                      "id": "S002",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — versao",
+                      "order": 2
+                    },
+                    {
+                      "id": "S003",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — Id",
+                      "order": 3
+                    },
+                    {
+                      "id": "S004",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — ide",
+                      "order": 4
+                    },
+                    {
+                      "id": "S005",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — compl",
+                      "order": 5
+                    },
+                    {
+                      "id": "S006",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — emit",
+                      "order": 6
+                    },
+                    {
+                      "id": "S007",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — rem",
+                      "order": 7
+                    },
+                    {
+                      "id": "S008",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — exped",
+                      "order": 8
+                    },
+                    {
+                      "id": "S009",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — receb",
+                      "order": 9
+                    },
+                    {
+                      "id": "S010",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — dest",
+                      "order": 10
+                    },
+                    {
+                      "id": "S011",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — vPrest",
+                      "order": 11
+                    },
+                    {
+                      "id": "S012",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — imp",
+                      "order": 12
+                    },
+                    {
+                      "id": "S013",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infCTeNorm",
+                      "order": 13
+                    },
+                    {
+                      "id": "S014",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infCteComp",
+                      "order": 14
+                    },
+                    {
+                      "id": "S015",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — autXML",
+                      "order": 15
+                    },
+                    {
+                      "id": "S016",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infRespTec",
+                      "order": 16
+                    },
+                    {
+                      "id": "S017",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infSolicNFF",
+                      "order": 17
+                    },
+                    {
+                      "id": "S018",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infPAA",
+                      "order": 18
+                    },
+                    {
+                      "id": "S019",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — pgtoVinc",
+                      "order": 19
+                    },
+                    {
+                      "id": "S020",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 — infCTeSupl",
+                      "order": 20
+                    },
+                    {
+                      "id": "S021",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57",
+                      "order": 21
+                    },
+                    {
+                      "id": "S022",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — versao",
+                      "order": 22
+                    },
+                    {
+                      "id": "S023",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — Id",
+                      "order": 23
+                    },
+                    {
+                      "id": "S024",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — ide",
+                      "order": 24
+                    },
+                    {
+                      "id": "S025",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — compl",
+                      "order": 25
+                    },
+                    {
+                      "id": "S026",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — emit",
+                      "order": 26
+                    },
+                    {
+                      "id": "S027",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — toma",
+                      "order": 27
+                    },
+                    {
+                      "id": "S028",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infCarga",
+                      "order": 28
+                    },
+                    {
+                      "id": "S029",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — det",
+                      "order": 29
+                    },
+                    {
+                      "id": "S030",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infModal",
+                      "order": 30
+                    },
+                    {
+                      "id": "S031",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — cobr",
+                      "order": 31
+                    },
+                    {
+                      "id": "S032",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infCteSub",
+                      "order": 32
+                    },
+                    {
+                      "id": "S033",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — imp",
+                      "order": 33
+                    },
+                    {
+                      "id": "S034",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — total",
+                      "order": 34
+                    },
+                    {
+                      "id": "S035",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — autXML",
+                      "order": 35
+                    },
+                    {
+                      "id": "S036",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infRespTec",
+                      "order": 36
+                    },
+                    {
+                      "id": "S037",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infSolicNFF",
+                      "order": 37
+                    },
+                    {
+                      "id": "S038",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infPAA",
+                      "order": 38
+                    },
+                    {
+                      "id": "S039",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — pgtoVinc",
+                      "order": 39
+                    },
+                    {
+                      "id": "S040",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.1. CT-e Simplificado — Modelo 57 — infCTeSupl",
+                      "order": 40
+                    },
+                    {
+                      "id": "S041",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57",
+                      "order": 41
+                    },
+                    {
+                      "id": "S042",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.2. Evento de Apropriação do Crédito Presumido — Modelo 57 / 2.2.1. Evento de Solicitação Estorno do Evento de Apropriação de Crédito Presumido — Modelo 57",
+                      "order": 42
+                    },
+                    {
+                      "id": "S043",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.3. Evento de Tributação do Simples Nacional",
+                      "order": 43
+                    },
+                    {
+                      "id": "S044",
+                      "description": "2. CT-e de Transporte de Carga — Modelo 57 / 2.4. Evento de Cancelamento da Tributação do Simples Nacional",
+                      "order": 44
+                    },
+                    {
+                      "id": "S045",
+                      "description": "3. Leiautes Específicos dos Modais / 3.1. Modal Rodoviário",
+                      "order": 45
+                    },
+                    {
+                      "id": "S046",
+                      "description": "3. Leiautes Específicos dos Modais / 3.2. Modal Aéreo",
+                      "order": 46
+                    },
+                    {
+                      "id": "S047",
+                      "description": "3. Leiautes Específicos dos Modais / 3.3. Modal Ferroviário",
+                      "order": 47
+                    },
+                    {
+                      "id": "S048",
+                      "description": "3. Leiautes Específicos dos Modais / 3.4. Modal Aquaviário",
+                      "order": 48
+                    },
+                    {
+                      "id": "S049",
+                      "description": "3. Leiautes Específicos dos Modais / 3.5. Modal Dutoviário",
+                      "order": 49
+                    },
+                    {
+                      "id": "S050",
+                      "description": "3. Leiautes Específicos dos Modais / 3.6. Multimodal",
+                      "order": 50
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "message": "CT-e: 109 diferença(s) de documentação; NT: não identificada"
+        }
+      ],
+      "message": "CT-e: 109 diferença(s) de documentação; NT: não identificada"
     },
     "cteos": {
       "label": "CT-e OS",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
-      "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:57+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:58+00:00",
+      "status": "atualizado",
+      "lastCheckAt": "2026-12-02T18:27:31+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:32+00:00",
       "rows": 314,
       "technicalNote": null,
-      "catalogExtractedAt": "2026-11-27T13:10:13+00:00",
-      "events": [],
-      "message": "Nenhuma alteração técnica identificada"
+      "catalogExtractedAt": "2026-12-02T18:27:32+00:00",
+      "events": [
+        {
+          "id": "7274359ce5d0d1a6a7547eb7",
+          "date": "2026-12-02T18:27:32+00:00",
+          "technicalNote": null,
+          "previousNote": null,
+          "previousSnapshot": null,
+          "beforeHash": "71f3c25a17cd14dcd89e0a4d20b5152f24050ec340aac8ff9c0a92e28074b29e",
+          "afterHash": "f3eb2e1f1f7534f8ba0ac4736ba78b11026e1eed494bb1d14707dd420de0c0c9",
+          "counts": {
+            "alterado": 1
+          },
+          "changes": [
+            {
+              "id": "cteos:6ef2df39cdd908f4be85f792",
+              "field": "vTPrest",
+              "officialId": "—",
+              "status": "alterado",
+              "changes": {
+                "original": {
+                  "before": {
+                    "order": "95",
+                    "tag": "vTPrest",
+                    "level": "2",
+                    "officialParent": "vPrest",
+                    "description": "Valor Total da Prestação do Serviço",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1 - 1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "ER27",
+                    "observation": "15 posições, sendo 13 inteiras e 2 casas decimais. Pode conter zeros quando o CTe for de complemento\n                  de ICMS Observação: A partir 2027, os valores de IBS e CBS compõem o Valor Total da Prestação"
+                  },
+                  "after": {
+                    "order": "95",
+                    "tag": "vTPrest",
+                    "level": "2",
+                    "officialParent": "vPrest",
+                    "description": "Valor Total da Prestação do Serviço",
+                    "kind": "E",
+                    "type": "N",
+                    "occur": "1 - 1",
+                    "length": "13v2",
+                    "domain": "",
+                    "regex": "ER27",
+                    "observation": "15 posições, sendo 13 inteiras e 2 casas decimais. Pode conter zeros quando o CTe for de complemento\n                  de ICMS"
+                  }
+                }
+              }
+            }
+          ],
+          "message": "CT-e OS: 1 diferença(s) de documentação; NT: não identificada"
+        }
+      ],
+      "message": "CT-e OS: 1 diferença(s) de documentação; NT: não identificada"
     },
     "gtve": {
       "label": "GTVe",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:58+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:59+00:00",
+      "lastCheckAt": "2026-12-02T18:27:32+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:33+00:00",
       "rows": 162,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:13+00:00",
@@ -1368,8 +3715,8 @@
       "label": "NF-e ABI",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_ABI/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:59+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:01+00:00",
+      "lastCheckAt": "2026-12-02T18:27:33+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:35+00:00",
       "rows": 269,
       "technicalNote": "NT 2026.001 v1.00",
       "catalogExtractedAt": "2026-11-27T13:10:15+00:00",
@@ -1380,8 +3727,8 @@
       "label": "NFGAS",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFGAS/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:01+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:04+00:00",
+      "lastCheckAt": "2026-12-02T18:27:35+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:37+00:00",
       "rows": 464,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:17+00:00",
@@ -1392,8 +3739,8 @@
       "label": "NFAG",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFAG/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:04+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:06+00:00",
+      "lastCheckAt": "2026-12-02T18:27:37+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:39+00:00",
       "rows": 350,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:19+00:00",
@@ -1404,8 +3751,8 @@
       "label": "NF3-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/NF3e/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:06+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:10+00:00",
+      "lastCheckAt": "2026-12-02T18:27:39+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:42+00:00",
       "rows": 507,
       "technicalNote": "NT 2026.004 v1.01",
       "catalogExtractedAt": "2026-11-27T13:10:21+00:00",
@@ -1416,8 +3763,8 @@
       "label": "NFCom",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFCom/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:10+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:12+00:00",
+      "lastCheckAt": "2026-12-02T18:27:42+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:45+00:00",
       "rows": 410,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:23+00:00",
@@ -1428,8 +3775,8 @@
       "label": "BP-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:12+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:14+00:00",
+      "lastCheckAt": "2026-12-02T18:27:45+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:47+00:00",
       "rows": 293,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:25+00:00",
@@ -1440,8 +3787,8 @@
       "label": "BP-e TM",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:14+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:15+00:00",
+      "lastCheckAt": "2026-12-02T18:27:47+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:47+00:00",
       "rows": 228,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:25+00:00",
@@ -1452,8 +3799,8 @@
       "label": "BP-e TA",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:15+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:16+00:00",
+      "lastCheckAt": "2026-12-02T18:27:47+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:48+00:00",
       "rows": 246,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:26+00:00",
@@ -1464,8 +3811,8 @@
       "label": "MDF-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/MDFe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:16+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:18+00:00",
+      "lastCheckAt": "2026-12-02T18:27:48+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:50+00:00",
       "rows": 325,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:27+00:00",
