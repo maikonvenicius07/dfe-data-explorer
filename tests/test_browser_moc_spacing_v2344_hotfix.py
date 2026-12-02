@@ -25,7 +25,7 @@ def run(out):
    if width==1440:p.locator('#mocTables').screenshot(path=str(out/'moc_screen.png'))
   # Render all documentary nodes to check the global maximum, not just a handpicked field.
   p.evaluate("document.querySelector('#mocTables').innerHTML='<div class=table-scroller>'+qa.mocHierarchyTable(qa.xmlEntries(false,true))+'</div>'")
-  g=geometry('#mocTables','.moc-field-tag');assert len(g)==1192,len(g);assert all(x['rects']==1 and x['right']>=-1 and x['left']>=0 for x in g),[x for x in g if x['rects']!=1 or x['right']<-1 or x['left']<0]
+  g=geometry('#mocTables','.moc-field-tag');assert len(g)==p.evaluate('qa.xmlEntries(false,true).length'),len(g);assert all(x['rects']==1 and x['right']>=-1 and x['left']>=0 for x in g),[x for x in g if x['rects']!=1 or x['right']<-1 or x['left']<0]
   print('PASS all',len(g),'NF-e catalogue names horizontal',flush=True)
   p.evaluate('qa.renderMoc()')
   p.set_viewport_size({'width':1600,'height':1000});p.evaluate("qa.goWorkflowStep('impressao')");p.locator('#printVisibility').select_option('all');p.locator('#printAdvanced').evaluate('(e)=>e.open=true');p.locator('#printFit').select_option('real')

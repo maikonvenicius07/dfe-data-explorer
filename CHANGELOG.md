@@ -1,3 +1,8 @@
+## V2.3.49-beta.1 — 02/12/2026
+- Diagrama horizontal: cada registro primário uma vez, referências ao pai direto marcado, aviso de fonte pequena e agrupamento de fragmentos curtos.
+- MOC: orçamento físico de colunas conforme conteúdo e profundidade, reserva para descrições e aviso de tags reduzidas.
+- Seleção estrita e dados fiscais preservados.
+
 ## V2.3.48-beta.1 — 02/12/2026
 - Paginação vertical e compacta: altura individual das caixas, título em uma linha, referência apenas de pais selecionados, contagem de registros primários e continuação por fragmento.
 - Aproveitamento do papel com agrupamento de fragmentos quando HTML e PDF vetorial cabem na mesma página; reserva para o cabeçalho inicial e aviso de fonte pequena.

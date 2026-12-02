@@ -32,7 +32,7 @@ def run():
    p.locator('#printPageNext').click();p.wait_for_timeout(100);assert p.locator('#printPageSelect').input_value()=='1';p.locator('#printPagePrev').click();assert p.locator('#printPageSelect').input_value()=='0'
    with p.expect_download() as dl:p.locator('#btnDownloadPdf').click()
    with fitz.open(dl.value.path()) as doc:
-    text='\n'.join(pg.get_text() for pg in doc);assert len(doc)==preview.count(),(fmt,len(doc),preview.count());assert all(t in text for t in ['ICMS00','ICMS20','NCM','CFOP']);assert 'infNFe' not in text and 'V2.3.48' in text
+    text='\n'.join(pg.get_text() for pg in doc);assert len(doc)==preview.count(),(fmt,len(doc),preview.count());assert all(t in text for t in ['ICMS00','ICMS20','NCM','CFOP']);assert 'infNFe' not in text and ('V'+(R.parent/'VERSION').read_text().strip().split('-')[0]) in text
     assert all('Diagrama ' in pg.get_text() and len(pg.get_text())>120 for pg in doc)
     assert all(pg.rect.contains(fitz.Rect(span['bbox'])) for pg in doc for block in pg.get_text('dict')['blocks'] if 'lines' in block for line in block['lines'] for span in line['spans'])
    print('PASS',fmt,len(expected),'registros únicos,',figs.count(),'fragmentos,',preview.count(),'páginas PDF, navegação e geometria',flush=True)
