@@ -21,6 +21,7 @@ on:
       - 'scripts/audit_nfe_hierarchy.js'
       - 'scripts/nfe_xsd_audit.py'
       - 'scripts/monitor_xsd.py'
+      - 'scripts/monitor_health.py'
       - 'scripts/import_documents.py'
       - 'scripts/import_dce.py'
       - '.github/workflows/importar_documentos.yml'
@@ -43,7 +44,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt pytest
-      - run: python -m pytest -q tests/test_import.py tests/test_import_documents_v2321.py tests/test_import_dce.py tests/test_monitor_documents_v2325.py tests/test_monitor_xsd_v2328.py
+      - run: python -m pytest -q tests/test_import.py tests/test_import_documents_v2321.py tests/test_import_dce.py tests/test_monitor_documents_v2325.py tests/test_monitor_xsd_v2328.py tests/test_monitor_health_v2352.py
       - name: Verificar manuais e preservar catálogos válidos
         id: collect
         env:
@@ -61,26 +62,31 @@ jobs:
       - name: Verificar pacotes XSD (independente do MOC)
         id: xsd
         if: ${{ !inputs.documento || inputs.documento == 'all' }}
-        continue-on-error: true
         run: |
           set +e
           python scripts/monitor_xsd.py --family all
           code=$?
           set -e
-          python scripts/prepare_release.py
-          if [ "$code" != 0 ]; then echo "::warning::Cobertura XSD parcial ou falha; consulte o diagnóstico publicado. Código $code"; fi
+          if [ "$code" = 3 ]; then
+            echo "::warning::Cobertura XSD parcial; consulte o diagnóstico."
+            echo "partial=true" >> "$GITHUB_OUTPUT"
+          elif [ "$code" != 0 ]; then
+            exit "$code"
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Auditar projeção hierárquica NF-e antes do commit
         run: node scripts/audit_nfe_hierarchy.js > "$RUNNER_TEMP/auditoria-nfe.json"
       - name: Comparar NF-e com pacote XSD compatível (sem modificar o MOC)
+        id: audit
         run: |
           set +e
           rm -f public/data/auditoria_xsd_nfe.json
           python scripts/nfe_xsd_audit.py
           code=$?
           set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
           if [ "$code" != 0 ]; then echo "::warning::Auditoria XSD NF-e não concluída; código $code. Consulte o diagnóstico."; fi
           test -s public/data/auditoria_xsd_nfe.json
           python scripts/prepare_release.py
@@ -112,6 +118,7 @@ jobs:
             public/data/monitoramento.json
             public/data/xsd_monitoramento.json
             public/data/auditoria_xsd_nfe.json
+            public/data/saude_monitoramento.json
             ${{ runner.temp }}/auditoria-nfe.json
             ${{ runner.temp }}/auditoria-final-documental.json
           if-no-files-found: warn
@@ -144,6 +151,15 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           SMTP_PORT: ${{ secrets.SMTP_PORT || '465' }}
         run: python scripts/monitor_documents.py --send-email "$RUNNER_TEMP/dfe-email.json"
+      - name: Resumo da sincronização
+        if: always()
+        env:
+          XSD_PARTIAL: ${{ steps.xsd.outputs.partial }}
+          AUDIT_CODE: ${{ steps.audit.outputs.code }}
+        run: |
+          echo '### Monitoramento MOC × XSD' >> "$GITHUB_STEP_SUMMARY"
+          if [ "$XSD_PARTIAL" = true ]; then echo '- Cobertura XSD parcial: consulte o manifesto e os erros por família.' >> "$GITHUB_STEP_SUMMARY"; fi
+          echo "- Código da auditoria: ${AUDIT_CODE:-não executada}" >> "$GITHUB_STEP_SUMMARY"
       - name: Sinalizar documentos que exigem atenção
-        if: steps.collect.outputs.partial == 'true'
+        if: steps.collect.outputs.partial == 'true' || steps.audit.outputs.code != '0'
         run: exit 1

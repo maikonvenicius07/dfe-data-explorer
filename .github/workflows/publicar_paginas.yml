@@ -8,6 +8,7 @@ on:
       - 'index.html'
       - 'VERSION'
       - 'scripts/prepare_release.py'
+      - 'scripts/monitor_health.py'
       - 'scripts/build_document_registry.py'
       - 'scripts/build_offline.py'
       - 'scripts/publication_receipt.py'

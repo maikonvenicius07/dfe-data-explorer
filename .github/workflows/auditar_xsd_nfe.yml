@@ -52,7 +52,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python scripts/prepare_release.py
-          git add public/data/auditoria_xsd_nfe.json public/index.html public/EXPLORADOR_OFFLINE_COMPLETO.html
+          git add public/data/auditoria_xsd_nfe.json public/data/saude_monitoramento.json public/index.html public/EXPLORADOR_OFFLINE_COMPLETO.html
           if ! git diff --cached --quiet; then
             git commit -m 'dados: auditoria estrutural XSD NF-e'
             # Sem rebase: se main mudou durante a análise, refazer a auditoria.
