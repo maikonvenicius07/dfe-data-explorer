@@ -50,7 +50,7 @@ jobs:
 
       - run: node tests/test_physical_projection_v2341.js
       - run: node tests/test_cardinalities_v2342.js
-      - run: python -m pytest -q tests/test_xsd_choices_v2342.py tests/test_chameleon_v23452.py tests/test_divergence_review_v2350.py
+      - run: python -m pytest -q tests/test_xsd_choices_v2342.py tests/test_chameleon_v23452.py tests/test_divergence_review_v2350.py tests/test_context_review_v2351.py
 
       - run: node tests/test_tax_audit_v2343.js
 
