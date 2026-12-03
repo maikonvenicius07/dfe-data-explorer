@@ -88,3 +88,5 @@ jobs:
       - run: python tests/test_browser_print_v2349.py
       - run: python tests/test_browser_hotfix_v240rc2.py
       - run: python tests/test_browser_faithful_print_v240rc3.py
+      - run: python tests/test_browser_compact_print_v240rc4.py
+      - run: python tests/test_browser_screen_view_v240rc5.py
