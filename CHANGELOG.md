@@ -1,3 +1,11 @@
+## V2.4.0-rc.3 — 03/12/2026
+
+- Adicionada opção Árvore XML — Fiel ao diagrama da tela, inclusive no mapa opcional do MOC.
+- Reutilização do motor de layout e dados visuais da tela, com caixas e conectores vetoriais, sem controles interativos.
+- Paginação por fragmentos com referências de continuidade e cobertura estrita dos registros selecionados.
+- Regressões e teste real de PDF adicionados ao workflow.
+- Mantidos modelos anteriores, catálogos, XSD e funcionalidades da RC2.
+
 ## V2.4.0-rc.2 — 03/12/2026
 
 - Corrigida a divergência entre registro CT-e/CT-e OS, HTML offline e manifesto de saúde após atualização dos dados.
