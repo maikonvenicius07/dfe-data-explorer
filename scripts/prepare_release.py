@@ -14,6 +14,6 @@ blob=json.dumps(cat,ensure_ascii=False).replace('<','\\u003c')
 html,n=re.subn(r'(<script id="seedData" type="application/json">).*?(</script>)',lambda m:m[1]+blob+m[2],html,count=1,flags=re.S)
 assert n==1, 'Seed NF-e ausente'
 (P/'index.html').write_text(html,encoding='utf8')
-for script in ('build_document_registry.py','monitor_health.py','build_offline.py'):
+for script in ('build_document_registry.py','monitor_health.py','build_offline.py','release_gate.py'):
     subprocess.run([sys.executable,str(R/'scripts'/script)],check=True)
 print('Publicação preparada:',version,len(cat['nodes']),'registros NF-e')

@@ -1,3 +1,10 @@
+## V2.4.0-rc.1 — 03/12/2026
+
+- Consolidação da identificação de versão e dos artefatos online/offline.
+- Verificação de consistência da liberação e regressão crítica antes da publicação por Actions.
+- Checklist de homologação e regressões Chromium na validação.
+- Candidata à estabilidade; dados fiscais preservados e pendências externas explícitas.
+
 ## V2.3.53-beta.1 — 02/12/2026
 
 - Reutilização do grafo hierárquico, índices por grupo, pesquisa e cache de auditorias por catálogo.

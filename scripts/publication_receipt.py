@@ -24,7 +24,8 @@ def make(public, version, commit):
     if not re.fullmatch(r'[0-9a-f]{40}', commit):
         raise ValueError('Commit inválido')
     short = version.split('-')[0]
-    if f'data-app-version="{short}"' not in (public/'index.html').read_text(encoding='utf8'):
+    html = (public/'index.html').read_text(encoding='utf8')
+    if f'data-app-version="{short}"' not in html or f'data-release-version="{version}"' not in html:
         raise ValueError('Versão do HTML diverge do pacote')
     monitor = json.loads((public/'data/monitoramento.json').read_bytes())
     if monitor.get('schemaVersion') != 1 or set(monitor.get('documents',{})) != set(DOCS):

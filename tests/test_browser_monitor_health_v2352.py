@@ -8,11 +8,14 @@ def run():
  with sync_playwright() as pw:
   b=pw.chromium.launch(executable_path=shutil.which('chromium'),args=['--no-sandbox']);p=b.new_page(viewport={'width':1440,'height':900});p.set_default_timeout(25000);errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
   tamper=False
+  wrong_release=False
   def fetch_bytes(url):
    path=url.split('?')[0].removeprefix('./').lstrip('/');f=R/path
    if not f.is_file():return None
    body=f.read_bytes()
    if tamper and path=='data/xsd_monitoramento.json':body+=b'\n'
+   if wrong_release and path=='data/saude_monitoramento.json':
+    obj=json.loads(body);obj['version']=obj['version'].split('-')[0]+'-other';body=json.dumps(obj).encode()
    return base64.b64encode(body).decode()
   p.expose_function('qaFetchBytes',fetch_bytes)
   p.expose_function('qaDigest',lambda encoded:hashlib.sha256(base64.b64decode(encoded)).hexdigest())
@@ -28,6 +31,8 @@ def run():
   p.wait_for_function('document.querySelector("#nfeXsdAuditStatus").textContent.includes("Comparação por caminho executada")')
   tamper=True;p.locator('#monitorReload').click();p.wait_for_function('document.querySelector("#nfeXsdAuditStatus").textContent.includes("Snapshot divergente")');assert p.locator('#nfeXsdAuditDetail').inner_text()==''
   tamper=False;p.locator('#monitorReload').click();p.wait_for_function('document.querySelector("#nfeXsdAuditStatus").textContent.includes("Comparação por caminho executada")');assert not errors,errors
+  wrong_release=True;p.locator('#monitorReload').click();p.wait_for_function('document.querySelector("#nfeXsdAuditStatus").textContent.includes("Manifesto incompatível")');assert p.locator('#nfeXsdAuditDetail').inner_text()==''
+  wrong_release=False;p.locator('#monitorReload').click();p.wait_for_function('document.querySelector("#nfeXsdAuditStatus").textContent.includes("Comparação por caminho executada")');assert not errors,errors
   p.close();q=b.new_page();q.set_content((R/'EXPLORADOR_OFFLINE_COMPLETO.html').read_text().replace("location.protocol==='file:'",'true'),wait_until='load');q.locator('[data-view=atualizacoes]').click();q.wait_for_function('document.querySelector("#monitorHealthStatus").textContent.includes("Cópia offline")');assert q.locator('#monitorHealthDetail tbody tr').count()==24;b.close()
   print('PASS: 24 estados, bytes e SHA-256 reais com transporte simulado, divergência bloqueada, recuperação e cópia offline.')
 if __name__=='__main__':run()

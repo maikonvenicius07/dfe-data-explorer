@@ -1,3 +1,5 @@
+> **V2.4.0-rc.1 — Candidata à versão estável.** Validação de liberação online/offline, testes antes da publicação e checklist de homologação. A aprovação técnica local não confirma vigência fiscal nem publicação. Leia `RELATORIO_TECNICO_V2_4_0.md` e `docs/HOMOLOGACAO_V2_4_0.md`.
+
 > **V2.3.53-beta.1 — Desempenho, segurança e regressão.** Índices por catálogo, reaproveitamento do grafo, cache das auditorias e leitura offline sob demanda. Validação de importações JSON, proteção do servidor opcional contra atualizações simultâneas e URLs XSD malformadas. Veja `RELATORIO_TECNICO_V2_3_53.md`.
 
 > **V2.3.52-beta.1 — Saúde da sincronização MOC × XSD.** Central de Atualizações → Saúde da sincronização MOC × XSD: situação por catálogo/família, SHA-256 dos arquivos publicados, pacote de referência, data da última tentativa e do último sucesso, aviso após 48 horas. Diagnóstico desatualizado não é exibido como válido. A coleta parcial dos XSD não equivale a validação de vigência. Veja `RELATORIO_TECNICO_V2_3_52.md`.
@@ -34,7 +36,7 @@
 
 # DF-e Data Explorer — plataforma multidocumento
 
-**Versão do aplicativo:** V2.3.49-beta.1 · **Base embutida:** catálogo NF-e/NFC-e com 1.201 registros brutos; demais catálogos independentes.
+**Versão do aplicativo:** V2.4.0-rc.1 · **Base embutida:** catálogo NF-e/NFC-e com 1.201 registros brutos; demais catálogos independentes.
 
 > Projeto independente de documentação técnica. Não é uma publicação oficial do Fisco. A fonte de referência é o [MOC NF-e/NFC-e](https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html). Nenhum resultado do catálogo parcial deve ser confundido com cobertura oficial completa.
 
