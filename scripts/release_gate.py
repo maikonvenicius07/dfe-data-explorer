@@ -33,10 +33,11 @@ def inspect(root=ROOT):
         require(f'data-app-version="{short}"' in html and f'data-release-version="{version}"' in html, 'Versão HTML divergente')
     for name in (*ASSETS, 'styles.css'):
         code = (public / name).read_text(encoding='utf8')
-        require(f'./{name}?v={short}' in online, 'Versão do asset divergente: ' + name)
+        require(f'./{name}?v={version}"' in online, 'Versão do asset divergente: ' + name)
         tag = '<style>' + code + '</style>' if name == 'styles.css' else '<script>' + code.replace('</script', '<\\/script') + '</script>'
         require(tag in offline, 'Asset offline divergente: ' + name)
-    require(f"version:'{short}'" in (public / 'pdf-export.js').read_text(encoding='utf8'), 'Versão PDF divergente')
+    pdf = (public / 'pdf-export.js').read_text(encoding='utf8')
+    require(f"version:'{short}'" in pdf and f"releaseVersion:'{version}'" in pdf, 'Versão PDF divergente')
     def load(rel):
         return json.loads((public / rel).read_bytes())
     catalogs = {}

@@ -1,3 +1,11 @@
+## V2.4.0-rc.2 — 03/12/2026
+
+- Corrigida a divergência entre registro CT-e/CT-e OS, HTML offline e manifesto de saúde após atualização dos dados.
+- Cache e PDF distinguem a versão candidata completa.
+- Monitoramento sinaliza cobertura XSD parcial após preservar/publicar os dados.
+- Render reconstrói e valida os artefatos no build.
+- Catálogos e evidências fiscais preservados.
+
 ## V2.4.0-rc.1 — 03/12/2026
 
 - Consolidação da identificação de versão e dos artefatos online/offline.

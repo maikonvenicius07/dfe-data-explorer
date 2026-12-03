@@ -1,124 +1,124 @@
 {
   "schemaVersion": 1,
-  "version": "2.4.0-rc.1",
+  "version": "2.4.0-rc.2",
   "inputs": {
-    "data/monitoramento.json": "c214848063702bc13ab605f8d9bbecc0877624af082641900c4d30d072ac02eb",
-    "data/xsd_monitoramento.json": "728d22eeb6de1a3aa74f91af2e72c9fc0404153cb50b74b1912a761015266360",
+    "data/monitoramento.json": "211de35c96984ac50baab9bcc58d8fbaa4d420ac77af191ddebedab01345fd5e",
+    "data/xsd_monitoramento.json": "bdbdd991452a988948efe8012fab1e9b3416c9cb34c7bdf3fe781f028b8e5762",
     "data/catalogo_atual.json": "9cf2590b39b8bd4e3030f3a161c31730600368130fde84f01613bc5eeb1566e6",
-    "data/auditoria_xsd_nfe.json": "3e0c6e21032307236c1edfba71c4b1428a1fee947ea8f79e47d15edb02e146c8"
+    "data/auditoria_xsd_nfe.json": "afb2bbe2f40e55be89c430b746e3449cc4e9e0292c62bc245d6f6d64d7b3d6df"
   },
-  "mocCheckedAt": "2026-12-02T15:02:47+00:00",
-  "xsdCheckedAt": "2026-12-02T15:03:19+00:00",
+  "mocCheckedAt": "2026-12-02T18:27:23+00:00",
+  "xsdCheckedAt": "2026-12-02T18:27:51+00:00",
   "documents": {
     "nfe": {
       "label": "NF-e e NFC-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:47+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:50+00:00",
+      "lastCheckAt": "2026-12-02T18:27:23+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:25+00:00",
       "rows": 1201,
       "error": null
     },
     "dce": {
       "label": "DC-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:50+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:51+00:00",
+      "lastCheckAt": "2026-12-02T18:27:25+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:26+00:00",
       "rows": 111,
       "error": null
     },
     "cte": {
       "label": "CT-e",
-      "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:51+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:57+00:00",
-      "rows": 978,
+      "status": "atualizado",
+      "lastCheckAt": "2026-12-02T18:27:27+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:31+00:00",
+      "rows": 986,
       "error": null
     },
     "cteos": {
       "label": "CT-e OS",
-      "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:57+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:58+00:00",
+      "status": "atualizado",
+      "lastCheckAt": "2026-12-02T18:27:31+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:32+00:00",
       "rows": 314,
       "error": null
     },
     "gtve": {
       "label": "GTVe",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:58+00:00",
-      "lastSuccessAt": "2026-12-02T15:02:59+00:00",
+      "lastCheckAt": "2026-12-02T18:27:32+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:33+00:00",
       "rows": 162,
       "error": null
     },
     "abi": {
       "label": "NF-e ABI",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:02:59+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:01+00:00",
+      "lastCheckAt": "2026-12-02T18:27:33+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:35+00:00",
       "rows": 269,
       "error": null
     },
     "nfgas": {
       "label": "NFGAS",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:01+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:04+00:00",
+      "lastCheckAt": "2026-12-02T18:27:35+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:37+00:00",
       "rows": 464,
       "error": null
     },
     "nfag": {
       "label": "NFAG",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:04+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:06+00:00",
+      "lastCheckAt": "2026-12-02T18:27:37+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:39+00:00",
       "rows": 350,
       "error": null
     },
     "nf3e": {
       "label": "NF3-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:06+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:10+00:00",
+      "lastCheckAt": "2026-12-02T18:27:39+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:42+00:00",
       "rows": 507,
       "error": null
     },
     "nfcom": {
       "label": "NFCom",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:10+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:12+00:00",
+      "lastCheckAt": "2026-12-02T18:27:42+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:45+00:00",
       "rows": 410,
       "error": null
     },
     "bpe": {
       "label": "BP-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:12+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:14+00:00",
+      "lastCheckAt": "2026-12-02T18:27:45+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:47+00:00",
       "rows": 293,
       "error": null
     },
     "bpetm": {
       "label": "BP-e TM",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:14+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:15+00:00",
+      "lastCheckAt": "2026-12-02T18:27:47+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:47+00:00",
       "rows": 228,
       "error": null
     },
     "bpeta": {
       "label": "BP-e TA",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:15+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:16+00:00",
+      "lastCheckAt": "2026-12-02T18:27:47+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:48+00:00",
       "rows": 246,
       "error": null
     },
     "mdfe": {
       "label": "MDF-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T15:03:16+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:18+00:00",
+      "lastCheckAt": "2026-12-02T18:27:48+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:50+00:00",
       "rows": 325,
       "error": null
     }
@@ -127,22 +127,22 @@
     "nfe": {
       "label": "NF-e/NFC-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 160,
-      "directLinks": 111,
-      "packagesChecked": 3,
+      "listedThisCheck": 28,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "storedPackages": 5,
       "errors": [
-        "Schemas XML NF-e 010d_v1.01 - CNPJ Alfanumérico - NT 2026.004.v.1.01, Eventos e ws de Consulta CCC. (Publicado em 08/06/2026): Pacote sem XSD ou acima dos limites"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     "dce": {
       "label": "DC-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
       "lastPackageCheckAt": null,
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -153,93 +153,103 @@
     "cte": {
       "label": "CT-e / CT-e OS / GTVe",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
-      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastPackageCheckAt": "2026-12-02T18:27:51+00:00",
       "listedThisCheck": 63,
       "directLinks": 53,
       "packagesChecked": 4,
-      "storedPackages": 22,
+      "storedPackages": 24,
       "errors": []
     },
     "abi": {
       "label": "NF-e ABI",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 3,
-      "directLinks": 2,
-      "packagesChecked": 2,
+      "listedThisCheck": 1,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "storedPackages": 2,
-      "errors": []
+      "errors": [
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      ]
     },
     "nfgas": {
       "label": "NFGAS",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 11,
-      "directLinks": 7,
-      "packagesChecked": 4,
+      "listedThisCheck": 3,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "storedPackages": 7,
-      "errors": []
+      "errors": [
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      ]
     },
     "nfag": {
       "label": "NFAG",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 13,
-      "directLinks": 9,
-      "packagesChecked": 4,
+      "listedThisCheck": 3,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "storedPackages": 9,
-      "errors": []
+      "errors": [
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      ]
     },
     "nf3e": {
       "label": "NF3-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 12,
-      "directLinks": 5,
-      "packagesChecked": 4,
+      "listedThisCheck": 7,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "storedPackages": 5,
-      "errors": []
+      "errors": [
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      ]
     },
     "nfcom": {
       "label": "NFCom",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 14,
-      "directLinks": 6,
-      "packagesChecked": 4,
+      "listedThisCheck": 8,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "storedPackages": 6,
-      "errors": []
+      "errors": [
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      ]
     },
     "bpe": {
       "label": "BP-e / TM / TA",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
-      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastPackageCheckAt": "2026-12-02T18:27:51+00:00",
       "listedThisCheck": 22,
       "directLinks": 10,
       "packagesChecked": 4,
-      "storedPackages": 8,
+      "storedPackages": 10,
       "errors": []
     },
     "mdfe": {
       "label": "MDF-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T15:03:19+00:00",
-      "lastSuccessAt": "2026-12-02T15:03:19+00:00",
-      "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
+      "lastCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastPackageCheckAt": "2026-12-02T18:27:51+00:00",
       "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
@@ -254,7 +264,7 @@
     "catalogSourceHash": "ceea748b064b04a01e3208f0d423fe4ff1f3fc21580ef1e6b5b0db6a476c74ec",
     "packageSha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
     "expectedPackageSha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
-    "monitorCheckedAt": "2026-12-02T15:03:19+00:00",
+    "monitorCheckedAt": "2026-12-02T18:27:51+00:00",
     "provenance": "monitor oficial"
   }
 }

@@ -53,4 +53,6 @@ def test_print_version_guard_matches_release():
     app=(ROOT/'public/app.js').read_text()
     assert f"dataset.appVersion!=='{version}'" in app
     assert f"DfePdfExport.version!=='{version}'" in app
-    assert f"DF-e Data Explorer · V{version}'" in app
+    release=(ROOT/'VERSION').read_text().strip()
+    assert f"DF-e Data Explorer · V{release}'" in app
+    assert f"DfePdfExport.releaseVersion!=='{release}'" in app

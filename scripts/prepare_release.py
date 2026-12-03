@@ -2,12 +2,14 @@
 from pathlib import Path
 import json,re,subprocess,sys
 R=Path(__file__).resolve().parents[1];P=R/'public'
-version=(R/'VERSION').read_text().strip().split('-')[0]
+release=(R/'VERSION').read_text().strip()
+version=release.split('-')[0]
 html=(P/'index.html').read_text(encoding='utf8')
-assert f'data-app-version="{version}"' in html, 'Versão HTML incompatível'
+assert f'data-app-version="{version}"' in html and f'data-release-version="{release}"' in html, 'Versão HTML incompatível'
 for name in ('documents.js','selection.js','diagram-state.js','pdf-export.js','app.js','styles.css'):
-    assert (P/name).is_file() and f'./{name}?v={version}' in html, 'Asset incompatível: '+name
-assert f"version:'{version}'" in (P/'pdf-export.js').read_text(encoding='utf8'), 'Versão PDF incompatível'
+    assert (P/name).is_file() and f'./{name}?v={release}"' in html, 'Asset incompatível: '+name
+pdf=(P/'pdf-export.js').read_text(encoding='utf8')
+assert f"version:'{version}'" in pdf and f"releaseVersion:'{release}'" in pdf, 'Versão PDF incompatível'
 cat=json.loads((P/'data/catalogo_atual.json').read_text(encoding='utf8'))
 assert cat.get('nodes') and cat.get('metadata',{}).get('documentId') in (None,'nfe'), 'Catálogo NF-e inválido'
 blob=json.dumps(cat,ensure_ascii=False).replace('<','\\u003c')

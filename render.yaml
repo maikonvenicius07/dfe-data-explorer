@@ -3,6 +3,6 @@ services:
     name: explorador-nfe-nfce
     runtime: python
     plan: free
-    buildCommand: pip install -r requirements.txt
+    buildCommand: pip install -r requirements.txt && python scripts/prepare_release.py
     startCommand: python scripts/serve.py
     healthCheckPath: /health
