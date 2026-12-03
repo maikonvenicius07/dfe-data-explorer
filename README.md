@@ -1,3 +1,5 @@
+> **V2.4.0-rc.5 — Visão atual da tela para impressão.** Preserva os ramos recolhidos, apresenta só os marcados visíveis e referências de navegação sem dados fiscais adicionais. O modelo compacto completo permanece disponível.
+
 > **V2.4.0-rc.3 — Novo modelo de impressão fiel ao Diagrama XML.** Em Central de Impressão → Configurações avançadas → Diagrama para papel, escolha **Árvore XML — Fiel ao diagrama da tela**. Para o mapa no Leiaute MOC, habilite Incluir mapa hierárquico. Para imprimir só o diagrama, escolha Conteúdo: Diagrama XML. Os demais modelos foram preservados. Veja `RELATORIO_TECNICO_V2_4_0_RC3.md`.
 
 > **V2.4.0-rc.2 — Correção de sincronização e cache.** Reconstrói os artefatos a partir dos catálogos mais recentes, diferencia versões candidatas no cache e PDF e sinaliza coleta XSD parcial. Após aplicar o ZIP incremental sobre um repositório com dados mais recentes, execute `python scripts/prepare_release.py` antes de validar/publicar. Não substitua os catálogos monitorados por uma cópia antiga. Veja `RELATORIO_TECNICO_V2_4_0_RC2.md`.
@@ -40,7 +42,7 @@
 
 # DF-e Data Explorer — plataforma multidocumento
 
-**Versão do aplicativo:** V2.4.0-rc.3 · **Base embutida:** catálogo NF-e/NFC-e com 1.201 registros brutos; demais catálogos independentes.
+**Versão do aplicativo:** V2.4.0-rc.5 · **Base embutida:** catálogo NF-e/NFC-e com 1.201 registros brutos; demais catálogos independentes.
 
 > Projeto independente de documentação técnica. Não é uma publicação oficial do Fisco. A fonte de referência é o [MOC NF-e/NFC-e](https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html). Nenhum resultado do catálogo parcial deve ser confundido com cobertura oficial completa.
 

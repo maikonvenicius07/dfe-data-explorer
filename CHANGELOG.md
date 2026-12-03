@@ -1,3 +1,14 @@
+## V2.4.0-rc.5 — 03/12/2026
+- Nova impressão da visão atual: respeita expansão, referências não selecionadas e seleção visível; não altera a seleção global.
+- Mantém os modelos anteriores e usa paginação compacta quando a visão não cabe com legibilidade.
+
+## V2.4.0-rc.4 — 03/12/2026
+
+- Modelo compacto vetorial por ramos, com caixas menores, continuidade e aproveitamento horizontal de componentes independentes.
+- Nova opção padrão de diagrama para papel; formatos anteriores mantidos.
+- Mapa redundante dispensado quando o mesmo diagrama compacto já integra o relatório combinado.
+- Testes de regressão da seleção, geometria, paginação e PDF.
+
 ## V2.4.0-rc.3 — 03/12/2026
 
 - Adicionada opção Árvore XML — Fiel ao diagrama da tela, inclusive no mapa opcional do MOC.
