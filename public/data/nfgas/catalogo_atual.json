@@ -5,8 +5,8 @@
     "source": "https://moc.sped.fazenda.pr.gov.br/NFGAS/Leiaute.html",
     "status": "official-html-extracted-unverified-xsd",
     "coverage": "Tabelas reconhecidas da seção Leiaute extraídas; cobertura integral e XSD não certificados. Colunas Domínio/Exp. Reg. preservadas em Observação e JSON. 5 vínculos requerem revisão; 2 tabelas não estruturais ou não reconhecidas foram registradas para auditoria.",
-    "extractedAt": "2026-11-27T13:10:17+00:00",
-    "sourceHash": "d103224db55810893930beaf59447f6c3aac423177b11e985779939b755e1fd9",
+    "extractedAt": "2026-12-04T19:44:23+00:00",
+    "sourceHash": "60a8423236996e209f7f7e037976041eb095500bf8bf7b4a40b0293d8747b622",
     "totalRows": 464,
     "tableCount": 15,
     "hierarchyIssues": 5,
@@ -341,7 +341,9 @@
     ],
     "technicalNote": null,
     "manualReference": "MOC Online NFGAS - Leiaute",
-    "sourceCoverageCheck": "Seções principais e raiz reconhecidas; conferência de cobertura e XSD ainda pendentes."
+    "sourceCoverageCheck": "Seções principais e raiz reconhecidas; conferência de cobertura e XSD ainda pendentes.",
+    "snapshotId": "2026-12-04T19-44-23+00-00-7e7fc539b11b",
+    "technicalHash": "7e7fc539b11bcf793599c65c7a66fbb0039e6d33004b4498fcebacaefa2966e7"
   },
   "groups": [
     {
@@ -7299,7 +7301,7 @@
       "officialId": "—",
       "order": "—",
       "tag": "Sequência XML",
-      "description": "Os campos vItemLiq e vProdLiq estão \n associados a esta sequencia XML",
+      "description": "Os campos vItemLiq e vProdLiq estão \n associados a esta sequencia XML \n IMPORTANTE: Não devem ser informados em itens \n com cClass de dedução, indicador de devolução e \n indSemCST",
       "kind": "-",
       "parent": "nfgas:f5902a229dfc239f8f9a11ca",
       "officialParent": "prod",
@@ -7317,7 +7319,7 @@
         "order": "—",
         "tag": "Sequência XML",
         "level": "4",
-        "description": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML",
+        "description": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML IMPORTANTE: Não devem ser informados em itens com cClass de dedução, indicador de devolução e indSemCST",
         "kind": "-",
         "type": "-",
         "occur": "0-1",
@@ -7330,7 +7332,7 @@
         "order": "—",
         "tag": "Sequência XML",
         "level": "4",
-        "description": "Os campos vItemLiq e vProdLiq estão \n associados a esta sequencia XML",
+        "description": "Os campos vItemLiq e vProdLiq estão \n associados a esta sequencia XML \n IMPORTANTE: Não devem ser informados em itens \n com cClass de dedução, indicador de devolução e \n indSemCST",
         "kind": "-",
         "type": "-",
         "occur": "0-1",
@@ -7404,7 +7406,7 @@
       "type": "N",
       "occur": "1-1",
       "length": "13, 2",
-      "observation": "vProdLiq = vItemLiq × qFaturada × fatorPCS × \n fatorPTZ",
+      "observation": "vProdLiq = vItemLiq x qFaturada",
       "mocGroup": "S009",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFGAS/Leiaute.html",
       "sourceSection": "1. Leiaute da NFGAS / 1.8. Detalhamento de Produtos e Serviços",
@@ -7422,7 +7424,7 @@
         "length": "13, 2",
         "domain": "",
         "regex": "",
-        "observation": "vProdLiq = vItemLiq × qFaturada × fatorPCS × fatorPTZ"
+        "observation": "vProdLiq = vItemLiq x qFaturada * fatorPCS × fatorPTZ"
       },
       "sourceValues": {
         "order": "—",
@@ -7435,7 +7437,7 @@
         "length": "13, 2",
         "domain": "",
         "regex": "",
-        "observation": "vProdLiq = vItemLiq × qFaturada × fatorPCS × \n fatorPTZ"
+        "observation": "vProdLiq = vItemLiq x qFaturada"
       },
       "pathUnverified": true,
       "sourceHierarchyPath": "infNFGas/det/gNormal/prod/vProdLiq"
