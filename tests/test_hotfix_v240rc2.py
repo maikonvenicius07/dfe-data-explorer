@@ -45,7 +45,9 @@ def test_asset_cache_and_pdf_distinguish_release_candidates(tmp_path):
     html = tmp_path/'public/index.html'
     release = (R/'VERSION').read_text().strip()
     short = release.split('-')[0]
-    html.write_text(html.read_text().replace(f'./app.js?v={release}"',f'./app.js?v={short}"'))
+    # Stable releases have no RC suffix; use a genuinely different cache tag.
+    stale=short if short!=release else release+'-stale'
+    html.write_text(html.read_text().replace(f'./app.js?v={release}"',f'./app.js?v={stale}"'))
     with pytest.raises(ValueError,match='Versão do asset divergente: app.js'):
         inspect(tmp_path)
     pdf = (R/'public/pdf-export.js').read_text()

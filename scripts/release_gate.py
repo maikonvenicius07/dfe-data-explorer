@@ -53,6 +53,10 @@ def inspect(root=ROOT):
         require(embedded(html, 'dceSeed') == catalogs['dce'], 'Seed DC-e divergente')
         require(embedded(html, 'documentRegistry') == registry, 'Registro de documentos divergente')
     require(embedded(offline, 'offlineDocuments') == {k:v for k,v in catalogs.items() if k != 'nfe'}, 'Catálogos offline divergentes')
+    cte=embedded(online,'cteAuditSeed')
+    require(cte==embedded(offline,'cteAuditSeed'),'Auditoria CT-e offline divergente')
+    import hashlib
+    require(cte.get('catalogSha256')==hashlib.sha256((public/'data/cte/catalogo_atual.json').read_bytes()).hexdigest(),'Auditoria CT-e desatualizada')
     require(embedded(online, 'nfeVersionHistory') == embedded(offline, 'nfeVersionHistory'), 'Histórico offline divergente')
     for rel, tag in [('data/monitoramento.json','offlineMonitoring'), ('data/xsd_monitoramento.json','offlineXsdMonitor'), ('data/auditoria_xsd_nfe.json','offlineNfeXsdAudit'), ('data/saude_monitoramento.json','offlineMonitorHealth')]:
         if (public / rel).is_file():

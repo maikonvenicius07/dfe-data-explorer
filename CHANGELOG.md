@@ -1,3 +1,7 @@
+## V2.4.1 — 04/12/2026
+- Auditoria CT-e modelo 57 por seção XSD, com evidências, correções de projeção e diagnóstico de pendências.
+- Mantém catálogos e pacotes fiscais originais, impressão e seleção integradas.
+
 ## V2.4.0-rc.5 — 03/12/2026
 - Nova impressão da visão atual: respeita expansão, referências não selecionadas e seleção visível; não altera a seleção global.
 - Mantém os modelos anteriores e usa paginação compacta quando a visão não cabe com legibilidade.

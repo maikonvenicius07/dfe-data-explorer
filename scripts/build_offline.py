@@ -10,6 +10,10 @@ from nfe_version_history import build
 version_history=json.dumps(build(ROOT),ensure_ascii=False).replace('<','\\u003c')
 html,n=re.subn(r'(<script id="nfeVersionHistory" type="application/json">).*?(</script>)',lambda m:m[1]+version_history+m[2],html,count=1,flags=re.S)
 if n!=1:raise ValueError('Histórico NF-e ausente')
+from cte_xsd_audit import build as build_cte_audit
+cte_audit=json.dumps(build_cte_audit(ROOT),ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+html,n=re.subn(r'(<script id="cteAuditSeed" type="application/json">).*?(</script>)',lambda m:m[1]+cte_audit+m[2],html,count=1,flags=re.S)
+if n!=1:raise ValueError('Auditoria CT-e ausente')
 (PUBLIC/'index.html').write_text(html,encoding='utf8')
 html=re.sub(r'<link rel="stylesheet" href="\./styles\.css(?:\?[^"]*)?">',lambda _:  '<style>'+ (PUBLIC/'styles.css').read_text(encoding='utf8')+'</style>',html)
 for name in ('documents.js','selection.js','diagram-state.js','pdf-export.js','app.js'):

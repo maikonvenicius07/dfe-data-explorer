@@ -1,124 +1,124 @@
 {
   "schemaVersion": 1,
-  "version": "2.4.0-rc.5",
+  "version": "2.4.1",
   "inputs": {
-    "data/monitoramento.json": "211de35c96984ac50baab9bcc58d8fbaa4d420ac77af191ddebedab01345fd5e",
-    "data/xsd_monitoramento.json": "bdbdd991452a988948efe8012fab1e9b3416c9cb34c7bdf3fe781f028b8e5762",
+    "data/monitoramento.json": "366675d467278a2b218ecbc909868099c40a01fc103bee9f2b15619b892fcf7b",
+    "data/xsd_monitoramento.json": "42bd26019a07d4d0eb39f522e90065150feb323791e4ffbd5051de9b3fba0b08",
     "data/catalogo_atual.json": "9cf2590b39b8bd4e3030f3a161c31730600368130fde84f01613bc5eeb1566e6",
-    "data/auditoria_xsd_nfe.json": "afb2bbe2f40e55be89c430b746e3449cc4e9e0292c62bc245d6f6d64d7b3d6df"
+    "data/auditoria_xsd_nfe.json": "f37d93a3043249831b66728f0a19757124043fbf05c3b801d06a42eb3c69e3a0"
   },
-  "mocCheckedAt": "2026-12-02T18:27:23+00:00",
-  "xsdCheckedAt": "2026-12-02T18:27:51+00:00",
+  "mocCheckedAt": "2026-12-03T13:26:29+00:00",
+  "xsdCheckedAt": "2026-12-03T13:26:55+00:00",
   "documents": {
     "nfe": {
       "label": "NF-e e NFC-e",
-      "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:23+00:00",
+      "status": "revisao-necessaria",
+      "lastCheckAt": "2026-12-03T13:26:29+00:00",
       "lastSuccessAt": "2026-12-02T18:27:25+00:00",
       "rows": 1201,
-      "error": null
+      "error": "Registros removidos ou identidades alteradas: revisão manual obrigatória antes de substituir o catálogo"
     },
     "dce": {
       "label": "DC-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:25+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:26+00:00",
+      "lastCheckAt": "2026-12-03T13:26:31+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:33+00:00",
       "rows": 111,
       "error": null
     },
     "cte": {
       "label": "CT-e",
-      "status": "atualizado",
-      "lastCheckAt": "2026-12-02T18:27:27+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:31+00:00",
+      "status": "sem-alteracoes",
+      "lastCheckAt": "2026-12-03T13:26:33+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:37+00:00",
       "rows": 986,
       "error": null
     },
     "cteos": {
       "label": "CT-e OS",
-      "status": "atualizado",
-      "lastCheckAt": "2026-12-02T18:27:31+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:32+00:00",
+      "status": "sem-alteracoes",
+      "lastCheckAt": "2026-12-03T13:26:37+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:38+00:00",
       "rows": 314,
       "error": null
     },
     "gtve": {
       "label": "GTVe",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:32+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:33+00:00",
+      "lastCheckAt": "2026-12-03T13:26:38+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:38+00:00",
       "rows": 162,
       "error": null
     },
     "abi": {
       "label": "NF-e ABI",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:33+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:35+00:00",
+      "lastCheckAt": "2026-12-03T13:26:38+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:40+00:00",
       "rows": 269,
       "error": null
     },
     "nfgas": {
       "label": "NFGAS",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:35+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:37+00:00",
+      "lastCheckAt": "2026-12-03T13:26:40+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:42+00:00",
       "rows": 464,
       "error": null
     },
     "nfag": {
       "label": "NFAG",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:37+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:39+00:00",
+      "lastCheckAt": "2026-12-03T13:26:42+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:44+00:00",
       "rows": 350,
       "error": null
     },
     "nf3e": {
       "label": "NF3-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:39+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:42+00:00",
+      "lastCheckAt": "2026-12-03T13:26:44+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:47+00:00",
       "rows": 507,
       "error": null
     },
     "nfcom": {
       "label": "NFCom",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:42+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:45+00:00",
+      "lastCheckAt": "2026-12-03T13:26:47+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:49+00:00",
       "rows": 410,
       "error": null
     },
     "bpe": {
       "label": "BP-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:45+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:47+00:00",
+      "lastCheckAt": "2026-12-03T13:26:49+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:50+00:00",
       "rows": 293,
       "error": null
     },
     "bpetm": {
       "label": "BP-e TM",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:47+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:47+00:00",
+      "lastCheckAt": "2026-12-03T13:26:50+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:51+00:00",
       "rows": 228,
       "error": null
     },
     "bpeta": {
       "label": "BP-e TA",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:47+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:48+00:00",
+      "lastCheckAt": "2026-12-03T13:26:51+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:51+00:00",
       "rows": 246,
       "error": null
     },
     "mdfe": {
       "label": "MDF-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-02T18:27:48+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:50+00:00",
+      "lastCheckAt": "2026-12-03T13:26:51+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:53+00:00",
       "rows": 325,
       "error": null
     }
@@ -127,8 +127,8 @@
     "nfe": {
       "label": "NF-e/NFC-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 28,
       "directLinks": 0,
@@ -141,8 +141,8 @@
     "dce": {
       "label": "DC-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
       "lastPackageCheckAt": null,
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -153,20 +153,20 @@
     "cte": {
       "label": "CT-e / CT-e OS / GTVe",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
-      "lastPackageCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
+      "lastPackageCheckAt": "2026-12-03T13:26:55+00:00",
       "listedThisCheck": 63,
       "directLinks": 53,
       "packagesChecked": 4,
-      "storedPackages": 24,
+      "storedPackages": 28,
       "errors": []
     },
     "abi": {
       "label": "NF-e ABI",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 1,
       "directLinks": 0,
@@ -179,8 +179,8 @@
     "nfgas": {
       "label": "NFGAS",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -193,8 +193,8 @@
     "nfag": {
       "label": "NFAG",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -207,8 +207,8 @@
     "nf3e": {
       "label": "NF3-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 7,
       "directLinks": 0,
@@ -221,8 +221,8 @@
     "nfcom": {
       "label": "NFCom",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 8,
       "directLinks": 0,
@@ -235,9 +235,9 @@
     "bpe": {
       "label": "BP-e / TM / TA",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
-      "lastPackageCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
+      "lastPackageCheckAt": "2026-12-03T13:26:55+00:00",
       "listedThisCheck": 22,
       "directLinks": 10,
       "packagesChecked": 4,
@@ -247,9 +247,9 @@
     "mdfe": {
       "label": "MDF-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-02T18:27:51+00:00",
-      "lastSuccessAt": "2026-12-02T18:27:51+00:00",
-      "lastPackageCheckAt": "2026-12-02T18:27:51+00:00",
+      "lastCheckAt": "2026-12-03T13:26:55+00:00",
+      "lastSuccessAt": "2026-12-03T13:26:55+00:00",
+      "lastPackageCheckAt": "2026-12-03T13:26:55+00:00",
       "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
@@ -264,7 +264,7 @@
     "catalogSourceHash": "ceea748b064b04a01e3208f0d423fe4ff1f3fc21580ef1e6b5b0db6a476c74ec",
     "packageSha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
     "expectedPackageSha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
-    "monitorCheckedAt": "2026-12-02T18:27:51+00:00",
+    "monitorCheckedAt": "2026-12-03T13:26:55+00:00",
     "provenance": "monitor oficial"
   }
 }

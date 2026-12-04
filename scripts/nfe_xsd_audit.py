@@ -22,16 +22,16 @@ def qname(e,v):
     else: n=v; ns=e.nsmap.get(None)
     return (ns or '',n)
 
-def load(raw,entry=None):
+def load(raw,entry=None, *, entry_name=ENTRY, namespace=NS, root_name="NFe"):
     # Existing monitor validates archive size, paths, DTDs and node limits before parsing.
     analyze(raw)
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         files={str(PurePosixPath(f.filename.replace('\\','/'))):z.read(f) for f in z.infolist() if not f.is_dir() and f.filename.lower().endswith('.xsd')}
-    choices=[p for p in files if PurePosixPath(p).name.lower()==ENTRY]
+    choices=[p for p in files if PurePosixPath(p).name.lower()==entry_name.lower()]
     if entry is None:
-        if len(choices)!=1: raise ValueError('Entrada NF-e 4.00 ausente ou ambígua; informe --entry')
+        if len(choices)!=1: raise ValueError('Entrada XSD ausente ou ambígua; informe --entry')
         entry=choices[0]
-    if entry not in choices: raise ValueError('Entrada deve ser nfe_v4.00.xsd existente no ZIP')
+    if entry not in choices: raise ValueError('Entrada deve corresponder ao XSD solicitado no ZIP')
     # A no-targetNamespace include adopts the effective namespace of its includer.
     # Key by physical file AND effective namespace: the same file may be reused
     # in distinct namespace contexts. Keep original bytes for compilation/evidence.
@@ -56,7 +56,7 @@ def load(raw,entry=None):
                 if ns!=el.get('namespace','') or ns==effective: raise ValueError('Namespace importado divergente')
                 next_ns=ns
             visit(target,next_ns)
-    visit(entry,NS)
+    visit(entry,namespace)
     reachable={file for file,ns in docs}
     class Local(E.Resolver):
         def resolve(self,url,pubid,context):
@@ -64,11 +64,11 @@ def load(raw,entry=None):
             if u.scheme!='file' or u.netloc or not u.path.startswith('/schemas/') or name not in reachable: raise IOError('Dependência fora do pacote: '+url)
             return self.resolve_string(files[name],context,base_url='file:///schemas/'+name)
     p=parser(); p.resolvers.add(Local()); root=E.fromstring(files[entry],p,base_url='file:///schemas/'+entry)
-    if root.get('targetNamespace')!=NS or not any(e.get('name')=='NFe' for e in root.findall(XS+'element')): raise ValueError('Entrada não declara a raiz NFe no namespace fiscal')
+    if root.get('targetNamespace')!=namespace or not any(e.get('name')==root_name for e in root.findall(XS+'element')): raise ValueError('Entrada não declara a raiz solicitada no namespace fiscal')
     E.XMLSchema(root) # XSD compilável, não uma validação de documento de instância
     return entry,docs
 
-def inventory(docs):
+def inventory(docs, *, namespace=NS, root_name="NFe"):
     symbols={}; locations={}; effective_ns={}; warnings=set(); paths=defaultdict(list); budget=0
     for (file,ns),root in docs.items():
         locations[root]=file; effective_ns[root]=ns
@@ -87,14 +87,14 @@ def inventory(docs):
         ns,n=resolve_name(e,value); k=(kind,ns,n)
         if k not in symbols: raise ValueError('Referência não resolvida: '+str(k))
         return symbols[k]
-    def namespace(e,global_decl=False,attr=False):
+    def declaration_namespace(e,global_decl=False,attr=False):
         root=e.getroottree().getroot(); form=e.get('form',root.get('attributeFormDefault' if attr else 'elementFormDefault','unqualified'))
         return effective_ns[root] if global_decl or form=='qualified' else ''
     def record(e,decl,path,ns_chain,ctx,attr=False,glob=False,particles=()):
         nonlocal budget
         budget+=1
         if budget>30000 or len(path)>70: raise ValueError('Limite de expansão estrutural excedido')
-        ns=namespace(decl,glob,attr); name=decl.get('name'); seg=('@' if attr else '')+name
+        ns=declaration_namespace(decl,glob,attr); name=decl.get('name'); seg=('@' if attr else '')+name
         local=path+(seg,); qualified=ns_chain+((ns,seg),)
         if attr: mn,mx=('1' if e.get('use')=='required' else '0'),'1'
         else: mn,mx=e.get('minOccurs','1'),e.get('maxOccurs','1')
@@ -150,7 +150,7 @@ def inventory(docs):
             if kind in ('sequence','choice','all'):
                 ancestry=particles+({'kind':kind,'file':locations[el.getroottree().getroot()],'line':el.sourceline,'declaration':el.getroottree().getpath(el),'minOccurs':el.get('minOccurs','1'),'maxOccurs':el.get('maxOccurs','1'),'branch':i,'branchCount':sum(1 for child in el if isinstance(child.tag,str) and child.tag in (XS+'element',XS+'group',XS+'choice',XS+'sequence',XS+'all',XS+'any'))},)
             walk(ch,path,nsp,ctx,stack,ancestry)
-    nfe=symbols[('element',NS,'NFe')];record(nfe,nfe,(),(),(),glob=True)
+    nfe=symbols[('element',namespace,root_name)];record(nfe,nfe,(),(),(),glob=True)
     return dict(paths),sorted(warnings)
 
 def project(catfile):

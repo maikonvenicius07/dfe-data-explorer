@@ -1,3 +1,5 @@
+> **V2.4.1 — Auditoria CT-e (modelo 57).** Selecione CT-e e abra Central de Atualizações → Auditoria estrutural MOC × XSD do CT-e. Diagnóstico por seção, caminhos com namespaces, ocorrências locais, compositores e evidências por arquivo/linha. As correções são somente na projeção vinculada ao snapshot; o MOC original é preservado. Referência fixa: pacote NT 2026.005 v1.00; vigência e revisão posterior não certificadas. Consulte `RELATORIO_TECNICO_V2_4_1.md`.
+
 > **V2.4.0-rc.5 — Visão atual da tela para impressão.** Preserva os ramos recolhidos, apresenta só os marcados visíveis e referências de navegação sem dados fiscais adicionais. O modelo compacto completo permanece disponível.
 
 > **V2.4.0-rc.3 — Novo modelo de impressão fiel ao Diagrama XML.** Em Central de Impressão → Configurações avançadas → Diagrama para papel, escolha **Árvore XML — Fiel ao diagrama da tela**. Para o mapa no Leiaute MOC, habilite Incluir mapa hierárquico. Para imprimir só o diagrama, escolha Conteúdo: Diagrama XML. Os demais modelos foram preservados. Veja `RELATORIO_TECNICO_V2_4_0_RC3.md`.
