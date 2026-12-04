@@ -62,7 +62,8 @@ jobs:
       - run: node tests/test_final_audit_v2345.js
       - run: node tests/test_live_catalog_v23451.js
       - run: python -m pytest -q tests/test_ci_sync_v23451.py
-      - run: python -m pytest -q tests/test_cte_audit_v241.py
+      - run: python -m pytest -q tests/test_cte_audit_v241.py tests/test_mdfe_audit_v242.py
+      - run: node tests/test_mdfe_projection_v242.js
       - run: node scripts/audit_nfe_final.js > auditoria-final-documental.json
       - uses: actions/upload-artifact@v4
         if: always()
@@ -92,3 +93,4 @@ jobs:
       - run: python tests/test_browser_compact_print_v240rc4.py
       - run: python tests/test_browser_screen_view_v240rc5.py
       - run: python tests/test_browser_cte_audit_v241.py
+      - run: python tests/test_browser_mdfe_audit_v242.py
