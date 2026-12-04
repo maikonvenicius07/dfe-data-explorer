@@ -1,0 +1,9 @@
+// Direct test of the same functions used in app.js, no DOM/network required.
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.join(__dirname,'..'),app=fs.readFileSync(path.join(root,'public/app.js'),'utf8'),html=fs.readFileSync(path.join(root,'public/index.html'),'utf8');
+const seed=html.match(/<script id="mdfeAuditSeed" type="application\/json">([\s\S]*?)<\/script>/)[1];
+const data=JSON.parse(fs.readFileSync(path.join(root,'public/data/mdfe/catalogo_atual.json'),'utf8'));
+const code=app.slice(app.indexOf('let mdfeAudit=null;'),app.indexOf('function renderMdfeAudit()'));
+const ctx=vm.createContext({activeDocument:'mdfe', $:()=>({textContent:seed}),data, nodes:JSON.parse(JSON.stringify(data.nodes)),assert});
+vm.runInContext(code+`\nmdfeAudit=verifiedMdfeAudit(data);if(JSON.parse($().textContent).status==='comparacao-executada'){assert.ok(mdfeAudit);applyMdfeAudit();let by=new Map(nodes.map(n=>[n.key,n]));for(const n of nodes){let r=n.mdfeAudit;if(r?.status==='correspondente'){assert.equal(n.xpath,r.xpath);if(r.parentCorrection){assert.equal(n.parent,by.get(r.parentCorrection).id);assert.equal(n.hierarchyIssue,null);}}}if(data.metadata.sourceHash==='6397e36096f1e51591fa50c9163a33689af19707f0afed1f9fafac7b476cccd5'){const n=nodes.find(n=>n.tag==='infNFePresParcial');assert.ok(n.xpath.endsWith('/mdfe:infNFePrestParcial'));assert.equal(by.get(n.parent).tag,'infCTe');assert.ok(nodes.some(v=>v.tag==='chNFe'&&v.parent===n.id));}const changed=JSON.parse(JSON.stringify(data));changed.nodes[0].tag='alterado';assert.equal(verifiedMdfeAudit(changed),null);activeDocument='cte';assert.equal(verifiedMdfeAudit(data),null);}else{assert.equal(mdfeAudit,null);}`,ctx);
+console.log('PASS: projeção MDF-e, guardas do snapshot, XPath, pais e isolamento por documento');

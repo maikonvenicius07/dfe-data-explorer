@@ -1,3 +1,7 @@
+## V2.4.2 — 04/12/2026
+- Auditoria MDF-e e quatro modais, evidências XSD e recuperação contextual de prestação parcial.
+- Mantém seleção, impressão e documentos anteriores; revisão v1.04 pendente.
+
 ## V2.4.1 — 04/12/2026
 - Auditoria CT-e modelo 57 por seção XSD, com evidências, correções de projeção e diagnóstico de pendências.
 - Mantém catálogos e pacotes fiscais originais, impressão e seleção integradas.

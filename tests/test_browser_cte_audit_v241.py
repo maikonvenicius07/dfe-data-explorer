@@ -18,7 +18,7 @@ def run():
   assert set(p.locator('#printDocument [data-integrated-section=moc] tr[data-key]').evaluate_all('es=>es.map(e=>e.dataset.key)'))==set(a['keys'])
   with p.expect_download() as d:p.locator('#btnDownloadPdf').click()
   with fitz.open(d.value.path()) as pdf:
-   text='\n'.join(pg.get_text() for pg in pdf);assert 'nPag' in text and 'idTransacao' in text and 'V2.4.1' in text
+   text='\n'.join(pg.get_text() for pg in pdf);assert 'nPag' in text and 'idTransacao' in text and ('V'+(R/'VERSION').read_text().strip()) in text
   p.evaluate("()=>{const c=structuredClone(qa.data);c.nodes[0].tag='alterado';qa.normalize(c)}")
   assert p.evaluate('qa.audit===null') and 'desatualizado' in p.locator('#cteAuditSummary').text_content()
   assert not errors,errors;b.close()

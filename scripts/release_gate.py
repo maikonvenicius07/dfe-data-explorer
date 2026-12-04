@@ -57,6 +57,9 @@ def inspect(root=ROOT):
     require(cte==embedded(offline,'cteAuditSeed'),'Auditoria CT-e offline divergente')
     import hashlib
     require(cte.get('catalogSha256')==hashlib.sha256((public/'data/cte/catalogo_atual.json').read_bytes()).hexdigest(),'Auditoria CT-e desatualizada')
+    mdfe=embedded(online,'mdfeAuditSeed')
+    require(mdfe==embedded(offline,'mdfeAuditSeed'),'Auditoria MDF-e offline divergente')
+    require(mdfe.get('catalogSha256')==hashlib.sha256((public/'data/mdfe/catalogo_atual.json').read_bytes()).hexdigest(),'Auditoria MDF-e desatualizada')
     require(embedded(online, 'nfeVersionHistory') == embedded(offline, 'nfeVersionHistory'), 'Histórico offline divergente')
     for rel, tag in [('data/monitoramento.json','offlineMonitoring'), ('data/xsd_monitoramento.json','offlineXsdMonitor'), ('data/auditoria_xsd_nfe.json','offlineNfeXsdAudit'), ('data/saude_monitoramento.json','offlineMonitorHealth')]:
         if (public / rel).is_file():

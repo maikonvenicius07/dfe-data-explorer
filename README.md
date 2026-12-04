@@ -1,3 +1,5 @@
+> **V2.4.2 — Auditoria MDF-e.** Central de Atualizações → Auditoria estrutural MOC × XSD do MDF-e. Referência fixa 3.00b NT 2025.001 v1.03, quatro modais independentes, divergência de grafia preservada, vínculos revisados. Veja `RELATORIO_TECNICO_V2_4_2.md`.
+
 > **V2.4.1 — Auditoria CT-e (modelo 57).** Selecione CT-e e abra Central de Atualizações → Auditoria estrutural MOC × XSD do CT-e. Diagnóstico por seção, caminhos com namespaces, ocorrências locais, compositores e evidências por arquivo/linha. As correções são somente na projeção vinculada ao snapshot; o MOC original é preservado. Referência fixa: pacote NT 2026.005 v1.00; vigência e revisão posterior não certificadas. Consulte `RELATORIO_TECNICO_V2_4_1.md`.
 
 > **V2.4.0-rc.5 — Visão atual da tela para impressão.** Preserva os ramos recolhidos, apresenta só os marcados visíveis e referências de navegação sem dados fiscais adicionais. O modelo compacto completo permanece disponível.
