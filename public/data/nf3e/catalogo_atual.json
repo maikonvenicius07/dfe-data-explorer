@@ -5,8 +5,8 @@
     "source": "https://moc.sped.fazenda.pr.gov.br/NF3e/Leiaute.html",
     "status": "official-html-extracted-unverified-xsd",
     "coverage": "Tabelas reconhecidas da seção Leiaute extraídas; cobertura integral e XSD não certificados. Colunas Domínio/Exp. Reg. preservadas em Observação e JSON. 114 vínculos requerem revisão; 3 tabelas não estruturais ou não reconhecidas foram registradas para auditoria.",
-    "extractedAt": "2026-11-27T13:10:21+00:00",
-    "sourceHash": "9b7fe85c763ebb07682cc96b482740432611fcfc9f287867377cfe3683152ac5",
+    "extractedAt": "2026-12-08T00:32:01+00:00",
+    "sourceHash": "f527d9a2441f74a021cdaf8fea0daf5199c3e18b648a568c04ee11385e52964c",
     "totalRows": 507,
     "tableCount": 17,
     "hierarchyIssues": 114,
@@ -933,9 +933,11 @@
         "reason": "Nível não numérico na fonte"
       }
     ],
-    "technicalNote": "NT 2026.004 v1.01",
-    "manualReference": "Atualizado até a NT 2026.004 v1.01 de outubro de 2026 ",
-    "sourceCoverageCheck": "Seções principais e raiz reconhecidas; conferência de cobertura e XSD ainda pendentes."
+    "technicalNote": "NT 2026.004 v1.02",
+    "manualReference": "Atualizado até a NT 2026.004 v1.02 de novembro de 2026 ",
+    "sourceCoverageCheck": "Seções principais e raiz reconhecidas; conferência de cobertura e XSD ainda pendentes.",
+    "snapshotId": "2026-12-08T00-32-01+00-00-e023aae0674d",
+    "technicalHash": "e023aae0674d7f2258cfaaa32e7d17ce4271f7e91330a4cfdc48ec14dc7d1304"
   },
   "groups": [
     {
@@ -2015,7 +2017,7 @@
       "id": "nf3e:83ae638057ffa52abae80dad",
       "key": "nf3e:83ae638057ffa52abae80dad",
       "officialId": "—",
-      "order": "1",
+      "order": "-",
       "tag": "tpPagAnt",
       "description": "Tipo Pagamento ou Pagamento Antecipado",
       "kind": "E",
@@ -2032,7 +2034,7 @@
       "sourceRow": 22,
       "sourceLevel": "-",
       "original": {
-        "order": "1",
+        "order": "-",
         "tag": "tpPagAnt",
         "level": "-",
         "description": "Tipo Pagamento ou Pagamento Antecipado",
@@ -2045,7 +2047,7 @@
         "observation": "Informar: 1\n                    - Pagamento Antecipado de Serviços Não Continuados 2\n                    - Pagamento de serviços continuados (antes da prestação) 3\n                    - Fornecimento com pagamento realizado anteriormente Este\n                    campo é opcional e apenas deve ser informado em notas\n                    de pagamento que ocorre antes da prestação do serviço e\n                    na nota de fornecimento associada a esses\n                    pagamentos, Notas Normais que retratam a prestação de\n                    serviço continuado mensal da nota fatura (contendo ou\n                    não itens de serviço não continuado) em que o pagamento\n                    não foi antecipado NÃO DEVEM INFORMAR ESSE CAMPO. A\n                    tabela cClass terá uma flag que sinaliza se o tipo de\n                    item é de prestação continuada ou não continuada"
       },
       "sourceValues": {
-        "order": "1",
+        "order": "-",
         "tag": "tpPagAnt",
         "level": "-",
         "description": "Tipo Pagamento ou Pagamento Antecipado",
@@ -2365,7 +2367,7 @@
       "id": "nf3e:ddbe77b184b4df7bca8b8cb2",
       "key": "nf3e:ddbe77b184b4df7bca8b8cb2",
       "officialId": "—",
-      "order": "1",
+      "order": "-",
       "tag": "pgto",
       "description": "Dados de cada pagamento previsto para o DFe",
       "kind": "E",
@@ -2382,7 +2384,7 @@
       "sourceRow": 29,
       "sourceLevel": "-",
       "original": {
-        "order": "1",
+        "order": "-",
         "tag": "pgto",
         "level": "-",
         "description": "Dados de cada pagamento previsto para o DFe",
@@ -2395,7 +2397,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "1",
+        "order": "-",
         "tag": "pgto",
         "level": "-",
         "description": "Dados de cada pagamento previsto para o DFe",
@@ -2415,7 +2417,7 @@
       "id": "nf3e:253caef32a4153547fe082f0",
       "key": "nf3e:253caef32a4153547fe082f0",
       "officialId": "—",
-      "order": "2",
+      "order": "-",
       "tag": "nPag",
       "description": "Atributo numerador único de cada ocorrência de \n pagamento",
       "kind": "A",
@@ -2432,7 +2434,7 @@
       "sourceRow": 30,
       "sourceLevel": "-",
       "original": {
-        "order": "2",
+        "order": "-",
         "tag": "nPag",
         "level": "-",
         "description": "Atributo numerador único de cada ocorrência de pagamento",
@@ -2445,7 +2447,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "2",
+        "order": "-",
         "tag": "nPag",
         "level": "-",
         "description": "Atributo numerador único de cada ocorrência de \n pagamento",
@@ -2465,7 +2467,7 @@
       "id": "nf3e:3125df9da916da7655ddafa9",
       "key": "nf3e:3125df9da916da7655ddafa9",
       "officialId": "—",
-      "order": "3",
+      "order": "-",
       "tag": "idTransacao",
       "description": "Atributo Identificador específico da transação \n financeira,\n de acordo com a transação de \n pagamento.",
       "kind": "A",
@@ -2482,7 +2484,7 @@
       "sourceRow": 31,
       "sourceLevel": "-",
       "original": {
-        "order": "3",
+        "order": "-",
         "tag": "idTransacao",
         "level": "-",
         "description": "Atributo Identificador específico da transação financeira,\n                    de acordo com a transação de pagamento.",
@@ -2495,7 +2497,7 @@
         "observation": "O próprio\n                    schema impede que se repita dentro do grupo"
       },
       "sourceValues": {
-        "order": "3",
+        "order": "-",
         "tag": "idTransacao",
         "level": "-",
         "description": "Atributo Identificador específico da transação \n financeira,\n de acordo com a transação de \n pagamento.",
@@ -2515,7 +2517,7 @@
       "id": "nf3e:ceb91bf8697658f0cb31d1fd",
       "key": "nf3e:ceb91bf8697658f0cb31d1fd",
       "officialId": "—",
-      "order": "4",
+      "order": "-",
       "tag": "tpMeioPgto",
       "description": "Código do meio de pagamento utilizado",
       "kind": "E",
@@ -2532,7 +2534,7 @@
       "sourceRow": 32,
       "sourceLevel": "-",
       "original": {
-        "order": "4",
+        "order": "-",
         "tag": "tpMeioPgto",
         "level": "-",
         "description": "Código do meio de pagamento utilizado",
@@ -2545,7 +2547,7 @@
         "observation": "Ver IT DFe\n                    2026.001 que divulgará códigos que serão aceitos\n                    (conforme tabela nacional de Meios de Pagamento da NFe)"
       },
       "sourceValues": {
-        "order": "4",
+        "order": "-",
         "tag": "tpMeioPgto",
         "level": "-",
         "description": "Código do meio de pagamento utilizado",
@@ -2565,7 +2567,7 @@
       "id": "nf3e:2a2d0ea823c6bb4083607fb8",
       "key": "nf3e:2a2d0ea823c6bb4083607fb8",
       "officialId": "—",
-      "order": "5",
+      "order": "-",
       "tag": "CNPJReceb",
       "description": "CNPJ completo do recebedor do pagamento \n (fornecedor,\n plataforma, ou outra entidade que \n receba o pagamento do\n adquirente).",
       "kind": "E",
@@ -2582,7 +2584,7 @@
       "sourceRow": 33,
       "sourceLevel": "-",
       "original": {
-        "order": "5",
+        "order": "-",
         "tag": "CNPJReceb",
         "level": "-",
         "description": "CNPJ completo do recebedor do pagamento (fornecedor,\n                    plataforma, ou outra entidade que receba o pagamento do\n                    adquirente).",
@@ -2595,7 +2597,7 @@
         "observation": "Observação: indicar o\n                    CNPJ responsável por receber dinheiro do adquirente na\n                    transação de pagamento. É possível que o CNPJ do\n                    recebedor seja diferente do CNPJ do fornecedor\n                    constante no documento fiscal."
       },
       "sourceValues": {
-        "order": "5",
+        "order": "-",
         "tag": "CNPJReceb",
         "level": "-",
         "description": "CNPJ completo do recebedor do pagamento \n (fornecedor,\n plataforma, ou outra entidade que \n receba o pagamento do\n adquirente).",
@@ -2615,7 +2617,7 @@
       "id": "nf3e:24d3bfbc79692a656f3c5135",
       "key": "nf3e:24d3bfbc79692a656f3c5135",
       "officialId": "—",
-      "order": "6",
+      "order": "-",
       "tag": "CNPJBasePSP",
       "description": "CNPJ base da instituição financeira ou de \n pagamento\n utilizada pelo recebedor do pagamento \n (fornecedor,\n plataforma, ou outra entidade que \n receba o pagamento do\n adquirente).",
       "kind": "E",
@@ -2632,7 +2634,7 @@
       "sourceRow": 34,
       "sourceLevel": "-",
       "original": {
-        "order": "6",
+        "order": "-",
         "tag": "CNPJBasePSP",
         "level": "-",
         "description": "CNPJ base da instituição financeira ou de pagamento\n                    utilizada pelo recebedor do pagamento (fornecedor,\n                    plataforma, ou outra entidade que receba o pagamento do\n                    adquirente).",
@@ -2645,7 +2647,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "6",
+        "order": "-",
         "tag": "CNPJBasePSP",
         "level": "-",
         "description": "CNPJ base da instituição financeira ou de \n pagamento\n utilizada pelo recebedor do pagamento \n (fornecedor,\n plataforma, ou outra entidade que \n receba o pagamento do\n adquirente).",
@@ -3449,7 +3451,7 @@
       "id": "nf3e:175367465a48ca517b5200d0",
       "key": "nf3e:175367465a48ca517b5200d0",
       "officialId": "—",
-      "order": "1",
+      "order": "-",
       "tag": "ISUFEmit",
       "description": "Informar o número do Cadastro do emitente na \n Suframa.",
       "kind": "E",
@@ -3466,7 +3468,7 @@
       "sourceRow": 18,
       "sourceLevel": "-",
       "original": {
-        "order": "1",
+        "order": "-",
         "tag": "ISUFEmit",
         "level": "-",
         "description": "Informar o número do Cadastro do emitente na Suframa.",
@@ -3479,7 +3481,7 @@
         "observation": "Campo obrigatório nas operações que se beneficiam de\n                    incentivos fiscais existentes nas áreas sob controle da\n                    SUFRAMA com alíquota zero da CBS referente aos arts.\n                    451 e 466 da LC 214/25."
       },
       "sourceValues": {
-        "order": "1",
+        "order": "-",
         "tag": "ISUFEmit",
         "level": "-",
         "description": "Informar o número do Cadastro do emitente na \n Suframa.",
@@ -11766,7 +11768,7 @@
         "length": "13v2",
         "domain": "",
         "regex": "ER41",
-        "observation": "15 posições, sendo 13 inteiras e 2 a 10 casas decimais. Observação: A partir 2027, os valores de IBS e CBS compõem o Valor Total do Item"
+        "observation": "15 posições, sendo 13 inteiras e 2 a 10 casas decimais."
       },
       "sourceValues": {
         "order": "202",
@@ -11797,7 +11799,7 @@
       "type": "-",
       "occur": "0-1",
       "length": "-",
-      "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML · Domínio: - · Exp. Reg.: -",
+      "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML \n IMPORTANTE: Não devem ser informados em itens com cClass de dedução, indicador de devolução e indSemCST · Domínio: - · Exp. Reg.: -",
       "mocGroup": "S010",
       "source": "https://moc.sped.fazenda.pr.gov.br/NF3e/Leiaute.html",
       "sourceSection": "1. Leiaute Atualizado da NF3e / 1.10. Detalhamento de Produtos e Serviços",
@@ -11815,7 +11817,7 @@
         "length": "-",
         "domain": "-",
         "regex": "-",
-        "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML"
+        "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML IMPORTANTE: Não devem ser informados em itens com cClass de dedução, indicador de devolução e indSemCST"
       },
       "sourceValues": {
         "order": "#",
@@ -11828,7 +11830,7 @@
         "length": "-",
         "domain": "-",
         "regex": "-",
-        "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML"
+        "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML \n IMPORTANTE: Não devem ser informados em itens com cClass de dedução, indicador de devolução e indSemCST"
       },
       "nonXmlMarker": true,
       "pathUnverified": true,
@@ -12036,7 +12038,7 @@
       "id": "nf3e:c82bb9ba4621df67088db249",
       "key": "nf3e:c82bb9ba4621df67088db249",
       "officialId": "—",
-      "order": "1",
+      "order": "-",
       "tag": "gPagAntecipado",
       "description": "Grupo de antecipação de pagamento",
       "kind": "G",
@@ -12053,7 +12055,7 @@
       "sourceRow": 88,
       "sourceLevel": "-",
       "original": {
-        "order": "1",
+        "order": "-",
         "tag": "gPagAntecipado",
         "level": "-",
         "description": "Grupo de antecipação de pagamento",
@@ -12066,7 +12068,7 @@
         "observation": "Permite informar\n                    apenas quando tpPagAnt=3"
       },
       "sourceValues": {
-        "order": "1",
+        "order": "-",
         "tag": "gPagAntecipado",
         "level": "-",
         "description": "Grupo de antecipação de pagamento",
@@ -12086,7 +12088,7 @@
       "id": "nf3e:574d6795ad47a9c767652e9f",
       "key": "nf3e:574d6795ad47a9c767652e9f",
       "officialId": "—",
-      "order": "2",
+      "order": "-",
       "tag": "chDFePagAnt",
       "description": "Chave de acesso do DFe de antecipação de \n pagamento (com\n tpPagAnt=1 ou 2)",
       "kind": "E",
@@ -12103,7 +12105,7 @@
       "sourceRow": 89,
       "sourceLevel": "-",
       "original": {
-        "order": "2",
+        "order": "-",
         "tag": "chDFePagAnt",
         "level": "-",
         "description": "Chave de acesso do DFe de antecipação de pagamento (com\n                    tpPagAnt=1 ou 2)",
@@ -12116,7 +12118,7 @@
         "observation": "Referência a DFe emitido\n                    anteriormente, referente a pagamento antecipado"
       },
       "sourceValues": {
-        "order": "2",
+        "order": "-",
         "tag": "chDFePagAnt",
         "level": "-",
         "description": "Chave de acesso do DFe de antecipação de \n pagamento (com\n tpPagAnt=1 ou 2)",
@@ -12136,7 +12138,7 @@
       "id": "nf3e:522bc23f55fbe1ec301e0a7f",
       "key": "nf3e:522bc23f55fbe1ec301e0a7f",
       "officialId": "—",
-      "order": "3",
+      "order": "-",
       "tag": "nItemPagAnt",
       "description": "Número do item do DFe de antecipação para \n referência\n direta a um item.",
       "kind": "E",
@@ -12153,7 +12155,7 @@
       "sourceRow": 90,
       "sourceLevel": "-",
       "original": {
-        "order": "3",
+        "order": "-",
         "tag": "nItemPagAnt",
         "level": "-",
         "description": "Número do item do DFe de antecipação para referência\n                    direta a um item.",
@@ -12166,7 +12168,7 @@
         "observation": "Observação: se a\n                    nota de antecipação for retratada na forma de um item\n                    apenas na nota de fornecimento, esse campo não deve ser\n                    informado."
       },
       "sourceValues": {
-        "order": "3",
+        "order": "-",
         "tag": "nItemPagAnt",
         "level": "-",
         "description": "Número do item do DFe de antecipação para \n referência\n direta a um item.",
@@ -16660,7 +16662,7 @@
       "id": "nf3e:eb19cb17628fcd9cae4bebb5",
       "key": "nf3e:eb19cb17628fcd9cae4bebb5",
       "officialId": "—",
-      "order": "1",
+      "order": "-",
       "tag": "CST",
       "description": "Código da Situação Tributária do IBS/CBS",
       "kind": "E",
@@ -16677,7 +16679,7 @@
       "sourceRow": 182,
       "sourceLevel": "-",
       "original": {
-        "order": "1",
+        "order": "-",
         "tag": "CST",
         "level": "-",
         "description": "Código da Situação Tributária do IBS/CBS",
@@ -16690,7 +16692,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "1",
+        "order": "-",
         "tag": "CST",
         "level": "-",
         "description": "Código da Situação Tributária do IBS/CBS",
@@ -16710,7 +16712,7 @@
       "id": "nf3e:48cfb22fad6dcba327450cac",
       "key": "nf3e:48cfb22fad6dcba327450cac",
       "officialId": "—",
-      "order": "2",
+      "order": "-",
       "tag": "cClassTrib",
       "description": "Código da Classificação Tributária do IBS/CBS",
       "kind": "E",
@@ -16727,7 +16729,7 @@
       "sourceRow": 183,
       "sourceLevel": "-",
       "original": {
-        "order": "2",
+        "order": "-",
         "tag": "cClassTrib",
         "level": "-",
         "description": "Código da Classificação Tributária do IBS/CBS",
@@ -16740,7 +16742,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "2",
+        "order": "-",
         "tag": "cClassTrib",
         "level": "-",
         "description": "Código da Classificação Tributária do IBS/CBS",
@@ -16760,7 +16762,7 @@
       "id": "nf3e:4e8849baeef1e263d76db2d5",
       "key": "nf3e:4e8849baeef1e263d76db2d5",
       "officialId": "—",
-      "order": "3",
+      "order": "-",
       "tag": "indDoacao",
       "description": "Informar quando doação",
       "kind": "E",
@@ -16777,7 +16779,7 @@
       "sourceRow": 184,
       "sourceLevel": "-",
       "original": {
-        "order": "3",
+        "order": "-",
         "tag": "indDoacao",
         "level": "-",
         "description": "Informar quando doação",
@@ -16790,7 +16792,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "3",
+        "order": "-",
         "tag": "indDoacao",
         "level": "-",
         "description": "Informar quando doação",
@@ -16810,7 +16812,7 @@
       "id": "nf3e:bc2c2350a8df30ba796a1783",
       "key": "nf3e:bc2c2350a8df30ba796a1783",
       "officialId": "—",
-      "order": "4",
+      "order": "-",
       "tag": "gIBSCBS",
       "description": "Grupo de informações específicas do IBS/CBS",
       "kind": "G",
@@ -16827,7 +16829,7 @@
       "sourceRow": 185,
       "sourceLevel": "-",
       "original": {
-        "order": "4",
+        "order": "-",
         "tag": "gIBSCBS",
         "level": "-",
         "description": "Grupo de informações específicas do IBS/CBS",
@@ -16840,7 +16842,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "4",
+        "order": "-",
         "tag": "gIBSCBS",
         "level": "-",
         "description": "Grupo de informações específicas do IBS/CBS",
@@ -16860,7 +16862,7 @@
       "id": "nf3e:16cd9aeab5918d3d790308b3",
       "key": "nf3e:16cd9aeab5918d3d790308b3",
       "officialId": "—",
-      "order": "5",
+      "order": "-",
       "tag": "vBC",
       "description": "Valor da Base de cálculo comum a IBS/CBS",
       "kind": "E",
@@ -16877,7 +16879,7 @@
       "sourceRow": 186,
       "sourceLevel": "-",
       "original": {
-        "order": "5",
+        "order": "-",
         "tag": "vBC",
         "level": "-",
         "description": "Valor da Base de cálculo comum a IBS/CBS",
@@ -16890,7 +16892,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "5",
+        "order": "-",
         "tag": "vBC",
         "level": "-",
         "description": "Valor da Base de cálculo comum a IBS/CBS",
@@ -16910,7 +16912,7 @@
       "id": "nf3e:14b26d091bbfbf3027e463a0",
       "key": "nf3e:14b26d091bbfbf3027e463a0",
       "officialId": "—",
-      "order": "6",
+      "order": "-",
       "tag": "gIBSUF",
       "description": "Grupo de informações do IBS/CBS de competência \n das\n Unidades Federadas",
       "kind": "G",
@@ -16927,7 +16929,7 @@
       "sourceRow": 187,
       "sourceLevel": "-",
       "original": {
-        "order": "6",
+        "order": "-",
         "tag": "gIBSUF",
         "level": "-",
         "description": "Grupo de informações do IBS/CBS de competência das\n                    Unidades Federadas",
@@ -16940,7 +16942,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "6",
+        "order": "-",
         "tag": "gIBSUF",
         "level": "-",
         "description": "Grupo de informações do IBS/CBS de competência \n das\n Unidades Federadas",
@@ -16960,7 +16962,7 @@
       "id": "nf3e:1eb120ffdce76ad7563290c0",
       "key": "nf3e:1eb120ffdce76ad7563290c0",
       "officialId": "—",
-      "order": "7",
+      "order": "-",
       "tag": "pIBSUF",
       "description": "Alíquota do IBS Estadual",
       "kind": "E",
@@ -16977,7 +16979,7 @@
       "sourceRow": 188,
       "sourceLevel": "-",
       "original": {
-        "order": "7",
+        "order": "-",
         "tag": "pIBSUF",
         "level": "-",
         "description": "Alíquota do IBS Estadual",
@@ -16990,7 +16992,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "7",
+        "order": "-",
         "tag": "pIBSUF",
         "level": "-",
         "description": "Alíquota do IBS Estadual",
@@ -17010,7 +17012,7 @@
       "id": "nf3e:7d50987f9b1eec68f4a38c1c",
       "key": "nf3e:7d50987f9b1eec68f4a38c1c",
       "officialId": "—",
-      "order": "8",
+      "order": "-",
       "tag": "gDif",
       "description": "Grupo de campos do diferimento",
       "kind": "G",
@@ -17027,7 +17029,7 @@
       "sourceRow": 189,
       "sourceLevel": "-",
       "original": {
-        "order": "8",
+        "order": "-",
         "tag": "gDif",
         "level": "-",
         "description": "Grupo de campos do diferimento",
@@ -17040,7 +17042,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "8",
+        "order": "-",
         "tag": "gDif",
         "level": "-",
         "description": "Grupo de campos do diferimento",
@@ -17060,7 +17062,7 @@
       "id": "nf3e:3b88eccf6d3be66d24431e57",
       "key": "nf3e:3b88eccf6d3be66d24431e57",
       "officialId": "—",
-      "order": "9",
+      "order": "-",
       "tag": "pDif",
       "description": "Percentual de diferimento",
       "kind": "E",
@@ -17077,7 +17079,7 @@
       "sourceRow": 190,
       "sourceLevel": "-",
       "original": {
-        "order": "9",
+        "order": "-",
         "tag": "pDif",
         "level": "-",
         "description": "Percentual de diferimento",
@@ -17090,7 +17092,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "9",
+        "order": "-",
         "tag": "pDif",
         "level": "-",
         "description": "Percentual de diferimento",
@@ -17110,7 +17112,7 @@
       "id": "nf3e:84a07fa025f67631b940c459",
       "key": "nf3e:84a07fa025f67631b940c459",
       "officialId": "—",
-      "order": "10",
+      "order": "-",
       "tag": "vDif",
       "description": "Valor do diferimento",
       "kind": "E",
@@ -17127,7 +17129,7 @@
       "sourceRow": 191,
       "sourceLevel": "-",
       "original": {
-        "order": "10",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Valor do diferimento",
@@ -17140,7 +17142,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "10",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Valor do diferimento",
@@ -17160,7 +17162,7 @@
       "id": "nf3e:7806baa5e9ac6f7f7d955c8a",
       "key": "nf3e:7806baa5e9ac6f7f7d955c8a",
       "officialId": "—",
-      "order": "11",
+      "order": "-",
       "tag": "gDevTrib",
       "description": "Grupo de informações da devolução de tributos",
       "kind": "G",
@@ -17177,7 +17179,7 @@
       "sourceRow": 192,
       "sourceLevel": "-",
       "original": {
-        "order": "11",
+        "order": "-",
         "tag": "gDevTrib",
         "level": "-",
         "description": "Grupo de informações da devolução de tributos",
@@ -17190,7 +17192,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "11",
+        "order": "-",
         "tag": "gDevTrib",
         "level": "-",
         "description": "Grupo de informações da devolução de tributos",
@@ -17210,7 +17212,7 @@
       "id": "nf3e:87cee8dc183156e49745ebee",
       "key": "nf3e:87cee8dc183156e49745ebee",
       "officialId": "—",
-      "order": "12",
+      "order": "-",
       "tag": "pDevTrib",
       "description": "Percentual de devolução do tributo, conforme LC \n 214/25\n art. 118.",
       "kind": "E",
@@ -17227,7 +17229,7 @@
       "sourceRow": 193,
       "sourceLevel": "-",
       "original": {
-        "order": "12",
+        "order": "-",
         "tag": "pDevTrib",
         "level": "-",
         "description": "Percentual de devolução do tributo, conforme LC 214/25\n                    art. 118.",
@@ -17240,7 +17242,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "12",
+        "order": "-",
         "tag": "pDevTrib",
         "level": "-",
         "description": "Percentual de devolução do tributo, conforme LC \n 214/25\n art. 118.",
@@ -17260,7 +17262,7 @@
       "id": "nf3e:1df5c76f2be7e5031d7f235d",
       "key": "nf3e:1df5c76f2be7e5031d7f235d",
       "officialId": "—",
-      "order": "13",
+      "order": "-",
       "tag": "vDevTrib",
       "description": "Valor do tributo devolvido.",
       "kind": "E",
@@ -17277,7 +17279,7 @@
       "sourceRow": 194,
       "sourceLevel": "-",
       "original": {
-        "order": "13",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Valor do tributo devolvido.",
@@ -17290,7 +17292,7 @@
         "observation": "No fornecimento de energia\n                    elétrica, água, esgoto e gás natural e em outras\n                    hipóteses definidas no regulamento"
       },
       "sourceValues": {
-        "order": "13",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Valor do tributo devolvido.",
@@ -17310,7 +17312,7 @@
       "id": "nf3e:4a365f15f418e30a64fcb4a5",
       "key": "nf3e:4a365f15f418e30a64fcb4a5",
       "officialId": "—",
-      "order": "14",
+      "order": "-",
       "tag": "gRed",
       "description": "Grupo de informações da redução de Alíquota",
       "kind": "G",
@@ -17327,7 +17329,7 @@
       "sourceRow": 195,
       "sourceLevel": "-",
       "original": {
-        "order": "14",
+        "order": "-",
         "tag": "gRed",
         "level": "-",
         "description": "Grupo de informações da redução de Alíquota",
@@ -17340,7 +17342,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "14",
+        "order": "-",
         "tag": "gRed",
         "level": "-",
         "description": "Grupo de informações da redução de Alíquota",
@@ -17360,7 +17362,7 @@
       "id": "nf3e:23b1cbac9f833733cadfeb7a",
       "key": "nf3e:23b1cbac9f833733cadfeb7a",
       "officialId": "—",
-      "order": "15",
+      "order": "-",
       "tag": "pRedAliq",
       "description": "Percentual da redução de Alíquota do cClassTrib",
       "kind": "E",
@@ -17377,7 +17379,7 @@
       "sourceRow": 196,
       "sourceLevel": "-",
       "original": {
-        "order": "15",
+        "order": "-",
         "tag": "pRedAliq",
         "level": "-",
         "description": "Percentual da redução de Alíquota do cClassTrib",
@@ -17390,7 +17392,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "15",
+        "order": "-",
         "tag": "pRedAliq",
         "level": "-",
         "description": "Percentual da redução de Alíquota do cClassTrib",
@@ -17410,7 +17412,7 @@
       "id": "nf3e:9e0a0a8acdf89d3175c96a36",
       "key": "nf3e:9e0a0a8acdf89d3175c96a36",
       "officialId": "—",
-      "order": "16",
+      "order": "-",
       "tag": "pAliqEfet",
       "description": "Alíquota efetiva do IBS de competência das UF que \n será\n aplicada a base de cálculo, incluindo o \n gCompraGov/pRedutor,\n se houver.",
       "kind": "E",
@@ -17427,7 +17429,7 @@
       "sourceRow": 197,
       "sourceLevel": "-",
       "original": {
-        "order": "16",
+        "order": "-",
         "tag": "pAliqEfet",
         "level": "-",
         "description": "Alíquota efetiva do IBS de competência das UF que será\n                    aplicada a base de cálculo, incluindo o gCompraGov/pRedutor,\n                    se houver.",
@@ -17440,7 +17442,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "16",
+        "order": "-",
         "tag": "pAliqEfet",
         "level": "-",
         "description": "Alíquota efetiva do IBS de competência das UF que \n será\n aplicada a base de cálculo, incluindo o \n gCompraGov/pRedutor,\n se houver.",
@@ -17460,7 +17462,7 @@
       "id": "nf3e:8a6817709970184c049adac0",
       "key": "nf3e:8a6817709970184c049adac0",
       "officialId": "—",
-      "order": "17",
+      "order": "-",
       "tag": "vIBSUF",
       "description": "Valor do IBS de competência da UF",
       "kind": "E",
@@ -17477,7 +17479,7 @@
       "sourceRow": 198,
       "sourceLevel": "-",
       "original": {
-        "order": "17",
+        "order": "-",
         "tag": "vIBSUF",
         "level": "-",
         "description": "Valor do IBS de competência da UF",
@@ -17490,7 +17492,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "17",
+        "order": "-",
         "tag": "vIBSUF",
         "level": "-",
         "description": "Valor do IBS de competência da UF",
@@ -17510,7 +17512,7 @@
       "id": "nf3e:01552262be52f3d958ee4074",
       "key": "nf3e:01552262be52f3d958ee4074",
       "officialId": "—",
-      "order": "18",
+      "order": "-",
       "tag": "gIBSMun",
       "description": "Grupo de informações do IBS/CBS de competência \n do\n município",
       "kind": "G",
@@ -17527,7 +17529,7 @@
       "sourceRow": 199,
       "sourceLevel": "-",
       "original": {
-        "order": "18",
+        "order": "-",
         "tag": "gIBSMun",
         "level": "-",
         "description": "Grupo de informações do IBS/CBS de competência do\n                    município",
@@ -17540,7 +17542,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "18",
+        "order": "-",
         "tag": "gIBSMun",
         "level": "-",
         "description": "Grupo de informações do IBS/CBS de competência \n do\n município",
@@ -17560,7 +17562,7 @@
       "id": "nf3e:b62156901ead90a6cfe8e1d0",
       "key": "nf3e:b62156901ead90a6cfe8e1d0",
       "officialId": "—",
-      "order": "19",
+      "order": "-",
       "tag": "pIBSMun",
       "description": "Alíquota do IBS Municipal",
       "kind": "E",
@@ -17577,7 +17579,7 @@
       "sourceRow": 200,
       "sourceLevel": "-",
       "original": {
-        "order": "19",
+        "order": "-",
         "tag": "pIBSMun",
         "level": "-",
         "description": "Alíquota do IBS Municipal",
@@ -17590,7 +17592,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "19",
+        "order": "-",
         "tag": "pIBSMun",
         "level": "-",
         "description": "Alíquota do IBS Municipal",
@@ -17610,7 +17612,7 @@
       "id": "nf3e:7d50987f9b1eec68f4a38c1c:2",
       "key": "nf3e:7d50987f9b1eec68f4a38c1c:2",
       "officialId": "—",
-      "order": "20",
+      "order": "-",
       "tag": "gDif",
       "description": "Grupo de campos do diferimento",
       "kind": "G",
@@ -17627,7 +17629,7 @@
       "sourceRow": 201,
       "sourceLevel": "-",
       "original": {
-        "order": "20",
+        "order": "-",
         "tag": "gDif",
         "level": "-",
         "description": "Grupo de campos do diferimento",
@@ -17640,7 +17642,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "20",
+        "order": "-",
         "tag": "gDif",
         "level": "-",
         "description": "Grupo de campos do diferimento",
@@ -17660,7 +17662,7 @@
       "id": "nf3e:3b88eccf6d3be66d24431e57:2",
       "key": "nf3e:3b88eccf6d3be66d24431e57:2",
       "officialId": "—",
-      "order": "21",
+      "order": "-",
       "tag": "pDif",
       "description": "Percentual de diferimento",
       "kind": "E",
@@ -17677,7 +17679,7 @@
       "sourceRow": 202,
       "sourceLevel": "-",
       "original": {
-        "order": "21",
+        "order": "-",
         "tag": "pDif",
         "level": "-",
         "description": "Percentual de diferimento",
@@ -17690,7 +17692,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "21",
+        "order": "-",
         "tag": "pDif",
         "level": "-",
         "description": "Percentual de diferimento",
@@ -17710,7 +17712,7 @@
       "id": "nf3e:84a07fa025f67631b940c459:2",
       "key": "nf3e:84a07fa025f67631b940c459:2",
       "officialId": "—",
-      "order": "22",
+      "order": "-",
       "tag": "vDif",
       "description": "Valor do diferimento",
       "kind": "E",
@@ -17727,7 +17729,7 @@
       "sourceRow": 203,
       "sourceLevel": "-",
       "original": {
-        "order": "22",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Valor do diferimento",
@@ -17740,7 +17742,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "22",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Valor do diferimento",
@@ -17760,7 +17762,7 @@
       "id": "nf3e:7806baa5e9ac6f7f7d955c8a:2",
       "key": "nf3e:7806baa5e9ac6f7f7d955c8a:2",
       "officialId": "—",
-      "order": "23",
+      "order": "-",
       "tag": "gDevTrib",
       "description": "Grupo de informações da devolução do tributo",
       "kind": "G",
@@ -17777,7 +17779,7 @@
       "sourceRow": 204,
       "sourceLevel": "-",
       "original": {
-        "order": "23",
+        "order": "-",
         "tag": "gDevTrib",
         "level": "-",
         "description": "Grupo de informações da devolução do tributo",
@@ -17790,7 +17792,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "23",
+        "order": "-",
         "tag": "gDevTrib",
         "level": "-",
         "description": "Grupo de informações da devolução do tributo",
@@ -17810,7 +17812,7 @@
       "id": "nf3e:87cee8dc183156e49745ebee:2",
       "key": "nf3e:87cee8dc183156e49745ebee:2",
       "officialId": "—",
-      "order": "24",
+      "order": "-",
       "tag": "pDevTrib",
       "description": "Percentual de devolução do tributo, conforme LC \n 214/25\n art. 118.",
       "kind": "E",
@@ -17827,7 +17829,7 @@
       "sourceRow": 205,
       "sourceLevel": "-",
       "original": {
-        "order": "24",
+        "order": "-",
         "tag": "pDevTrib",
         "level": "-",
         "description": "Percentual de devolução do tributo, conforme LC 214/25\n                    art. 118.",
@@ -17840,7 +17842,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "24",
+        "order": "-",
         "tag": "pDevTrib",
         "level": "-",
         "description": "Percentual de devolução do tributo, conforme LC \n 214/25\n art. 118.",
@@ -17860,7 +17862,7 @@
       "id": "nf3e:1df5c76f2be7e5031d7f235d:2",
       "key": "nf3e:1df5c76f2be7e5031d7f235d:2",
       "officialId": "—",
-      "order": "25",
+      "order": "-",
       "tag": "vDevTrib",
       "description": "Valor do tributo devolvido.",
       "kind": "E",
@@ -17877,7 +17879,7 @@
       "sourceRow": 206,
       "sourceLevel": "-",
       "original": {
-        "order": "25",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Valor do tributo devolvido.",
@@ -17890,7 +17892,7 @@
         "observation": "No fornecimento de energia\n                    elétrica, água, esgoto e gás natural e em outras\n                    hipóteses definidas no regulamento"
       },
       "sourceValues": {
-        "order": "25",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Valor do tributo devolvido.",
@@ -17910,7 +17912,7 @@
       "id": "nf3e:4a365f15f418e30a64fcb4a5:2",
       "key": "nf3e:4a365f15f418e30a64fcb4a5:2",
       "officialId": "—",
-      "order": "26",
+      "order": "-",
       "tag": "gRed",
       "description": "Grupo de informações da redução de Alíquota",
       "kind": "G",
@@ -17927,7 +17929,7 @@
       "sourceRow": 207,
       "sourceLevel": "-",
       "original": {
-        "order": "26",
+        "order": "-",
         "tag": "gRed",
         "level": "-",
         "description": "Grupo de informações da redução de Alíquota",
@@ -17940,7 +17942,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "26",
+        "order": "-",
         "tag": "gRed",
         "level": "-",
         "description": "Grupo de informações da redução de Alíquota",
@@ -17960,7 +17962,7 @@
       "id": "nf3e:23b1cbac9f833733cadfeb7a:2",
       "key": "nf3e:23b1cbac9f833733cadfeb7a:2",
       "officialId": "—",
-      "order": "27",
+      "order": "-",
       "tag": "pRedAliq",
       "description": "Percentual da redução de Alíquota do cClassTrib",
       "kind": "E",
@@ -17977,7 +17979,7 @@
       "sourceRow": 208,
       "sourceLevel": "-",
       "original": {
-        "order": "27",
+        "order": "-",
         "tag": "pRedAliq",
         "level": "-",
         "description": "Percentual da redução de Alíquota do cClassTrib",
@@ -17990,7 +17992,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "27",
+        "order": "-",
         "tag": "pRedAliq",
         "level": "-",
         "description": "Percentual da redução de Alíquota do cClassTrib",
@@ -18010,7 +18012,7 @@
       "id": "nf3e:9e0a0a8acdf89d3175c96a36:2",
       "key": "nf3e:9e0a0a8acdf89d3175c96a36:2",
       "officialId": "—",
-      "order": "28",
+      "order": "-",
       "tag": "pAliqEfet",
       "description": "Alíquota efetiva do IBS de competência dos \n Municipios\n que será aplicada a base de cálculo, \n incluindo o\n gCompraGov/pRedutor, se houver.",
       "kind": "E",
@@ -18027,7 +18029,7 @@
       "sourceRow": 209,
       "sourceLevel": "-",
       "original": {
-        "order": "28",
+        "order": "-",
         "tag": "pAliqEfet",
         "level": "-",
         "description": "Alíquota efetiva do IBS de competência dos Municipios\n                    que será aplicada a base de cálculo, incluindo o\n                    gCompraGov/pRedutor, se houver.",
@@ -18040,7 +18042,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "28",
+        "order": "-",
         "tag": "pAliqEfet",
         "level": "-",
         "description": "Alíquota efetiva do IBS de competência dos \n Municipios\n que será aplicada a base de cálculo, \n incluindo o\n gCompraGov/pRedutor, se houver.",
@@ -18060,7 +18062,7 @@
       "id": "nf3e:8d463378f67fa6c21357537a",
       "key": "nf3e:8d463378f67fa6c21357537a",
       "officialId": "—",
-      "order": "29",
+      "order": "-",
       "tag": "vIBSMun",
       "description": "Valor do IBS de competência do município",
       "kind": "E",
@@ -18077,7 +18079,7 @@
       "sourceRow": 210,
       "sourceLevel": "-",
       "original": {
-        "order": "29",
+        "order": "-",
         "tag": "vIBSMun",
         "level": "-",
         "description": "Valor do IBS de competência do município",
@@ -18090,7 +18092,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "29",
+        "order": "-",
         "tag": "vIBSMun",
         "level": "-",
         "description": "Valor do IBS de competência do município",
@@ -18110,7 +18112,7 @@
       "id": "nf3e:053913ae7330c37e738abce7",
       "key": "nf3e:053913ae7330c37e738abce7",
       "officialId": "—",
-      "order": "30",
+      "order": "-",
       "tag": "vIBS",
       "description": "Valor do IBS (soma de vIBSUF e vIBSMun)",
       "kind": "E",
@@ -18127,7 +18129,7 @@
       "sourceRow": 211,
       "sourceLevel": "-",
       "original": {
-        "order": "30",
+        "order": "-",
         "tag": "vIBS",
         "level": "-",
         "description": "Valor do IBS (soma de vIBSUF e vIBSMun)",
@@ -18140,7 +18142,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "30",
+        "order": "-",
         "tag": "vIBS",
         "level": "-",
         "description": "Valor do IBS (soma de vIBSUF e vIBSMun)",
@@ -18160,7 +18162,7 @@
       "id": "nf3e:966c837948b0f7d100c9c722",
       "key": "nf3e:966c837948b0f7d100c9c722",
       "officialId": "—",
-      "order": "31",
+      "order": "-",
       "tag": "gCBS",
       "description": "Grupo de informações da CBS",
       "kind": "G",
@@ -18177,7 +18179,7 @@
       "sourceRow": 212,
       "sourceLevel": "-",
       "original": {
-        "order": "31",
+        "order": "-",
         "tag": "gCBS",
         "level": "-",
         "description": "Grupo de informações da CBS",
@@ -18190,7 +18192,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "31",
+        "order": "-",
         "tag": "gCBS",
         "level": "-",
         "description": "Grupo de informações da CBS",
@@ -18210,7 +18212,7 @@
       "id": "nf3e:f4f81e7d0b9b97089dcad2d1",
       "key": "nf3e:f4f81e7d0b9b97089dcad2d1",
       "officialId": "—",
-      "order": "32",
+      "order": "-",
       "tag": "pCBS",
       "description": "Alíquota da CBS",
       "kind": "E",
@@ -18227,7 +18229,7 @@
       "sourceRow": 213,
       "sourceLevel": "-",
       "original": {
-        "order": "32",
+        "order": "-",
         "tag": "pCBS",
         "level": "-",
         "description": "Alíquota da CBS",
@@ -18240,7 +18242,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "32",
+        "order": "-",
         "tag": "pCBS",
         "level": "-",
         "description": "Alíquota da CBS",
@@ -18260,7 +18262,7 @@
       "id": "nf3e:7d50987f9b1eec68f4a38c1c:3",
       "key": "nf3e:7d50987f9b1eec68f4a38c1c:3",
       "officialId": "—",
-      "order": "33",
+      "order": "-",
       "tag": "gDif",
       "description": "Grupo de campos do diferimento",
       "kind": "G",
@@ -18277,7 +18279,7 @@
       "sourceRow": 214,
       "sourceLevel": "-",
       "original": {
-        "order": "33",
+        "order": "-",
         "tag": "gDif",
         "level": "-",
         "description": "Grupo de campos do diferimento",
@@ -18290,7 +18292,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "33",
+        "order": "-",
         "tag": "gDif",
         "level": "-",
         "description": "Grupo de campos do diferimento",
@@ -18310,7 +18312,7 @@
       "id": "nf3e:3b88eccf6d3be66d24431e57:3",
       "key": "nf3e:3b88eccf6d3be66d24431e57:3",
       "officialId": "—",
-      "order": "34",
+      "order": "-",
       "tag": "pDif",
       "description": "Percentual de diferimento",
       "kind": "E",
@@ -18327,7 +18329,7 @@
       "sourceRow": 215,
       "sourceLevel": "-",
       "original": {
-        "order": "34",
+        "order": "-",
         "tag": "pDif",
         "level": "-",
         "description": "Percentual de diferimento",
@@ -18340,7 +18342,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "34",
+        "order": "-",
         "tag": "pDif",
         "level": "-",
         "description": "Percentual de diferimento",
@@ -18360,7 +18362,7 @@
       "id": "nf3e:84a07fa025f67631b940c459:3",
       "key": "nf3e:84a07fa025f67631b940c459:3",
       "officialId": "—",
-      "order": "35",
+      "order": "-",
       "tag": "vDif",
       "description": "Valor do diferimento",
       "kind": "E",
@@ -18377,7 +18379,7 @@
       "sourceRow": 216,
       "sourceLevel": "-",
       "original": {
-        "order": "35",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Valor do diferimento",
@@ -18390,7 +18392,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "35",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Valor do diferimento",
@@ -18410,7 +18412,7 @@
       "id": "nf3e:7806baa5e9ac6f7f7d955c8a:3",
       "key": "nf3e:7806baa5e9ac6f7f7d955c8a:3",
       "officialId": "—",
-      "order": "36",
+      "order": "-",
       "tag": "gDevTrib",
       "description": "Grupo de informações da devolução do tributo",
       "kind": "G",
@@ -18427,7 +18429,7 @@
       "sourceRow": 217,
       "sourceLevel": "-",
       "original": {
-        "order": "36",
+        "order": "-",
         "tag": "gDevTrib",
         "level": "-",
         "description": "Grupo de informações da devolução do tributo",
@@ -18440,7 +18442,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "36",
+        "order": "-",
         "tag": "gDevTrib",
         "level": "-",
         "description": "Grupo de informações da devolução do tributo",
@@ -18460,7 +18462,7 @@
       "id": "nf3e:87cee8dc183156e49745ebee:3",
       "key": "nf3e:87cee8dc183156e49745ebee:3",
       "officialId": "—",
-      "order": "37",
+      "order": "-",
       "tag": "pDevTrib",
       "description": "Percentual de devolução do tributo, conforme LC \n 214/25\n art. 118.",
       "kind": "E",
@@ -18477,7 +18479,7 @@
       "sourceRow": 218,
       "sourceLevel": "-",
       "original": {
-        "order": "37",
+        "order": "-",
         "tag": "pDevTrib",
         "level": "-",
         "description": "Percentual de devolução do tributo, conforme LC 214/25\n                    art. 118.",
@@ -18490,7 +18492,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "37",
+        "order": "-",
         "tag": "pDevTrib",
         "level": "-",
         "description": "Percentual de devolução do tributo, conforme LC \n 214/25\n art. 118.",
@@ -18510,7 +18512,7 @@
       "id": "nf3e:1df5c76f2be7e5031d7f235d:3",
       "key": "nf3e:1df5c76f2be7e5031d7f235d:3",
       "officialId": "—",
-      "order": "38",
+      "order": "-",
       "tag": "vDevTrib",
       "description": "Valor da CBS devolvida.",
       "kind": "E",
@@ -18527,7 +18529,7 @@
       "sourceRow": 219,
       "sourceLevel": "-",
       "original": {
-        "order": "38",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Valor da CBS devolvida.",
@@ -18540,7 +18542,7 @@
         "observation": "No fornecimento de energia\n                    elétrica, água, esgoto e gás natural e em outras\n                    hipóteses definidas no regulamento"
       },
       "sourceValues": {
-        "order": "38",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Valor da CBS devolvida.",
@@ -18560,7 +18562,7 @@
       "id": "nf3e:4a365f15f418e30a64fcb4a5:3",
       "key": "nf3e:4a365f15f418e30a64fcb4a5:3",
       "officialId": "—",
-      "order": "39",
+      "order": "-",
       "tag": "gRed",
       "description": "Grupo de informações da redução de Alíquota",
       "kind": "G",
@@ -18577,7 +18579,7 @@
       "sourceRow": 220,
       "sourceLevel": "-",
       "original": {
-        "order": "39",
+        "order": "-",
         "tag": "gRed",
         "level": "-",
         "description": "Grupo de informações da redução de Alíquota",
@@ -18590,7 +18592,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "39",
+        "order": "-",
         "tag": "gRed",
         "level": "-",
         "description": "Grupo de informações da redução de Alíquota",
@@ -18610,7 +18612,7 @@
       "id": "nf3e:23b1cbac9f833733cadfeb7a:3",
       "key": "nf3e:23b1cbac9f833733cadfeb7a:3",
       "officialId": "—",
-      "order": "40",
+      "order": "-",
       "tag": "pRedAliq",
       "description": "Percentual da redução de Alíquota do cClassTrib",
       "kind": "E",
@@ -18627,7 +18629,7 @@
       "sourceRow": 221,
       "sourceLevel": "-",
       "original": {
-        "order": "40",
+        "order": "-",
         "tag": "pRedAliq",
         "level": "-",
         "description": "Percentual da redução de Alíquota do cClassTrib",
@@ -18640,7 +18642,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "40",
+        "order": "-",
         "tag": "pRedAliq",
         "level": "-",
         "description": "Percentual da redução de Alíquota do cClassTrib",
@@ -18660,7 +18662,7 @@
       "id": "nf3e:9e0a0a8acdf89d3175c96a36:3",
       "key": "nf3e:9e0a0a8acdf89d3175c96a36:3",
       "officialId": "—",
-      "order": "41",
+      "order": "-",
       "tag": "pAliqEfet",
       "description": "Alíquota efetiva da CBS que será aplicada a base \n de\n cálculo, incluindo o gCompraGov/pRedutor, se \n houver.",
       "kind": "E",
@@ -18677,7 +18679,7 @@
       "sourceRow": 222,
       "sourceLevel": "-",
       "original": {
-        "order": "41",
+        "order": "-",
         "tag": "pAliqEfet",
         "level": "-",
         "description": "Alíquota efetiva da CBS que será aplicada a base de\n                    cálculo, incluindo o gCompraGov/pRedutor, se houver.",
@@ -18690,7 +18692,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "41",
+        "order": "-",
         "tag": "pAliqEfet",
         "level": "-",
         "description": "Alíquota efetiva da CBS que será aplicada a base \n de\n cálculo, incluindo o gCompraGov/pRedutor, se \n houver.",
@@ -18710,7 +18712,7 @@
       "id": "nf3e:feec9ea92025e8c7742857b6",
       "key": "nf3e:feec9ea92025e8c7742857b6",
       "officialId": "—",
-      "order": "42",
+      "order": "-",
       "tag": "gALCZFMCBS",
       "description": "Grupo de operações em áreas incentivadas \n (ALC/ZFM) -\n CBS (alíquota zero)",
       "kind": "G",
@@ -18727,7 +18729,7 @@
       "sourceRow": 223,
       "sourceLevel": "-",
       "original": {
-        "order": "42",
+        "order": "-",
         "tag": "gALCZFMCBS",
         "level": "-",
         "description": "Grupo de operações em áreas incentivadas (ALC/ZFM) -\n                    CBS (alíquota zero)",
@@ -18740,7 +18742,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "42",
+        "order": "-",
         "tag": "gALCZFMCBS",
         "level": "-",
         "description": "Grupo de operações em áreas incentivadas \n (ALC/ZFM) -\n CBS (alíquota zero)",
@@ -18760,7 +18762,7 @@
       "id": "nf3e:83d651decaa1610f2a196635",
       "key": "nf3e:83d651decaa1610f2a196635",
       "officialId": "—",
-      "order": "43",
+      "order": "-",
       "tag": "pAliqEfetRegCBS",
       "description": "Percentual efetivo sem a redução",
       "kind": "E",
@@ -18777,7 +18779,7 @@
       "sourceRow": 224,
       "sourceLevel": "-",
       "original": {
-        "order": "43",
+        "order": "-",
         "tag": "pAliqEfetRegCBS",
         "level": "-",
         "description": "Percentual efetivo sem a redução",
@@ -18790,7 +18792,7 @@
         "observation": "Alíquota efetiva de\n                    referência da CBS aplicável à operação fora de áreas ou\n                    regimes incentivados."
       },
       "sourceValues": {
-        "order": "43",
+        "order": "-",
         "tag": "pAliqEfetRegCBS",
         "level": "-",
         "description": "Percentual efetivo sem a redução",
@@ -18810,7 +18812,7 @@
       "id": "nf3e:e090ba85225311d4c1a440ef",
       "key": "nf3e:e090ba85225311d4c1a440ef",
       "officialId": "—",
-      "order": "44",
+      "order": "-",
       "tag": "vTribRegCBS",
       "description": "Valor efetivo sem a redução.",
       "kind": "E",
@@ -18827,7 +18829,7 @@
       "sourceRow": 225,
       "sourceLevel": "-",
       "original": {
-        "order": "44",
+        "order": "-",
         "tag": "vTribRegCBS",
         "level": "-",
         "description": "Valor efetivo sem a redução.",
@@ -18840,7 +18842,7 @@
         "observation": "Valor da CBS calculado\n                    para a operação fora de áreas ou regimes incentivado"
       },
       "sourceValues": {
-        "order": "44",
+        "order": "-",
         "tag": "vTribRegCBS",
         "level": "-",
         "description": "Valor efetivo sem a redução.",
@@ -18860,7 +18862,7 @@
       "id": "nf3e:56384aadab31ea6d509d0ab6",
       "key": "nf3e:56384aadab31ea6d509d0ab6",
       "officialId": "—",
-      "order": "45",
+      "order": "-",
       "tag": "vCBS",
       "description": "Valor da CBS",
       "kind": "E",
@@ -18877,7 +18879,7 @@
       "sourceRow": 226,
       "sourceLevel": "-",
       "original": {
-        "order": "45",
+        "order": "-",
         "tag": "vCBS",
         "level": "-",
         "description": "Valor da CBS",
@@ -18890,7 +18892,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "45",
+        "order": "-",
         "tag": "vCBS",
         "level": "-",
         "description": "Valor da CBS",
@@ -18910,7 +18912,7 @@
       "id": "nf3e:be08a4c96b6e4589f5fb5796",
       "key": "nf3e:be08a4c96b6e4589f5fb5796",
       "officialId": "—",
-      "order": "46",
+      "order": "-",
       "tag": "gTribRegular",
       "description": "Grupo de informações da Tributação Regular.",
       "kind": "G",
@@ -18927,7 +18929,7 @@
       "sourceRow": 227,
       "sourceLevel": "-",
       "original": {
-        "order": "46",
+        "order": "-",
         "tag": "gTribRegular",
         "level": "-",
         "description": "Grupo de informações da Tributação Regular.",
@@ -18940,7 +18942,7 @@
         "observation": "Informar\n                    como seria a tributação caso não cumprida a condição\n                    resolutória/suspensiva. Exemplo 1: Art. 442, §4.\n                    Operações com ZFM e ALC. Exemplo 2: Operações com\n                    suspensão do tributo."
       },
       "sourceValues": {
-        "order": "46",
+        "order": "-",
         "tag": "gTribRegular",
         "level": "-",
         "description": "Grupo de informações da Tributação Regular.",
@@ -18960,7 +18962,7 @@
       "id": "nf3e:e75f39423ead7629793eb255",
       "key": "nf3e:e75f39423ead7629793eb255",
       "officialId": "—",
-      "order": "47",
+      "order": "-",
       "tag": "CSTReg",
       "description": "Código da Situação Tributária",
       "kind": "E",
@@ -18977,7 +18979,7 @@
       "sourceRow": 228,
       "sourceLevel": "-",
       "original": {
-        "order": "47",
+        "order": "-",
         "tag": "CSTReg",
         "level": "-",
         "description": "Código da Situação Tributária",
@@ -18990,7 +18992,7 @@
         "observation": "Informado como seria o\n                    CST caso não cumprida a condição resolutória/suspensiva"
       },
       "sourceValues": {
-        "order": "47",
+        "order": "-",
         "tag": "CSTReg",
         "level": "-",
         "description": "Código da Situação Tributária",
@@ -19010,7 +19012,7 @@
       "id": "nf3e:982b3d321e777c347a3eba92",
       "key": "nf3e:982b3d321e777c347a3eba92",
       "officialId": "—",
-      "order": "48",
+      "order": "-",
       "tag": "cClassTribReg",
       "description": "Código de Classificação Tributária",
       "kind": "E",
@@ -19027,7 +19029,7 @@
       "sourceRow": 229,
       "sourceLevel": "-",
       "original": {
-        "order": "48",
+        "order": "-",
         "tag": "cClassTribReg",
         "level": "-",
         "description": "Código de Classificação Tributária",
@@ -19040,7 +19042,7 @@
         "observation": "Informado como seria\n                    o cClassTrib caso não cumprida a condição\n                    resolutória/suspensiva"
       },
       "sourceValues": {
-        "order": "48",
+        "order": "-",
         "tag": "cClassTribReg",
         "level": "-",
         "description": "Código de Classificação Tributária",
@@ -19060,7 +19062,7 @@
       "id": "nf3e:8dafea7bea2093d6852ed612",
       "key": "nf3e:8dafea7bea2093d6852ed612",
       "officialId": "—",
-      "order": "49",
+      "order": "-",
       "tag": "pAliqEfetRegIBSUF",
       "description": "Alíquota efetiva da UF",
       "kind": "E",
@@ -19077,7 +19079,7 @@
       "sourceRow": 230,
       "sourceLevel": "-",
       "original": {
-        "order": "49",
+        "order": "-",
         "tag": "pAliqEfetRegIBSUF",
         "level": "-",
         "description": "Alíquota efetiva da UF",
@@ -19090,7 +19092,7 @@
         "observation": "Informado a Alíquota caso não\n                    cumprida a condição resolutória/suspensiva"
       },
       "sourceValues": {
-        "order": "49",
+        "order": "-",
         "tag": "pAliqEfetRegIBSUF",
         "level": "-",
         "description": "Alíquota efetiva da UF",
@@ -19110,7 +19112,7 @@
       "id": "nf3e:ee3ba2230079c08bbe53bd35",
       "key": "nf3e:ee3ba2230079c08bbe53bd35",
       "officialId": "—",
-      "order": "50",
+      "order": "-",
       "tag": "vTribRegIBSUF",
       "description": "Informado como seria o valor do Tributo da UF caso \n não\n cumprida a condição resolutória/suspensiva",
       "kind": "E",
@@ -19127,7 +19129,7 @@
       "sourceRow": 231,
       "sourceLevel": "-",
       "original": {
-        "order": "50",
+        "order": "-",
         "tag": "vTribRegIBSUF",
         "level": "-",
         "description": "Informado como seria o valor do Tributo da UF caso não\n                    cumprida a condição resolutória/suspensiva",
@@ -19140,7 +19142,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "50",
+        "order": "-",
         "tag": "vTribRegIBSUF",
         "level": "-",
         "description": "Informado como seria o valor do Tributo da UF caso \n não\n cumprida a condição resolutória/suspensiva",
@@ -19160,7 +19162,7 @@
       "id": "nf3e:088092d4f36dd44cb68032fa",
       "key": "nf3e:088092d4f36dd44cb68032fa",
       "officialId": "—",
-      "order": "51",
+      "order": "-",
       "tag": "pAliqEfetRegIBSMun",
       "description": "Alíquota efetiva do Município",
       "kind": "E",
@@ -19177,7 +19179,7 @@
       "sourceRow": 232,
       "sourceLevel": "-",
       "original": {
-        "order": "51",
+        "order": "-",
         "tag": "pAliqEfetRegIBSMun",
         "level": "-",
         "description": "Alíquota efetiva do Município",
@@ -19190,7 +19192,7 @@
         "observation": "Informado a Alíquota caso\n                    não cumprida a condição resolutória/suspensiva"
       },
       "sourceValues": {
-        "order": "51",
+        "order": "-",
         "tag": "pAliqEfetRegIBSMun",
         "level": "-",
         "description": "Alíquota efetiva do Município",
@@ -19210,7 +19212,7 @@
       "id": "nf3e:fdc741ce2646ea6b8f59f434",
       "key": "nf3e:fdc741ce2646ea6b8f59f434",
       "officialId": "—",
-      "order": "52",
+      "order": "-",
       "tag": "vTribRegIBSMun",
       "description": "Informado como seria o valor do Tributo do \n Município\n caso não cumprida a condição \n resolutória/suspensiva",
       "kind": "E",
@@ -19227,7 +19229,7 @@
       "sourceRow": 233,
       "sourceLevel": "-",
       "original": {
-        "order": "52",
+        "order": "-",
         "tag": "vTribRegIBSMun",
         "level": "-",
         "description": "Informado como seria o valor do Tributo do Município\n                    caso não cumprida a condição resolutória/suspensiva",
@@ -19240,7 +19242,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "52",
+        "order": "-",
         "tag": "vTribRegIBSMun",
         "level": "-",
         "description": "Informado como seria o valor do Tributo do \n Município\n caso não cumprida a condição \n resolutória/suspensiva",
@@ -19260,7 +19262,7 @@
       "id": "nf3e:83d651decaa1610f2a196635:2",
       "key": "nf3e:83d651decaa1610f2a196635:2",
       "officialId": "—",
-      "order": "53",
+      "order": "-",
       "tag": "pAliqEfetRegCBS",
       "description": "Alíquota efetiva da CBS",
       "kind": "E",
@@ -19277,7 +19279,7 @@
       "sourceRow": 234,
       "sourceLevel": "-",
       "original": {
-        "order": "53",
+        "order": "-",
         "tag": "pAliqEfetRegCBS",
         "level": "-",
         "description": "Alíquota efetiva da CBS",
@@ -19290,7 +19292,7 @@
         "observation": "Informado a Alíquota caso não\n                    cumprida a condição resolutória/suspensiva"
       },
       "sourceValues": {
-        "order": "53",
+        "order": "-",
         "tag": "pAliqEfetRegCBS",
         "level": "-",
         "description": "Alíquota efetiva da CBS",
@@ -19310,7 +19312,7 @@
       "id": "nf3e:e090ba85225311d4c1a440ef:2",
       "key": "nf3e:e090ba85225311d4c1a440ef:2",
       "officialId": "—",
-      "order": "54",
+      "order": "-",
       "tag": "vTribRegCBS",
       "description": "Informado como seria o valor do Tributo CBS caso \n não\n cumprida a condição resolutória/suspensiva",
       "kind": "E",
@@ -19327,7 +19329,7 @@
       "sourceRow": 235,
       "sourceLevel": "-",
       "original": {
-        "order": "54",
+        "order": "-",
         "tag": "vTribRegCBS",
         "level": "-",
         "description": "Informado como seria o valor do Tributo CBS caso não\n                    cumprida a condição resolutória/suspensiva",
@@ -19340,7 +19342,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "54",
+        "order": "-",
         "tag": "vTribRegCBS",
         "level": "-",
         "description": "Informado como seria o valor do Tributo CBS caso \n não\n cumprida a condição resolutória/suspensiva",
@@ -19360,7 +19362,7 @@
       "id": "nf3e:9563cf9e9ed60d3aef6f056d",
       "key": "nf3e:9563cf9e9ed60d3aef6f056d",
       "officialId": "—",
-      "order": "55",
+      "order": "-",
       "tag": "gTribCompraGov",
       "description": "Grupo de informações da composição do valor do \n IBS e da\n CBS em compras governamental",
       "kind": "G",
@@ -19377,7 +19379,7 @@
       "sourceRow": 236,
       "sourceLevel": "-",
       "original": {
-        "order": "55",
+        "order": "-",
         "tag": "gTribCompraGov",
         "level": "-",
         "description": "Grupo de informações da composição do valor do IBS e da\n                    CBS em compras governamental",
@@ -19390,7 +19392,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "55",
+        "order": "-",
         "tag": "gTribCompraGov",
         "level": "-",
         "description": "Grupo de informações da composição do valor do \n IBS e da\n CBS em compras governamental",
@@ -19410,7 +19412,7 @@
       "id": "nf3e:0a0aa5b31626311367849a93",
       "key": "nf3e:0a0aa5b31626311367849a93",
       "officialId": "—",
-      "order": "56",
+      "order": "-",
       "tag": "pAliqIBSUF",
       "description": "Alíquota IBS da UF utilizada",
       "kind": "E",
@@ -19427,7 +19429,7 @@
       "sourceRow": 237,
       "sourceLevel": "-",
       "original": {
-        "order": "56",
+        "order": "-",
         "tag": "pAliqIBSUF",
         "level": "-",
         "description": "Alíquota IBS da UF utilizada",
@@ -19440,7 +19442,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "56",
+        "order": "-",
         "tag": "pAliqIBSUF",
         "level": "-",
         "description": "Alíquota IBS da UF utilizada",
@@ -19460,7 +19462,7 @@
       "id": "nf3e:e6ccb2ebdbaedf6fb79bbd70",
       "key": "nf3e:e6ccb2ebdbaedf6fb79bbd70",
       "officialId": "—",
-      "order": "57",
+      "order": "-",
       "tag": "vTribIBSUF",
       "description": "Valor do Tributo do IBS da UF",
       "kind": "E",
@@ -19477,7 +19479,7 @@
       "sourceRow": 238,
       "sourceLevel": "-",
       "original": {
-        "order": "57",
+        "order": "-",
         "tag": "vTribIBSUF",
         "level": "-",
         "description": "Valor do Tributo do IBS da UF",
@@ -19490,7 +19492,7 @@
         "observation": "Valor que seria devido a\n                    UF, sem aplicação do Art. 473 da LC 214/20025"
       },
       "sourceValues": {
-        "order": "57",
+        "order": "-",
         "tag": "vTribIBSUF",
         "level": "-",
         "description": "Valor do Tributo do IBS da UF",
@@ -19510,7 +19512,7 @@
       "id": "nf3e:113288ee3295ef143c07434f",
       "key": "nf3e:113288ee3295ef143c07434f",
       "officialId": "—",
-      "order": "58",
+      "order": "-",
       "tag": "pAliqIBSMun",
       "description": "Alíquota IBS do Município utilizada",
       "kind": "E",
@@ -19527,7 +19529,7 @@
       "sourceRow": 239,
       "sourceLevel": "-",
       "original": {
-        "order": "58",
+        "order": "-",
         "tag": "pAliqIBSMun",
         "level": "-",
         "description": "Alíquota IBS do Município utilizada",
@@ -19540,7 +19542,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "58",
+        "order": "-",
         "tag": "pAliqIBSMun",
         "level": "-",
         "description": "Alíquota IBS do Município utilizada",
@@ -19560,7 +19562,7 @@
       "id": "nf3e:5a8a5dfa6282e6018a476c9f",
       "key": "nf3e:5a8a5dfa6282e6018a476c9f",
       "officialId": "—",
-      "order": "59",
+      "order": "-",
       "tag": "vTribIBSMun",
       "description": "Valor do Tributo do Município da UF",
       "kind": "E",
@@ -19577,7 +19579,7 @@
       "sourceRow": 240,
       "sourceLevel": "-",
       "original": {
-        "order": "59",
+        "order": "-",
         "tag": "vTribIBSMun",
         "level": "-",
         "description": "Valor do Tributo do Município da UF",
@@ -19590,7 +19592,7 @@
         "observation": "Valor que seria\n                    devido ao Município, sem aplicação do Art. 473. da LC\n                    214/20025"
       },
       "sourceValues": {
-        "order": "59",
+        "order": "-",
         "tag": "vTribIBSMun",
         "level": "-",
         "description": "Valor do Tributo do Município da UF",
@@ -19610,7 +19612,7 @@
       "id": "nf3e:ca2c37a6d868d2bf7deda9b3",
       "key": "nf3e:ca2c37a6d868d2bf7deda9b3",
       "officialId": "—",
-      "order": "60",
+      "order": "-",
       "tag": "pAliqCBS",
       "description": "Alíquota da CBS utilizada",
       "kind": "E",
@@ -19627,7 +19629,7 @@
       "sourceRow": 241,
       "sourceLevel": "-",
       "original": {
-        "order": "60",
+        "order": "-",
         "tag": "pAliqCBS",
         "level": "-",
         "description": "Alíquota da CBS utilizada",
@@ -19640,7 +19642,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "60",
+        "order": "-",
         "tag": "pAliqCBS",
         "level": "-",
         "description": "Alíquota da CBS utilizada",
@@ -19660,7 +19662,7 @@
       "id": "nf3e:72709785118ab8d7bb7690f6",
       "key": "nf3e:72709785118ab8d7bb7690f6",
       "officialId": "—",
-      "order": "61",
+      "order": "-",
       "tag": "vTribCBS",
       "description": "Valor do Tributo da CBS",
       "kind": "E",
@@ -19677,7 +19679,7 @@
       "sourceRow": 242,
       "sourceLevel": "-",
       "original": {
-        "order": "61",
+        "order": "-",
         "tag": "vTribCBS",
         "level": "-",
         "description": "Valor do Tributo da CBS",
@@ -19690,7 +19692,7 @@
         "observation": "Valor que seria devido a CBS,\n                    sem aplicação do Art. 473 da LC 214/20025"
       },
       "sourceValues": {
-        "order": "61",
+        "order": "-",
         "tag": "vTribCBS",
         "level": "-",
         "description": "Valor do Tributo da CBS",
@@ -19710,7 +19712,7 @@
       "id": "nf3e:2bdf93ee18f3f85714fc1a69",
       "key": "nf3e:2bdf93ee18f3f85714fc1a69",
       "officialId": "—",
-      "order": "62",
+      "order": "-",
       "tag": "gEstornoCred",
       "description": "Grupo de informações de estorno de crédito.",
       "kind": "G",
@@ -19727,7 +19729,7 @@
       "sourceRow": 243,
       "sourceLevel": "-",
       "original": {
-        "order": "62",
+        "order": "-",
         "tag": "gEstornoCred",
         "level": "-",
         "description": "Grupo de informações de estorno de crédito.",
@@ -19740,7 +19742,7 @@
         "observation": "Informado\n                    conforme indicador no cClassTrib"
       },
       "sourceValues": {
-        "order": "62",
+        "order": "-",
         "tag": "gEstornoCred",
         "level": "-",
         "description": "Grupo de informações de estorno de crédito.",
@@ -19760,7 +19762,7 @@
       "id": "nf3e:e93f69474db41544e709bf59",
       "key": "nf3e:e93f69474db41544e709bf59",
       "officialId": "—",
-      "order": "63",
+      "order": "-",
       "tag": "vIBSEstCred",
       "description": "Valor do IBS a ser estornado",
       "kind": "E",
@@ -19777,7 +19779,7 @@
       "sourceRow": 244,
       "sourceLevel": "-",
       "original": {
-        "order": "63",
+        "order": "-",
         "tag": "vIBSEstCred",
         "level": "-",
         "description": "Valor do IBS a ser estornado",
@@ -19790,7 +19792,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "63",
+        "order": "-",
         "tag": "vIBSEstCred",
         "level": "-",
         "description": "Valor do IBS a ser estornado",
@@ -19810,7 +19812,7 @@
       "id": "nf3e:d9486291439e9226d6b53f21",
       "key": "nf3e:d9486291439e9226d6b53f21",
       "officialId": "—",
-      "order": "64",
+      "order": "-",
       "tag": "vCBSEstCred",
       "description": "Valor do CBS a ser estornado",
       "kind": "E",
@@ -19827,7 +19829,7 @@
       "sourceRow": 245,
       "sourceLevel": "-",
       "original": {
-        "order": "64",
+        "order": "-",
         "tag": "vCBSEstCred",
         "level": "-",
         "description": "Valor do CBS a ser estornado",
@@ -19840,7 +19842,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "64",
+        "order": "-",
         "tag": "vCBSEstCred",
         "level": "-",
         "description": "Valor do CBS a ser estornado",
@@ -22712,7 +22714,7 @@
       "id": "nf3e:3643b558f30f0e3af06b4e7e",
       "key": "nf3e:3643b558f30f0e3af06b4e7e",
       "officialId": "—",
-      "order": "1",
+      "order": "-",
       "tag": "vBCIBSCBS",
       "description": "Total da Base de cálculo do IBS/CBS",
       "kind": "E",
@@ -22729,7 +22731,7 @@
       "sourceRow": 24,
       "sourceLevel": "-",
       "original": {
-        "order": "1",
+        "order": "-",
         "tag": "vBCIBSCBS",
         "level": "-",
         "description": "Total da Base de cálculo do IBS/CBS",
@@ -22742,7 +22744,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "1",
+        "order": "-",
         "tag": "vBCIBSCBS",
         "level": "-",
         "description": "Total da Base de cálculo do IBS/CBS",
@@ -22762,7 +22764,7 @@
       "id": "nf3e:b42ba743f822bc1de273127d",
       "key": "nf3e:b42ba743f822bc1de273127d",
       "officialId": "—",
-      "order": "2",
+      "order": "-",
       "tag": "gIBS",
       "description": "Totalização do IBS",
       "kind": "G",
@@ -22779,7 +22781,7 @@
       "sourceRow": 25,
       "sourceLevel": "-",
       "original": {
-        "order": "2",
+        "order": "-",
         "tag": "gIBS",
         "level": "-",
         "description": "Totalização do IBS",
@@ -22792,7 +22794,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "2",
+        "order": "-",
         "tag": "gIBS",
         "level": "-",
         "description": "Totalização do IBS",
@@ -22812,7 +22814,7 @@
       "id": "nf3e:f7080b6511439e89682ce5fd",
       "key": "nf3e:f7080b6511439e89682ce5fd",
       "officialId": "—",
-      "order": "3",
+      "order": "-",
       "tag": "gIBSUF",
       "description": "Totalização do IBS de competência da UF",
       "kind": "G",
@@ -22829,7 +22831,7 @@
       "sourceRow": 26,
       "sourceLevel": "-",
       "original": {
-        "order": "3",
+        "order": "-",
         "tag": "gIBSUF",
         "level": "-",
         "description": "Totalização do IBS de competência da UF",
@@ -22842,7 +22844,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "3",
+        "order": "-",
         "tag": "gIBSUF",
         "level": "-",
         "description": "Totalização do IBS de competência da UF",
@@ -22862,7 +22864,7 @@
       "id": "nf3e:c4a271768eabe120e4a8456b",
       "key": "nf3e:c4a271768eabe120e4a8456b",
       "officialId": "—",
-      "order": "4",
+      "order": "-",
       "tag": "vDif",
       "description": "Total do Diferimento",
       "kind": "E",
@@ -22879,7 +22881,7 @@
       "sourceRow": 27,
       "sourceLevel": "-",
       "original": {
-        "order": "4",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Total do Diferimento",
@@ -22892,7 +22894,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "4",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Total do Diferimento",
@@ -22912,7 +22914,7 @@
       "id": "nf3e:74fbd897319b43e395eb70b3",
       "key": "nf3e:74fbd897319b43e395eb70b3",
       "officialId": "—",
-      "order": "5",
+      "order": "-",
       "tag": "vDevTrib",
       "description": "Total de Devolução de Tributo IBS UF",
       "kind": "E",
@@ -22929,7 +22931,7 @@
       "sourceRow": 28,
       "sourceLevel": "-",
       "original": {
-        "order": "5",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Total de Devolução de Tributo IBS UF",
@@ -22942,7 +22944,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "5",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Total de Devolução de Tributo IBS UF",
@@ -22962,7 +22964,7 @@
       "id": "nf3e:eee34584127a64071478106c",
       "key": "nf3e:eee34584127a64071478106c",
       "officialId": "—",
-      "order": "6",
+      "order": "-",
       "tag": "vIBSUF",
       "description": "Total do IBS UF",
       "kind": "E",
@@ -22979,7 +22981,7 @@
       "sourceRow": 29,
       "sourceLevel": "-",
       "original": {
-        "order": "6",
+        "order": "-",
         "tag": "vIBSUF",
         "level": "-",
         "description": "Total do IBS UF",
@@ -22992,7 +22994,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "6",
+        "order": "-",
         "tag": "vIBSUF",
         "level": "-",
         "description": "Total do IBS UF",
@@ -23012,7 +23014,7 @@
       "id": "nf3e:f7c9c869b7700911a101c159",
       "key": "nf3e:f7c9c869b7700911a101c159",
       "officialId": "—",
-      "order": "7",
+      "order": "-",
       "tag": "gIBSMun",
       "description": "Totalização do IBS de competência Municipal",
       "kind": "G",
@@ -23029,7 +23031,7 @@
       "sourceRow": 30,
       "sourceLevel": "-",
       "original": {
-        "order": "7",
+        "order": "-",
         "tag": "gIBSMun",
         "level": "-",
         "description": "Totalização do IBS de competência Municipal",
@@ -23042,7 +23044,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "7",
+        "order": "-",
         "tag": "gIBSMun",
         "level": "-",
         "description": "Totalização do IBS de competência Municipal",
@@ -23062,7 +23064,7 @@
       "id": "nf3e:c4a271768eabe120e4a8456b:2",
       "key": "nf3e:c4a271768eabe120e4a8456b:2",
       "officialId": "—",
-      "order": "8",
+      "order": "-",
       "tag": "vDif",
       "description": "Total do Diferimento",
       "kind": "E",
@@ -23079,7 +23081,7 @@
       "sourceRow": 31,
       "sourceLevel": "-",
       "original": {
-        "order": "8",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Total do Diferimento",
@@ -23092,7 +23094,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "8",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Total do Diferimento",
@@ -23112,7 +23114,7 @@
       "id": "nf3e:74fbd897319b43e395eb70b3:2",
       "key": "nf3e:74fbd897319b43e395eb70b3:2",
       "officialId": "—",
-      "order": "9",
+      "order": "-",
       "tag": "vDevTrib",
       "description": "Total de Devolução de Tributo IBS Municipal",
       "kind": "E",
@@ -23129,7 +23131,7 @@
       "sourceRow": 32,
       "sourceLevel": "-",
       "original": {
-        "order": "9",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Total de Devolução de Tributo IBS Municipal",
@@ -23142,7 +23144,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "9",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Total de Devolução de Tributo IBS Municipal",
@@ -23162,7 +23164,7 @@
       "id": "nf3e:c651f27581a01523e31cb90a",
       "key": "nf3e:c651f27581a01523e31cb90a",
       "officialId": "—",
-      "order": "10",
+      "order": "-",
       "tag": "vIBSMun",
       "description": "Total do IBS Municipal",
       "kind": "E",
@@ -23179,7 +23181,7 @@
       "sourceRow": 33,
       "sourceLevel": "-",
       "original": {
-        "order": "10",
+        "order": "-",
         "tag": "vIBSMun",
         "level": "-",
         "description": "Total do IBS Municipal",
@@ -23192,7 +23194,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "10",
+        "order": "-",
         "tag": "vIBSMun",
         "level": "-",
         "description": "Total do IBS Municipal",
@@ -23212,7 +23214,7 @@
       "id": "nf3e:f3bdd0191f0a6ac2cc80c6cc",
       "key": "nf3e:f3bdd0191f0a6ac2cc80c6cc",
       "officialId": "—",
-      "order": "11",
+      "order": "-",
       "tag": "vIBS",
       "description": "Total do IBS (IBS UF + IBS Mun)",
       "kind": "E",
@@ -23229,7 +23231,7 @@
       "sourceRow": 34,
       "sourceLevel": "-",
       "original": {
-        "order": "11",
+        "order": "-",
         "tag": "vIBS",
         "level": "-",
         "description": "Total do IBS (IBS UF + IBS Mun)",
@@ -23242,7 +23244,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "11",
+        "order": "-",
         "tag": "vIBS",
         "level": "-",
         "description": "Total do IBS (IBS UF + IBS Mun)",
@@ -23262,7 +23264,7 @@
       "id": "nf3e:456835c7623be6442ae35b46",
       "key": "nf3e:456835c7623be6442ae35b46",
       "officialId": "—",
-      "order": "14",
+      "order": "-",
       "tag": "gCBS",
       "description": "Total do CBS",
       "kind": "G",
@@ -23279,7 +23281,7 @@
       "sourceRow": 35,
       "sourceLevel": "-",
       "original": {
-        "order": "14",
+        "order": "-",
         "tag": "gCBS",
         "level": "-",
         "description": "Total do CBS",
@@ -23292,7 +23294,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "14",
+        "order": "-",
         "tag": "gCBS",
         "level": "-",
         "description": "Total do CBS",
@@ -23312,7 +23314,7 @@
       "id": "nf3e:c4a271768eabe120e4a8456b:3",
       "key": "nf3e:c4a271768eabe120e4a8456b:3",
       "officialId": "—",
-      "order": "15",
+      "order": "-",
       "tag": "vDif",
       "description": "Total do Diferimento",
       "kind": "E",
@@ -23329,7 +23331,7 @@
       "sourceRow": 36,
       "sourceLevel": "-",
       "original": {
-        "order": "15",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Total do Diferimento",
@@ -23342,7 +23344,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "15",
+        "order": "-",
         "tag": "vDif",
         "level": "-",
         "description": "Total do Diferimento",
@@ -23362,7 +23364,7 @@
       "id": "nf3e:74fbd897319b43e395eb70b3:3",
       "key": "nf3e:74fbd897319b43e395eb70b3:3",
       "officialId": "—",
-      "order": "16",
+      "order": "-",
       "tag": "vDevTrib",
       "description": "Total de Devolução do tributo CBS",
       "kind": "E",
@@ -23379,7 +23381,7 @@
       "sourceRow": 37,
       "sourceLevel": "-",
       "original": {
-        "order": "16",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Total de Devolução do tributo CBS",
@@ -23392,7 +23394,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "16",
+        "order": "-",
         "tag": "vDevTrib",
         "level": "-",
         "description": "Total de Devolução do tributo CBS",
@@ -23412,7 +23414,7 @@
       "id": "nf3e:062909d3af91041f65298dda",
       "key": "nf3e:062909d3af91041f65298dda",
       "officialId": "—",
-      "order": "17",
+      "order": "-",
       "tag": "vCBS",
       "description": "Total do CBS",
       "kind": "E",
@@ -23429,7 +23431,7 @@
       "sourceRow": 38,
       "sourceLevel": "-",
       "original": {
-        "order": "17",
+        "order": "-",
         "tag": "vCBS",
         "level": "-",
         "description": "Total do CBS",
@@ -23442,7 +23444,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "17",
+        "order": "-",
         "tag": "vCBS",
         "level": "-",
         "description": "Total do CBS",
@@ -23462,7 +23464,7 @@
       "id": "nf3e:6aef784d0f3510d20ceb703f",
       "key": "nf3e:6aef784d0f3510d20ceb703f",
       "officialId": "—",
-      "order": "18",
+      "order": "-",
       "tag": "gEstornoCred",
       "description": "Total do Estorno de crédito",
       "kind": "G",
@@ -23479,7 +23481,7 @@
       "sourceRow": 39,
       "sourceLevel": "-",
       "original": {
-        "order": "18",
+        "order": "-",
         "tag": "gEstornoCred",
         "level": "-",
         "description": "Total do Estorno de crédito",
@@ -23492,7 +23494,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "18",
+        "order": "-",
         "tag": "gEstornoCred",
         "level": "-",
         "description": "Total do Estorno de crédito",
@@ -23512,7 +23514,7 @@
       "id": "nf3e:e96679a3fe27b97ee29e563a",
       "key": "nf3e:e96679a3fe27b97ee29e563a",
       "officialId": "—",
-      "order": "19",
+      "order": "-",
       "tag": "vIBSEstCred",
       "description": "Total do Estorno de crédito IBS",
       "kind": "E",
@@ -23529,7 +23531,7 @@
       "sourceRow": 40,
       "sourceLevel": "-",
       "original": {
-        "order": "19",
+        "order": "-",
         "tag": "vIBSEstCred",
         "level": "-",
         "description": "Total do Estorno de crédito IBS",
@@ -23542,7 +23544,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "19",
+        "order": "-",
         "tag": "vIBSEstCred",
         "level": "-",
         "description": "Total do Estorno de crédito IBS",
@@ -23562,7 +23564,7 @@
       "id": "nf3e:998a02a48db9a98b0829522e",
       "key": "nf3e:998a02a48db9a98b0829522e",
       "officialId": "—",
-      "order": "20",
+      "order": "-",
       "tag": "vCBSEstCred",
       "description": "Total do Estorno de crédito CBS",
       "kind": "E",
@@ -23579,7 +23581,7 @@
       "sourceRow": 41,
       "sourceLevel": "-",
       "original": {
-        "order": "20",
+        "order": "-",
         "tag": "vCBSEstCred",
         "level": "-",
         "description": "Total do Estorno de crédito CBS",
@@ -23592,7 +23594,7 @@
         "observation": ""
       },
       "sourceValues": {
-        "order": "20",
+        "order": "-",
         "tag": "vCBSEstCred",
         "level": "-",
         "description": "Total do Estorno de crédito CBS",
@@ -23612,7 +23614,7 @@
       "id": "nf3e:09ff8819496b715c861e1002",
       "key": "nf3e:09ff8819496b715c861e1002",
       "officialId": "—",
-      "order": "01",
+      "order": "-",
       "tag": "vTotDFe",
       "description": "Valor total do documento fiscal",
       "kind": "E",
@@ -23629,7 +23631,7 @@
       "sourceRow": 42,
       "sourceLevel": "-",
       "original": {
-        "order": "01",
+        "order": "-",
         "tag": "vTotDFe",
         "level": "-",
         "description": "Valor total do documento fiscal",
@@ -23642,7 +23644,7 @@
         "observation": "vNF + total do IBS + total da CBS"
       },
       "sourceValues": {
-        "order": "01",
+        "order": "-",
         "tag": "vTotDFe",
         "level": "-",
         "description": "Valor total do documento fiscal",

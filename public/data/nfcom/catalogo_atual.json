@@ -5,8 +5,8 @@
     "source": "https://moc.sped.fazenda.pr.gov.br/NFCom/Leiaute.html",
     "status": "official-html-extracted-unverified-xsd",
     "coverage": "Tabelas reconhecidas da seção Leiaute extraídas; cobertura integral e XSD não certificados. Colunas Domínio/Exp. Reg. preservadas em Observação e JSON. 140 vínculos requerem revisão; 2 tabelas não estruturais ou não reconhecidas foram registradas para auditoria.",
-    "extractedAt": "2026-11-27T13:10:23+00:00",
-    "sourceHash": "2f997d953b81ff2c27c27b178739ec7e218e0ccf779ae22ae477ce43a4680339",
+    "extractedAt": "2026-12-08T00:32:03+00:00",
+    "sourceHash": "6b056f4dbc8dacd59ec29fda2fa0a21b31d822be1a6f9939a2394d8d64cf0e1e",
     "totalRows": 410,
     "tableCount": 11,
     "hierarchyIssues": 140,
@@ -946,7 +946,9 @@
     ],
     "technicalNote": null,
     "manualReference": "Leiaute — MOC NFCom",
-    "sourceCoverageCheck": "Seções principais e raiz reconhecidas; conferência de cobertura e XSD ainda pendentes."
+    "sourceCoverageCheck": "Seções principais e raiz reconhecidas; conferência de cobertura e XSD ainda pendentes.",
+    "snapshotId": "2026-12-08T00-32-03+00-00-fb516a84fb4e",
+    "technicalHash": "fb516a84fb4e926506dba7f8ce316792aa7f374c9a7724db37a8ab37db986963"
   },
   "groups": [
     {
@@ -7213,7 +7215,7 @@
       "type": "-",
       "occur": "0-1",
       "length": "",
-      "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML",
+      "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML \n IMPORTANTE: Não devem ser informados em itens com cClass de dedução, indicador de devolução e indSemCST",
       "mocGroup": "S006",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFCom/Leiaute.html",
       "sourceSection": "2. Leiaute Consolidado da NFCom / 2.6. Produtos e Serviços",
@@ -7231,7 +7233,7 @@
         "length": "",
         "domain": "",
         "regex": "",
-        "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML"
+        "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML IMPORTANTE: Não devem ser informados em itens com cClass de dedução, indicador de devolução e indSemCST"
       },
       "sourceValues": {
         "order": "#",
@@ -7244,7 +7246,7 @@
         "length": "",
         "domain": "",
         "regex": "",
-        "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML"
+        "observation": "Os campos vItemLiq e vProdLiq estão associados a esta sequencia XML \n IMPORTANTE: Não devem ser informados em itens com cClass de dedução, indicador de devolução e indSemCST"
       },
       "nonXmlMarker": true,
       "pathUnverified": true,
