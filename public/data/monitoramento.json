@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T00:31:40+00:00",
+  "checkedAt": "2026-12-08T22:24:43+00:00",
   "documents": {
     "nfe": {
       "label": "NF-e e NFC-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_NFCe/Leiaute.html",
-      "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:40+00:00",
+      "status": "revisao-necessaria",
+      "lastCheckAt": "2026-12-08T22:24:43+00:00",
       "lastSuccessAt": "2026-12-08T00:31:43+00:00",
       "rows": 1201,
       "technicalNote": "NT 2026.008 v.1.01",
@@ -1314,14 +1314,1836 @@
           "message": "NF-e e NFC-e: 25 diferença(s) de documentação; NT: NT 2026.008 v.1.01"
         }
       ],
-      "message": "Nenhuma alteração técnica identificada"
+      "message": "Catálogo anterior preservado",
+      "error": "Registros removidos ou identidades alteradas: revisão manual obrigatória antes de substituir o catálogo",
+      "candidate": {
+        "date": "2026-12-08T22:24:43+00:00",
+        "technicalNote": null,
+        "rows": 1225,
+        "changes": [
+          {
+            "id": "B09",
+            "field": "dhEmi",
+            "officialId": "B09",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Data e hora no formato UTC (Universal Coordinated Time): \n AAAA-MM-DDThh:mm:ssTZD",
+                "after": "Data e hora no formato UTC (Universal Coordinated Time): AAAA-MM-DDThh:mm:ssTZD \n Observação 1: Caso tpNFDebito=”06-Pagamento antecipado”, esta data corresponde à data do pagamento antecipado. \n Observação 2: Caso tpNFDebito=”04-Multa e juros” ou tpNFCredito=”01-Multa e juros”, esta data corresponde à data do pagamento da Multa e Juros."
+              }
+            }
+          },
+          {
+            "id": "B10a",
+            "field": "dPrevEntrega",
+            "officialId": "B10a",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Formato: \"AAAA-MM-DD\". \n Observação: Não informar este campo para a NFC-e.",
+                "after": "Formato: “AAAA-MM-DD” \n Observação: Não informar este campo para a NFC-e."
+              }
+            }
+          },
+          {
+            "id": "B12",
+            "field": "cMunFG",
+            "officialId": "B12",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Informar o município de ocorrência do fato gerador do ICMS. Utilizar a Utilizar a Tabela de código de Município do IBGE",
+                "after": "Informar o município de ocorrência do fato gerador do ICMS. Utilizar a Tabela de código de Município do IBGE"
+              }
+            }
+          },
+          {
+            "id": "B12a",
+            "field": "cMunFGIBS",
+            "officialId": "B12a",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Informar o município de ocorrência do fato gerador do fato gerador do IBS / CBS. Campo preenchido somente quando “indPres = 5 (Operação presencial, fora do estabelecimento) ”, e não estiver preenchido o endereço do destinatário (Grupo: E05) nem o local de entrega (Grupo: G01).",
+                "after": "Informar o município de ocorrência do fato gerador do IBS / CBS. \n Campo preenchido somente quando “indPres = 5 (Operação presencial, fora do estabelecimento)”, e não estiver preenchido o endereço do destinatário (grupo: E05) nem o local de entrega (grupo: G01)."
+              }
+            }
+          },
+          {
+            "id": "B25",
+            "field": "finNFe",
+            "officialId": "B25",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "1=NF-e normal; \n 2=NF-e complementar; \n 3=NF-e de ajuste; \n 4=Devolução de mercadoria. \n 5=Nota de crédito \n 6=Nota de débito",
+                "after": "1=NF-e normal; \n 2=NF-e complementar; \n 3=NF-e de ajuste; \n 4=Devolução de mercadoria. \n 5=Nota de crédito; \n 6=Nota de débito."
+              }
+            }
+          },
+          {
+            "id": "B25.1",
+            "field": "tpNFDebito",
+            "officialId": "B25.1",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "01=Transferência de créditos para Cooperativas; \n 02=Anulação de Crédito por Saídas Imunes/Isentas; \n 03=Débitos de notas fiscais não processadas na apuração; \n 04=Multa e juros; \n 05=Transferência de crédito na sucessão; \n 06 = Pagamento antecipado \n 07 = Perda em estoque (Perecimento, Perda, Furto, Roubo); \n 08 = Desenquadramento do SN;",
+                "after": "01=Transferência de créditos para Cooperativas; \n 02=Anulação de Crédito por Saídas Imunes/Isentas; \n 03=Débitos de notas fiscais não processadas na apuração; \n 04=Multa e juros; \n 05=Transferência de crédito na sucessão; \n 06=Pagamento antecipado; \n 07=Perda em estoque (Perecimento, Perda, Furto, Roubo); \n 08=Desenquadramento do SN; \n 09=Retorno por recusa parcial na entrega (emitida pelo Destinatário)."
+              }
+            }
+          },
+          {
+            "id": "B25.2",
+            "field": "tpNFCredito",
+            "officialId": "B25.2",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "01 = Multa e juros; \n 02 = Apropriação de crédito presumido de IBS sobre o saldo devedor na ZFM (art. 450, § 1º, LC 214/25) \n 03 = Retorno por recusa total na entrega ou por não localização do destinatário na tentativa de entrega; \n 04 = Redução de valores ou quantidades; \n 05 = Transferência de crédito na sucessão; \n 06=Retorno por recusa parcial na entrega;",
+                "after": "01=Multa e juros; \n 02=Apropriação de crédito presumido de IBS sobre o saldo devedor na ZFM (art. 450, § 1º, LC 214/25); \n 03=Retorno por recusa total na entrega ou por não localização do destinatário na tentativa de entrega; \n 04=Redução de valores ou quantidades; \n 05=Transferência de crédito na sucessão; \n 06=Retorno por recusa parcial na entrega."
+              }
+            }
+          },
+          {
+            "id": "B25a",
+            "field": "indFinal",
+            "officialId": "B25a",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Indica operação com Consumidor final",
+                "after": "Indica operação com Consumidor final para fins de ICMS (não se aplica ao IBS/CBS)"
+              }
+            }
+          },
+          {
+            "id": "B25c",
+            "field": "indIntermed",
+            "officialId": "B25c",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "0=Operação sem intermediador (em site ou plataforma própria) \n 1=Operação em site ou plataforma de terceiros (intermediadores/marketplace) \n Considera-se intermediador/marketplace os prestadores de serviços e de negócios referentes às transações comerciais ou de prestação de serviços intermediadas, realizadas por pessoas jurídicas inscritas no Cadastro Nacional de Pessoa Jurídica - CNPJ ou pessoas físicas inscritas no Cadastro de Pessoa Física - CPF, ainda que não inscritas no cadastro de contribuintes do ICMS. \n Considera-se site/plataforma própria as vendas que não foram intermediadas (por marketplace), como venda em site próprio, teleatendimento. (Criado na NT 2020.006)",
+                "after": "0=Operação sem intermediador (em site ou plataforma própria) \n 1=Operação em site ou plataforma de terceiros (intermediadores/marketplace) \n • Considera-se intermediador/marketplace os prestadores de serviços e de negócios referentes às transações comerciais ou de prestação de serviços intermediadas, realizadas por pessoas jurídicas inscritas no Cadastro Nacional de Pessoa Jurídica - CNPJ ou pessoas físicas inscritas no Cadastro de Pessoa Física - CPF , ainda que não inscritas no cadastro de contribuintes do ICMS. \n • Considera-se site/plataforma própria as vendas que não foram intermediadas (por marketplace), como venda em site próprio, teleatendimento. \n (Criado na NT 2020.006)"
+              }
+            }
+          },
+          {
+            "id": "C21a",
+            "field": "tpRegimeIBSCBS",
+            "officialId": "C21a",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "1=Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS; \n 2=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”1-Simples Nacional” sem regime regular do IBS e da CBS; \n 3=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”2-Simples Nacional, excesso sublimite de receita bruta” sem regime regular do IBS e da CBS; \n 4=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS",
+                "after": "1=Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS; \n 2=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”1-Simples Nacional” sem regime regular do IBS e da CBS; \n 3=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”2-Simples Nacional, excesso sublimite de receita bruta” sem regime regular do IBS e da CBS; \n 4=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS. \n (Criado na NT 2026.005)"
+              }
+            }
+          },
+          {
+            "id": "C22",
+            "field": "ISUFEmit",
+            "officialId": "C22",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Inscrição do emitente da Suframa",
+                "after": "Inscrição do emitente na Suframa"
+              }
+            }
+          },
+          {
+            "id": "C23",
+            "field": "gIdentificacaoAdicional",
+            "officialId": "C23",
+            "status": "incluído",
+            "new": {
+              "key": "C23",
+              "order": "49e",
+              "officialId": "C23",
+              "tag": "gIdentificacaoAdicional",
+              "description": "Grupo de informações de Identificação Adicional",
+              "kind": "G",
+              "parent": "C01",
+              "officialParent": null,
+              "type": "-",
+              "occur": "0-1",
+              "length": "",
+              "observation": "",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "C24",
+            "field": "CPFAdicional",
+            "officialId": "C24",
+            "status": "incluído",
+            "new": {
+              "key": "C24",
+              "order": "49f",
+              "officialId": "C24",
+              "tag": "CPFAdicional",
+              "description": "CPF do Emitente",
+              "kind": "CE",
+              "parent": "C23",
+              "officialParent": null,
+              "type": "N",
+              "occur": "1-1",
+              "length": "11",
+              "observation": "Observação: permitido informar quando o Emitente for identificado pelo CNPJ.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "C25",
+            "field": "CNPJAdicional",
+            "officialId": "C25",
+            "status": "incluído",
+            "new": {
+              "key": "C25",
+              "order": "49g",
+              "officialId": "C25",
+              "tag": "CNPJAdicional",
+              "description": "CNPJ do Emitente",
+              "kind": "CE",
+              "parent": "C23",
+              "officialParent": null,
+              "type": "C",
+              "occur": "1-1",
+              "length": "14",
+              "observation": "Observação: permitido informar quando o Emitente for identificado pelo CPF.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "C26",
+            "field": "gContranotaPR",
+            "officialId": "C26",
+            "status": "incluído",
+            "new": {
+              "key": "C26",
+              "order": "49h",
+              "officialId": "C26",
+              "tag": "gContranotaPR",
+              "description": "Grupo de informações de Contranota de Produtor Rural",
+              "kind": "G",
+              "parent": "C01",
+              "officialParent": null,
+              "type": "-",
+              "occur": "0-1",
+              "length": "",
+              "observation": "Informações específicas da NF-e de Entrada/Contranota de produtor rural.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "C27",
+            "field": "cIndOpCN",
+            "officialId": "C27",
+            "status": "incluído",
+            "new": {
+              "key": "C27",
+              "order": "49i",
+              "officialId": "C27",
+              "tag": "cIndOpCN",
+              "description": "Código do tipo de operação da contranota de produtor rural",
+              "kind": "E",
+              "parent": "C26",
+              "officialParent": null,
+              "type": "N",
+              "occur": "1-1",
+              "length": "1",
+              "observation": "Identifica a hipótese operacional aplicável, conforme legislação, para a operação: \n 1=Contranota de fixação: quando a quantidade e/ou o valor definitivos da operação só são apurados depois do recebimento da mercadoria (ex.: preço a fixar, pesagem ou classificação no destino). Informa as quantidades e os valores totais efetivos da operação, que podem ser diferentes dos que constam na nota do produtor rural referenciada; \n 2=Contranota simples: quando as quantidades e os valores da operação são os mesmos que constam na nota do produtor rural referenciada, sem ajuste; \n 3=NF-e de Entrada de complementação: quando as quantidades e valores são complementares, referenciando a nota do produtor rural complementada; \n 4=NF-e de Entrada, sem emissão de nota pelo produtor rural; \n 5=NF-e de Entrada, com emissão de nota posterior pelo produtor rural referenciando a NF-e de Entrada.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "E20",
+            "field": "cCIBObra",
+            "officialId": "E20",
+            "status": "incluído",
+            "new": {
+              "key": "E20",
+              "order": "79b",
+              "officialId": "E20",
+              "tag": "cCIBObra",
+              "description": "Código do CIB-Obras - Cadastro Imobiliário Brasileiro para Obras (Sinter), ou número do CNO - Cadastro Nacional de Obras",
+              "kind": "E",
+              "parent": "E01",
+              "officialParent": null,
+              "type": "C",
+              "occur": "0-1",
+              "length": "12",
+              "observation": "Informar o número do CNO ou o código do CIB-Obras.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "E21",
+            "field": "gIdentificacaoAdicional",
+            "officialId": "E21",
+            "status": "incluído",
+            "new": {
+              "key": "E21",
+              "order": "79c",
+              "officialId": "E21",
+              "tag": "gIdentificacaoAdicional",
+              "description": "Grupo de informações de Identificação Adicional",
+              "kind": "G",
+              "parent": "E01",
+              "officialParent": null,
+              "type": "-",
+              "occur": "0-1",
+              "length": "",
+              "observation": "",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "E22",
+            "field": "CPFAdicional",
+            "officialId": "E22",
+            "status": "incluído",
+            "new": {
+              "key": "E22",
+              "order": "79d",
+              "officialId": "E22",
+              "tag": "CPFAdicional",
+              "description": "CPF do Destinatário",
+              "kind": "CE",
+              "parent": "E21",
+              "officialParent": null,
+              "type": "N",
+              "occur": "1-1",
+              "length": "11",
+              "observation": "Observação: permitido informar quando o Destinatário for identificado pelo CNPJ.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "E23",
+            "field": "CNPJAdicional",
+            "officialId": "E23",
+            "status": "incluído",
+            "new": {
+              "key": "E23",
+              "order": "79e",
+              "officialId": "E23",
+              "tag": "CNPJAdicional",
+              "description": "CNPJ do Destinatário",
+              "kind": "CE",
+              "parent": "E21",
+              "officialParent": null,
+              "type": "C",
+              "occur": "1-1",
+              "length": "14",
+              "observation": "Observação: permitido informar quando o Destinatário for identificado pelo CPF.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "I07",
+            "field": "nDPI",
+            "officialId": "I07",
+            "status": "incluído",
+            "new": {
+              "key": "I07",
+              "order": "106",
+              "officialId": "I07",
+              "tag": "nDPI",
+              "description": "Número do DPI - Demonstrativo de Produto Internado",
+              "kind": "E",
+              "parent": "I01",
+              "officialParent": null,
+              "type": "N",
+              "occur": "0-1",
+              "length": "15",
+              "observation": "Preencher com número do Demonstrativo de Produto Internado para fins de controle de internação de mercadorias da ZFM para o restante do território nacional. \n Formato: AAAANNNNNNNNNND, onde: \n • AAAA = Ano de criação do demonstrativo; \n • NNNNNNNNNN = Número Sequencial; \n • D = Dígito Verificador.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "I11",
+            "field": "vProd",
+            "officialId": "I11",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "O valor do ICMS faz parte do Valor Total Bruto, exceto nas notas de importação (NT 2020.005)",
+                "after": "O valor do ICMS faz parte do Valor Total Bruto, exceto nas notas de importação (NT 2020.005) \n Observação: A partir de 2027, os valores de IBS, CBS e IS compõem o Valor Total Bruto, exceto nas notas de importação."
+              }
+            }
+          },
+          {
+            "id": "I11a",
+            "field": "-x-",
+            "officialId": "I11a",
+            "status": "incluído",
+            "new": {
+              "key": "I11a",
+              "order": "110.01",
+              "officialId": "I11a",
+              "tag": "-x-",
+              "description": "Sequência XML",
+              "kind": "G",
+              "parent": "I01",
+              "officialParent": null,
+              "type": "",
+              "occur": "0-1",
+              "length": "",
+              "observation": "Observação: Futuramente essa sequência será obrigatória.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "I17c",
+            "field": "indBemMovelUsado",
+            "officialId": "I17c",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Somente para fornecimentos de bem móvel usado adquirido de pessoa física que não seja contribuinte ou que seja inscrita como MEI. \n 1 - Bem Móvel Usado",
+                "after": "1 - Aquisição ou revenda de Bem Móvel Usado: somente para aquisição ou fornecimento de bem móvel usado adquirido de pessoa física que não seja contribuinte ou que seja inscrita como MEI, nos termos do art. 171 da LC 214/25. \n 2 - Venda de Bens de Capital Usados: máquinas, veículos e equipamentos usados adquiridos, nos termos do art. 406 da LC 214/25. \n 3 - Revenda de Bens de Capital: máquinas, veículos e equipamentos usados adquiridos, nos termos do art. 407 da LC 214/25."
+              }
+            }
+          },
+          {
+            "id": "I17d",
+            "field": "cAtivSN",
+            "officialId": "I17d",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Código de atividade do Simples Nacional para cálculo dos tributos IBS/CBS. \n 01=Revenda de mercadorias, venda de mercadorias industrializadas pelo contribuinte - Anexo I. \n 02=Operações com os demais bens materiais, sem incidência de ICMS – Anexo I. \n 03=Venda de mercadorias industrializadas pelo contribuinte, com industrialização incentivada na Zona Franca de Manaus - Anexo II. \n 04=Operações com os demais bens materiais, com industrialização incentivada na Zona Franca de Manaus, sem incidência de ICMS - Anexo II. \n 90=Operações não Tributáveis. \n Observação: informar somente quando o emitente for optante do Simples Nacional ou estiver com opção pendente.",
+                "after": "Código de atividade do Simples Nacional para cálculo dos tributos IBS/CBS. \n 01=Revenda de mercadorias, venda de mercadorias industrializadas pelo contribuinte - Anexo I. \n 02=Operações com os demais bens materiais, sem incidência de ICMS – Anexo I. \n 03=Venda de mercadorias industrializadas pelo contribuinte, com industrialização incentivada na Zona Franca de Manaus - Anexo II. \n 04=Operações com os demais bens materiais, com industrialização incentivada na Zona Franca de Manaus, sem incidência de ICMS - Anexo II. \n 90=Operações não Tributáveis. \n Observação: informar somente quando o emitente for optante do Simples Nacional ou estiver com opção pendente. \n (Criado na NT 2026.005)"
+              }
+            }
+          },
+          {
+            "id": "J01",
+            "field": "veicProd",
+            "officialId": "J01",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Informar apenas quando se tratar de veículos novos",
+                "after": "Informar apenas quando se tratar de veículos novos. \n Observação: Este grupo não é exigido no caso de tpNFDebito=”06-Pagamento Antecipado”."
+              }
+            }
+          },
+          {
+            "id": "LC01",
+            "field": "identProd",
+            "officialId": "LC01",
+            "status": "incluído",
+            "new": {
+              "key": "LC01",
+              "order": "162k",
+              "officialId": "LC01",
+              "tag": "identProd",
+              "description": "Identificação do Produto",
+              "kind": "CG",
+              "parent": "I90",
+              "officialParent": null,
+              "type": "",
+              "occur": "1-1",
+              "length": "",
+              "observation": "",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "LC02",
+            "field": "tpIdentProd",
+            "officialId": "LC02",
+            "status": "incluído",
+            "new": {
+              "key": "LC02",
+              "order": "162l",
+              "officialId": "LC02",
+              "tag": "tpIdentProd",
+              "description": "Tipo da Identificação do Produto",
+              "kind": "E",
+              "parent": "LC01",
+              "officialParent": null,
+              "type": "N",
+              "occur": "0-1",
+              "length": "2",
+              "observation": "01=RENAVAM \n 02=TIE / PRPM (Embarcações) \n 03=RAB (Aeronaves) \n 04=IMEI (Celulares / Dispositivos móveis) \n 05=Número de Série / NS (Máquinas, equipamentos, eletrônicos) \n 90=Numeração ou sistema de rastreamento fornecido por fabricante, órgão público ou entidade reconhecida \n 91=Outra forma de comprovação \n 99=Sem controle de identificação \n Observação: obrigatório o preenchimento quando: \n - cCredPres=”04-Aquisição de bens móveis de PF não contrib. \n para revenda (exemplo: veículos / brechó)” \n - NCM=85171300: obrigatório informar tpIdentProd=”04-IMEI”",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "LC03",
+            "field": "cIdentProd",
+            "officialId": "LC03",
+            "status": "incluído",
+            "new": {
+              "key": "LC03",
+              "order": "162m",
+              "officialId": "LC03",
+              "tag": "cIdentProd",
+              "description": "Código de Identificação do Produto",
+              "kind": "E",
+              "parent": "LC01",
+              "officialParent": null,
+              "type": "C",
+              "occur": "0-500",
+              "length": "2-50",
+              "observation": "Observação: obrigatório informar ao menos uma ocorrência quando tpIdentProd difere de “99-Sem controle de identificação” e difere de “91-Outra forma de comprovação”",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "LC04",
+            "field": "indAutomotor",
+            "officialId": "LC04",
+            "status": "incluído",
+            "new": {
+              "key": "LC04",
+              "order": "163n",
+              "officialId": "LC04",
+              "tag": "indAutomotor",
+              "description": "Identificador de Veículo Automotor",
+              "kind": "E",
+              "parent": "LC01",
+              "officialParent": null,
+              "type": "N",
+              "occur": "0-1",
+              "length": "1",
+              "observation": "0=Não é veículo automotor \n 1=Veículo automotor \n Observação: obrigatório o preenchimento para os NCM: \n 8602.90.00, 8901.90.00, 8903.19.00, 8903.21.00, 8903.22.00, \n 8903.23.00, 8903.93.00, 8903.99.00, 8906.90.00, 8711.60.00",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "NB01",
+            "field": "ICMSPrevistoPagtoAntecip",
+            "officialId": "NB01",
+            "status": "excluído",
+            "old": {
+              "key": "NB01",
+              "order": "245b.01",
+              "officialId": "NB01",
+              "tag": "ICMSPrevistoPagtoAntecip",
+              "description": "Grupo do ICMS Previsto no Pagamento Antecipado",
+              "kind": "CG",
+              "parent": "N01",
+              "officialParent": null,
+              "type": "",
+              "occur": "1-1",
+              "length": "",
+              "observation": "Grupo utilizado exclusivamente em cenários específicos de pagamento antecipado para auxiliar na correta tributação do IBS e da CBS: \n - tpNFDebito = 06-Pagamento antecipado; \n - tpOperGov = 4-Recebimento do pagamento com fornecimento posterior.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "P01",
+            "field": "II",
+            "officialId": "P01",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Informar apenas quando o item for sujeito ao II",
+                "after": "Informar apenas quando o item for sujeito ao II ou quando a operação se tratar de internação da ZFM para o restante do território nacional."
+              }
+            }
+          },
+          {
+            "id": "P04",
+            "field": "vII",
+            "officialId": "P04",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "",
+                "after": "Quando a operação se tratar de internação da ZFM para o restante do território nacional, preencher com o valor do imposto de importação a recolher."
+              }
+            }
+          },
+          {
+            "id": "UB05",
+            "field": "vBCIS",
+            "officialId": "UB05",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Valor da Base de Cálculo do ImpostoSeletivo",
+                "after": "Valor da Base de Cálculo do Imposto Seletivo"
+              }
+            }
+          },
+          {
+            "id": "UB101b",
+            "field": "pAliqMonoCBS",
+            "officialId": "UB101b",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Alíquota ad valorem da CBS",
+                "after": "Alíquota ad valorem da CBS (em percentual)"
+              }
+            }
+          },
+          {
+            "id": "UB101|UB100|2",
+            "field": "gMonoPadrao",
+            "officialId": "UB101",
+            "status": "alterado",
+            "changes": {
+              "type": {
+                "before": "CG",
+                "after": "G"
+              }
+            }
+          },
+          {
+            "id": "UB102b",
+            "field": "pAliqMonoReten",
+            "officialId": "UB102b",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Alíquota ad valorem da CBS sujeito à retenção",
+                "after": "Alíquota ad valorem da CBS sujeito à retenção (em percentual)"
+              }
+            }
+          },
+          {
+            "id": "UB104b",
+            "field": "vCBSDiferenca",
+            "officialId": "UB104b",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Se classTrib = 620004: valor a ser recolhido \n Se classTrib = 620005: valor a ser ressarcido",
+                "after": "Se cClassTrib = 620004: valor a ser recolhido Se cClassTrib = 620005: valor a ser ressarcido"
+              }
+            }
+          },
+          {
+            "id": "UB106a",
+            "field": "competApur",
+            "officialId": "UB106a",
+            "status": "incluído",
+            "new": {
+              "key": "UB106a",
+              "order": "324.106a",
+              "officialId": "UB106a",
+              "tag": "competApur",
+              "description": "Ano e mês referência do período de apuração (AAAA-MM)",
+              "kind": "E",
+              "parent": "UB106",
+              "officialParent": null,
+              "type": "C",
+              "occur": "1-1",
+              "length": "7",
+              "observation": "Informar período atual ou retroativo.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB115",
+            "field": "vCBS",
+            "officialId": "UB115",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Valor do CBS",
+                "after": "Valor da CBS"
+              }
+            }
+          },
+          {
+            "id": "UB115e",
+            "field": "gCBSSN",
+            "officialId": "UB115e",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "GGrupo de informações da composição do valor da CBS para o Simples Nacional",
+                "after": "Grupo de informações da composição do valor da CBS para o Simples Nacional"
+              }
+            }
+          },
+          {
+            "id": "UB115f",
+            "field": "pCBSSN",
+            "officialId": "UB115f",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Observação: nos anos de 2027 e 2028, no caso de Compra Governamental: \n - se tpEnteGov igual a ”1-União”, pIBSSN deve ser zero; \n - se tpEnteGov diferente de ”1-União”, pIBSSN deve ser a alíquota efetiva do Simples Nacional para o IBS.",
+                "after": "Observação: nos anos de 2027 e 2028, no caso de Compra Governamental: \n - se tpEnteGov igual a ”1-União”, pCBSSN deve ser a soma das alíquotas efetivas de IBS e CBS para o Simples Nacional; \n - se tpEnteGov diferente de ”1-União”, pCBSSN deve ser a alíquota efetiva do Simples Nacional para a CBS."
+              }
+            }
+          },
+          {
+            "id": "UB116",
+            "field": "gEstornoCred",
+            "officialId": "UB116",
+            "status": "alterado",
+            "changes": {
+              "kind": {
+                "before": "CG",
+                "after": "G"
+              }
+            }
+          },
+          {
+            "id": "UB118",
+            "field": "vCBSEstCred",
+            "officialId": "UB118",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Valor da CBS a ser estornado",
+                "after": "Valor da CBS a ser estornada"
+              }
+            }
+          },
+          {
+            "id": "UB118a",
+            "field": "dPerda",
+            "officialId": "UB118a",
+            "status": "incluído",
+            "new": {
+              "key": "UB118a",
+              "order": "324.118a",
+              "officialId": "UB118a",
+              "tag": "dPerda",
+              "description": "Data da ocorrência do perecimento, perda, roubo ou furto",
+              "kind": "E",
+              "parent": "UB116",
+              "officialParent": null,
+              "type": "D",
+              "occur": "0-1",
+              "length": "10",
+              "observation": "Informar data atual ou retroativa. \n Formato: “AAAA-MM-DD” \n Observação: preenchimento exigido no caso de tpNFDebito=”07-Perda em estoque”.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB119",
+            "field": "-x-",
+            "officialId": "UB119",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Sequencia XML",
+                "after": "Sequência XML"
+              }
+            }
+          },
+          {
+            "id": "UB120",
+            "field": "gCredPresOper",
+            "officialId": "UB120",
+            "status": "alterado",
+            "changes": {
+              "occur": {
+                "before": "0-1",
+                "after": "1-1"
+              },
+              "observation": {
+                "before": "Observação 1: a permissão ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gCredPresOper” da tabela de cClassTrib do IBS e da CBS. \n Observação 2: O valor \"1\" do indicador “ind_gCredPresOper” significa que o contribuinte pode utilizar o crédito presumido, sem obrigatoriedade (permite, mas não exige).",
+                "after": "Observação 1: a permissão ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gCredPresOper” da tabela de cClassTrib do IBS e da CBS, ou ao indBemMovelUsado=1. \n Observação 2: O valor \"1\" do indicador “ind_gCredPresOper” significa que o contribuinte pode utilizar o crédito presumido, sem obrigatoriedade (permite, mas não exige)."
+              }
+            }
+          },
+          {
+            "id": "UB122",
+            "field": "cCredPres",
+            "officialId": "UB122",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Utilizar tabela cCredPres (Anexo IV). Exemplos: 1 - Aquisição de Produtor Rural não contribuinte. \n 2 - Tomador de serviço de transporte de TAC PF não contrib. \n 3 - Aquisição de pessoa física com destino à reciclagem. \n 4 - Aquisição de bens móveis de PF não contrib. para revenda (veículos / brechó). \n 5 - Regime opcional para cooperativa.",
+                "after": "Utilizar tabela cCredPres (Anexo IV)."
+              }
+            }
+          },
+          {
+            "id": "UB122a",
+            "field": "xDecPag",
+            "officialId": "UB122a",
+            "status": "incluído",
+            "new": {
+              "key": "UB122a",
+              "order": "324.122a",
+              "officialId": "UB122a",
+              "tag": "xDecPag",
+              "description": "Declaração de Pagamento ao Fornecedor",
+              "kind": "E",
+              "parent": "UB120",
+              "officialParent": null,
+              "type": "C",
+              "occur": "0-1",
+              "length": "521, 529",
+              "observation": "Observação: Preencher conforme exigência do indicador indDecPag da tabela cCredPres, mediante o uso de um dos literais apresentados a seguir: Texto com acentuação: “Declaro, para fins de apropriação do crédito presumido solicitado, relativo à operação registrada no documento fiscal eletrônico: I - já ter efetuado o pagamento integral do valor da operação ao fornecedor, nos termos do art. 126, § 5º, II, da Lei Complementar nº 214, de 16 de janeiro de 2025; II - estar ciente de que a prestação de declaração falsa sujeita-me às penalidades administrativas e sanções penais previstas na legislação, sem prejuízo do estorno do crédito indevidamente apropriado com os acréscimos legais.” Texto sem acentuação: “Declaro, para fins de apropriacao do credito presumido solicitado, relativo a operacao registrada no documento fiscal eletronico: I - ja ter efetuado o pagamento integral do valor da operacao ao fornecedor, nos termos do art. 126, paragrafo 5o, II, da Lei Complementar no 214, de 16 de janeiro de 2025; II - estar ciente de que a prestacao de declaracao falsa sujeita-me as penalidades administrativas e sancoes penais previstas na legislacao, sem prejuizo do estorno do credito indevidamente apropriado com os acrescimos legais.”",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB126",
+            "field": "vCredPresCondSus",
+            "officialId": "UB126",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Valor do Crédito Presumido em Condição Suspensiva. Preencher apenas para cCredPres com indicação de Condição Suspensiva.",
+                "after": "Valor do Crédito Presumido em Condição Suspensiva. Preencher apenas para cCredPres com indicação de Condição Suspensiva. \n Observação: preencher somente quando cCredPres=04 e tpNF=0-Entrada."
+              }
+            }
+          },
+          {
+            "id": "UB127",
+            "field": "gCBSCredPres",
+            "officialId": "UB127",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Grupo de Informações do Crédito Presumido referente a CBS",
+                "after": "Grupo de Informações do Crédito Presumido referente à CBS"
+              },
+              "length": {
+                "before": "-",
+                "after": ""
+              }
+            }
+          },
+          {
+            "id": "UB130",
+            "field": "vCredPresCondSus",
+            "officialId": "UB130",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Valor do Crédito Presumido",
+                "after": "Valor do Crédito Presumido em condição suspensiva."
+              },
+              "observation": {
+                "before": "Valor do Crédito Presumido em Condição Suspensiva. Preencher apenas para cCredPres com indicação de Condição Suspensiva.",
+                "after": "Valor do Crédito Presumido em Condição Suspensiva. Preencher apenas para cCredPres com indicação de Condição Suspensiva. \n Observação: preencher somente quando cCredPres=04 e tpNF=0-Entrada."
+              }
+            }
+          },
+          {
+            "id": "UB14a",
+            "field": "indDoacao",
+            "officialId": "UB14a",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Indica a natureza da operação de doação, orientando a apuração e a geração de débitos ou estornos conforme o cenário",
+                "after": "Indica a natureza da operação de doação ou amostra grátis, orientando a apuração e a geração de débitos ou estornos conforme o cenário"
+              },
+              "type": {
+                "before": "C",
+                "after": "N"
+              },
+              "observation": {
+                "before": "Informar quando doação",
+                "after": "Informar “1” quando doação ou amostra grátis."
+              }
+            }
+          },
+          {
+            "id": "UB14k",
+            "field": "-x-",
+            "officialId": "UB14k",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Sequencia XML",
+                "after": "Sequência XML"
+              }
+            }
+          },
+          {
+            "id": "UB16a",
+            "field": "gRedBC",
+            "officialId": "UB16a",
+            "status": "incluído",
+            "new": {
+              "key": "UB16a",
+              "order": "324.16a",
+              "officialId": "UB16a",
+              "tag": "gRedBC",
+              "description": "Grupo de Redução da Base de Cálculo",
+              "kind": "G",
+              "parent": "UB15",
+              "officialParent": null,
+              "type": "-",
+              "occur": "0-1",
+              "length": "-",
+              "observation": "Preenchimento conforme definido nos artigos 406 e 407 da LC 214/25. \n Observação: preenchimento permitido somente se: \n - indBemMovelUsado = 2-Venda de Bens de Capital; \n - indBemMovelUsado = 3-Revenda de bens de Capital;",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB16b",
+            "field": "vRedBCIBS",
+            "officialId": "UB16b",
+            "status": "incluído",
+            "new": {
+              "key": "UB16b",
+              "order": "324.16b",
+              "officialId": "UB16b",
+              "tag": "vRedBCIBS",
+              "description": "Valor da Redução da base de cálculo do IBS",
+              "kind": "E",
+              "parent": "UB16a",
+              "officialParent": null,
+              "type": "N",
+              "occur": "0-1",
+              "length": "13v2",
+              "observation": "Orientação 1: Se indBemMovelUsado=”2-Venda de Bens de Capital”, preencher conforme o ano da aquisição (ano do DFe Referenciado): \n • < 2029: vRedBCIBS = vLiqAquisicao \n • = 2029: vRedBCIBS = vLiqAquisicao × 0,9 \n • = 2030: vRedBCIBS = vLiqAquisicao × 0,8 \n • = 2031: vRedBCIBS = vLiqAquisicao × 0,7 \n • = 2032: vRedBCIBS = vLiqAquisicao × 0,6 \n Observação 1: vLiqAquisicao = Valor Líquido da Aquisição, conforme art. 406 § 6º \n Orientação 2: Se indBemMovelUsado=“3-Revenda de bens de Capital” e ano de aquisição (ano do DFeReferenciado) maior ou igual a 2027, o DFeReferenciado deve ter indBemMovelUsado igual a 2 ou 3, e o vRedBCIBS igual a redução da nota de aquisição (DFeReferenciado).",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB16c",
+            "field": "vRedBCCBS",
+            "officialId": "UB16c",
+            "status": "incluído",
+            "new": {
+              "key": "UB16c",
+              "order": "324.16c",
+              "officialId": "UB16c",
+              "tag": "vRedBCCBS",
+              "description": "Valor da Redução da base de cálculo da CBS",
+              "kind": "E",
+              "parent": "UB16a",
+              "officialParent": null,
+              "type": "N",
+              "occur": "0-1",
+              "length": "13v2",
+              "observation": "Informar redução da base de cálculo conforme disposto nos art. 406 ou art. 407.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB17",
+            "field": "gIBSUF",
+            "officialId": "UB17",
+            "status": "alterado",
+            "changes": {
+              "kind": {
+                "before": "CG",
+                "after": "G"
+              }
+            }
+          },
+          {
+            "id": "UB21",
+            "field": "gDif",
+            "officialId": "UB21",
+            "status": "alterado",
+            "changes": {
+              "kind": {
+                "before": "CG",
+                "after": "G"
+              }
+            }
+          },
+          {
+            "id": "UB28",
+            "field": "pAliqEfet",
+            "officialId": "UB28",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Alíquota Efetiva do IBS de competência das UF que será aplicada a Base de Cálculo (em percentual)",
+                "after": "Alíquota Efetiva do IBS de competência das UF que será aplicada à Base de Cálculo (em percentual)"
+              }
+            }
+          },
+          {
+            "id": "UB35",
+            "field": "vIBSUF",
+            "officialId": "UB35",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Se grupo gRed preenchido: vIBSUF = gRed/pAliqEfet * vBC (UB16) \n Senão: vIBSUF = pIBSUF * vBC",
+                "after": ""
+              }
+            }
+          },
+          {
+            "id": "UB37",
+            "field": "pIBSMun",
+            "officialId": "UB37",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Alíquota vigente do IBS do Município \n Preencher de acordo com a tabela de alíquotas do IBS e CBS.",
+                "after": "Alíquota vigente do IBS do Município. \n Preencher de acordo com a tabela de alíquotas do IBS e CBS."
+              }
+            }
+          },
+          {
+            "id": "UB43",
+            "field": "gDevTrib",
+            "officialId": "UB43",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Grupo usado para registrar a devolução de tributos no fornecimento de energia elétrica, água, esgoto, gás natural e em outras hipóteses definidas no regulamento",
+                "after": "Grupo usado para registrar a devolução de tributos no fornecimento de energia elétrica, água, esgoto, gás natural e em outras hipóteses definidas no regulamento."
+              }
+            }
+          },
+          {
+            "id": "UB43a",
+            "field": "pDevTrib",
+            "officialId": "UB43a",
+            "status": "alterado",
+            "changes": {
+              "occur": {
+                "before": "1-1",
+                "after": "0-1"
+              }
+            }
+          },
+          {
+            "id": "UB47",
+            "field": "pAliqEfet",
+            "officialId": "UB47",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Alíquota Efetiva do IBS de competência do Município que será aplicada a Base de Cálculo (em percentual)",
+                "after": "Alíquota Efetiva do IBS de competência do Município que será aplicada à Base de Cálculo (em percentual)"
+              }
+            }
+          },
+          {
+            "id": "UB54",
+            "field": "vIBSMun",
+            "officialId": "UB54",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Se grupo gRed preenchido: vIBSMun = gRed/pAliqEfet * vBC (UB16) \n Senão: vIBSMun = pIBSMun * vBC",
+                "after": ""
+              }
+            }
+          },
+          {
+            "id": "UB56",
+            "field": "pCBS",
+            "officialId": "UB56",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Alíquota vigente da CBS \n Preencher de acordo com a tabela de alíquotas do IBS e CBS.",
+                "after": "Alíquota vigente da CBS. \n Preencher de acordo com a tabela de alíquotas do IBS e CBS."
+              }
+            }
+          },
+          {
+            "id": "UB56a",
+            "field": "indTransicao408",
+            "officialId": "UB56a",
+            "status": "incluído",
+            "new": {
+              "key": "UB56a",
+              "order": "324.56a",
+              "officialId": "UB56a",
+              "tag": "indTransicao408",
+              "description": "Indicador de que o fornecimento se enquadra na situação do Artigo 408 da LC 214/25",
+              "kind": "E",
+              "parent": "UB55",
+              "officialParent": null,
+              "type": "N",
+              "occur": "0-1",
+              "length": "1",
+              "observation": "Informar “1” somente quando o fornecimento se enquadra na situação do Artigo 408 da LC 214/25 (fornecimento tributado pelo PIS e COFINS). \n Observação: Nesse caso, a alíquota da CBS (pCBS) pode ser zero.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB61",
+            "field": "vDif",
+            "officialId": "UB61",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Valor do diferimento",
+                "after": "Valor do Diferimento"
+              }
+            }
+          },
+          {
+            "id": "UB62a",
+            "field": "pDevTrib",
+            "officialId": "UB62a",
+            "status": "alterado",
+            "changes": {
+              "occur": {
+                "before": "1-1",
+                "after": "0-1"
+              }
+            }
+          },
+          {
+            "id": "UB66",
+            "field": "pAliqEfet",
+            "officialId": "UB66",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Alíquota Efetiva da CBS que será aplicada a Base de Cálculo (em percentual)",
+                "after": "Alíquota Efetiva da CBS que será aplicada à Base de Cálculo (em percentual)"
+              }
+            }
+          },
+          {
+            "id": "UB66c",
+            "field": "nProcSuframa",
+            "officialId": "UB66c",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Inscrição específica e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa, nos termos do Art. 442. II (ZFM) e Art. 459. II (ALC) da LC 214/2025.",
+                "after": "Inscrição específica e aprovação de projeto técnico-econômico pelo Conselho de Administração da Suframa, nos termos do Art. 442. II (ZFM) e Art. \n 459. II (ALC) da LC 214/2025. \n Observação: Número da portaria/ano referente ao Produto."
+              }
+            }
+          },
+          {
+            "id": "UB66e",
+            "field": "vTribRegCBS",
+            "officialId": "UB66e",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Valor da CBS calculado para a operação fora de áreas ou regimes incentivado",
+                "after": "Valor da CBS calculado para a operação fora de áreas ou regimes incentivados"
+              }
+            }
+          },
+          {
+            "id": "UB67",
+            "field": "vCBS",
+            "officialId": "UB67",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Se grupo gRed preenchido: vCBS = gRed/pAliqEfet * vBC (UB16) \n Senão: vCBS = pCBS * vBC",
+                "after": ""
+              }
+            }
+          },
+          {
+            "id": "UB82a",
+            "field": "gTribCompraGov",
+            "officialId": "UB82a",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Informar somente para compras governamentais.",
+                "after": "Informar somente para compras governamentais"
+              }
+            }
+          },
+          {
+            "id": "UB82b",
+            "field": "pAliqIBSUF",
+            "officialId": "UB82b",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "",
+                "after": "Alíquota efetiva do IBS da UF (considerando “pRedAliq” e “pRedutor”), que seria aplicada à operação sem a aplicação do Art. 473 da LC 214/2025."
+              }
+            }
+          },
+          {
+            "id": "UB82d",
+            "field": "pAliqIBSMun",
+            "officialId": "UB82d",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "",
+                "after": "Alíquota efetiva do IBS do Município (considerando “pRedAliq” e “pRedutor”), que seria aplicada à operação sem a aplicação do Art. 473 da LC 214/2025."
+              }
+            }
+          },
+          {
+            "id": "UB82f",
+            "field": "pAliqCBS",
+            "officialId": "UB82f",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "",
+                "after": "Alíquota efetiva da CBS (considerando “pRedAliq” e “pRedutor”), que seria aplicada à operação sem a aplicação do Art. 473 da LC 214/2025."
+              }
+            }
+          },
+          {
+            "id": "UB87|UB85a|2",
+            "field": "gMonoReten",
+            "officialId": "UB87",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Uso em operações com combustíveis derivados de petróleo (Gasolina A) [ou *Óleo Diesel A*] para retenção do imposto sobre o biocombustível a ser misturado. Art. 178 da LC 214/2025. \n Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gMonoPadrao” da tabela de cClassTrib do IBS e da CBS.",
+                "after": "Uso em operações com combustíveis derivados de petróleo (Gasolina A) [ou *Óleo Diesel A*] para retenção do imposto sobre o biocombustível a ser misturado. Art. 178 da LC 214/2025. \n Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gMonoReten” da tabela de cClassTrib do IBS e da CBS."
+              }
+            }
+          },
+          {
+            "id": "UB89b",
+            "field": "vIBSDiferenca",
+            "officialId": "UB89b",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Se classTrib = 620004: valor a ser recolhido \n Se classTrib = 620005: valor a ser ressarcido",
+                "after": "Se cClassTrib = 620004: valor a ser recolhido Se cClassTrib = 620005: valor a ser ressarcido"
+              }
+            }
+          },
+          {
+            "id": "UB90|UB85|2",
+            "field": "gIBSMonoAdValorem",
+            "officialId": "UB90",
+            "status": "incluído",
+            "new": {
+              "key": "UB90|UB85|2",
+              "order": "324.90",
+              "officialId": "UB90",
+              "tag": "gIBSMonoAdValorem",
+              "description": "Grupo de informações da Tributação Monofásica Ad Valorem do IBS",
+              "kind": "CG",
+              "parent": "UB85",
+              "officialParent": null,
+              "type": "CG",
+              "occur": "0-1",
+              "length": "",
+              "observation": "Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao ano corrente, conforme estabelecido na legislação.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB90|UB90|2",
+            "field": "gIBSMonoAdValorem",
+            "officialId": "UB90",
+            "status": "excluído",
+            "old": {
+              "key": "UB90|UB90|2",
+              "order": "324.90",
+              "officialId": "UB90",
+              "tag": "gIBSMonoAdValorem",
+              "description": "Grupo de informações da Tributação Monofásica Ad Valorem do IBS",
+              "kind": "G",
+              "parent": "UB90",
+              "officialParent": null,
+              "type": "G",
+              "occur": "0-1",
+              "length": "",
+              "observation": "Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao ano corrente, conforme estabelecido na legislação.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "UB91b",
+            "field": "pAliqMonoUF",
+            "officialId": "UB91b",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Alíquota ad valorem do IBS Estadual",
+                "after": "Alíquota ad valorem do IBS Estadual (em percentual)"
+              }
+            }
+          },
+          {
+            "id": "UB91d",
+            "field": "pAliqMonoMun",
+            "officialId": "UB91d",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Alíquota ad valorem do IBS Municipal",
+                "after": "Alíquota ad valorem do IBS Municipal (em percentual)"
+              }
+            }
+          },
+          {
+            "id": "UB91e",
+            "field": "vIBSMonoMun",
+            "officialId": "UB91e",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Valor do IBS monofásico do Municipal",
+                "after": "Valor do IBS monofásico Municipal"
+              }
+            }
+          },
+          {
+            "id": "UB92b",
+            "field": "pAliqMonoReten",
+            "officialId": "UB92b",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Alíquota ad valorem do IBS sujeito à retenção",
+                "after": "Alíquota ad valorem do IBS sujeito à retenção (em percentual)"
+              }
+            }
+          },
+          {
+            "id": "UB92|UB90|2",
+            "field": "gMonoReten",
+            "officialId": "UB92",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Uso em operações com combustíveis derivados de petróleo (Gasolina A) [ou *Óleo Diesel A*] para retenção do imposto sobre o biocombustível a ser misturado. Art. 178 da LC 214/2025. \n Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gMonoPadrao” da tabela de cClassTrib do IBS e da CBS.",
+                "after": "Uso em operações com combustíveis derivados de petróleo (Gasolina A) [ou *Óleo Diesel A*] para retenção do imposto sobre o biocombustível a ser misturado. Art. 178 da LC 214/2025. \n Observação: a obrigatoriedade ou vedação do preenchimento deste grupo está condicionada ao indicador “ind_gMonoReten” da tabela de cClassTrib do IBS e da CBS."
+              }
+            }
+          },
+          {
+            "id": "UB94b",
+            "field": "vIBSDiferenca",
+            "officialId": "UB94b",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Se classTrib = 620004: valor a ser recolhido \n Se classTrib = 620005: valor a ser ressarcido",
+                "after": "Se cClassTrib = 620004: valor a ser recolhido Se cClassTrib = 620005: valor a ser ressarcido"
+              }
+            }
+          },
+          {
+            "id": "UB97b",
+            "field": "adRemCBSReten",
+            "officialId": "UB97b",
+            "status": "alterado",
+            "changes": {
+              "length": {
+                "before": "13v2",
+                "after": "3v2-4"
+              }
+            }
+          },
+          {
+            "id": "UB99b",
+            "field": "vCBSDiferenca",
+            "officialId": "UB99b",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Se classTrib = 620004: valor a ser recolhido \n Se classTrib = 620005: valor a ser ressarcido",
+                "after": "Se cClassTrib = 620004: valor a ser recolhido Se cClassTrib = 620005: valor a ser ressarcido"
+              }
+            }
+          },
+          {
+            "id": "VC01",
+            "field": "DFeReferenciado",
+            "officialId": "VC01",
+            "status": "alterado",
+            "changes": {
+              "occur": {
+                "before": "0-1",
+                "after": "0-1 0-99"
+              },
+              "observation": {
+                "before": "Grupo para referenciamento de itens de outro DF-e.",
+                "after": "Grupo para referenciamento de itens de outro DF-e. \n Observação: Este grupo pode ocorrer múltiplas vezes somente quando tpNFDebito = “07-Perda em estoque”."
+              }
+            }
+          },
+          {
+            "id": "VC02",
+            "field": "chaveAcesso",
+            "officialId": "VC02",
+            "status": "alterado",
+            "changes": {
+              "type": {
+                "before": "C",
+                "after": "N"
+              }
+            }
+          },
+          {
+            "id": "VC04",
+            "field": "indRefPerda",
+            "officialId": "VC04",
+            "status": "incluído",
+            "new": {
+              "key": "VC04",
+              "order": "325l",
+              "officialId": "VC04",
+              "tag": "indRefPerda",
+              "description": "Indicador do tributo a ser estornado do DF-e referenciado",
+              "kind": "E",
+              "parent": "VC01",
+              "officialParent": null,
+              "type": "N",
+              "occur": "0-1",
+              "length": "1",
+              "observation": "Indicador do tributo a ser estornado na nota de Débito de Perda em estoque (Perecimento, Perda, Furto, Roubo): \n 1=IBS/CBS \n 2=ICMS \n 3=IBS/CBS e ICMS",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "VD01",
+            "field": "gPagAntecipado",
+            "officialId": "VD01",
+            "status": "incluído",
+            "new": {
+              "key": "VD01",
+              "order": "325p",
+              "officialId": "VD01",
+              "tag": "gPagAntecipado",
+              "description": "Grupo de notas de antecipação de pagamento",
+              "kind": "G",
+              "parent": "H01",
+              "officialParent": null,
+              "type": "-",
+              "occur": "0-1",
+              "length": "",
+              "observation": "Informado para abater as parcelas de antecipação de pagamento, conforme Art. 10. § 4º",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "VD02",
+            "field": "gRefNFe",
+            "officialId": "VD02",
+            "status": "incluído",
+            "new": {
+              "key": "VD02",
+              "order": "325q",
+              "officialId": "VD02",
+              "tag": "gRefNFe",
+              "description": "Grupo de referências de notas de antecipação de pagamento",
+              "kind": "G",
+              "parent": "VD01",
+              "officialParent": null,
+              "type": "-",
+              "occur": "1-99",
+              "length": "",
+              "observation": "",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "VD03",
+            "field": "refNFe",
+            "officialId": "VD03",
+            "status": "incluído",
+            "new": {
+              "key": "VD03",
+              "order": "325r",
+              "officialId": "VD03",
+              "tag": "refNFe",
+              "description": "Chave de acesso da NF-e de antecipação de pagamento",
+              "kind": "E",
+              "parent": "VD02",
+              "officialParent": null,
+              "type": "C",
+              "occur": "1-1",
+              "length": "44",
+              "observation": "Referência a uma NF-e (modelo 55) emitida anteriormente, referente a pagamento antecipado.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "W35",
+            "field": "vBCIBSCBS",
+            "officialId": "W35",
+            "status": "alterado",
+            "changes": {
+              "occur": {
+                "before": "1-1",
+                "after": "0-1"
+              }
+            }
+          },
+          {
+            "id": "W59j",
+            "field": "vCBSSN",
+            "officialId": "W59j",
+            "status": "alterado",
+            "changes": {
+              "description": {
+                "before": "Valor Total da CBS para os Optantes do Simples Naciona",
+                "after": "Valor Total da CBS para os Optantes do Simples Nacional"
+              }
+            }
+          },
+          {
+            "id": "l11a",
+            "field": "-x-",
+            "officialId": "l11a",
+            "status": "excluído",
+            "old": {
+              "key": "l11a",
+              "order": "110.01",
+              "officialId": "l11a",
+              "tag": "-x-",
+              "description": "Sequência XML",
+              "kind": "G",
+              "parent": "I01",
+              "officialParent": null,
+              "type": "",
+              "occur": "0-1",
+              "length": "",
+              "observation": "Observação: Futuramente essa sequência será obrigatória.",
+              "mocGroup": null,
+              "sourceSection": null,
+              "sourceLevel": null,
+              "sourceHierarchyPath": null,
+              "sourceValues": null,
+              "original": null,
+              "hierarchyIssue": null,
+              "nonXmlMarker": null,
+              "sourceRootWrapper": null,
+              "mocHistorical": null,
+              "mocHistoricalReason": null
+            }
+          },
+          {
+            "id": "moc-recovered:29.y2:BC02",
+            "field": "refNFe",
+            "officialId": "BC02",
+            "status": "alterado",
+            "changes": {
+              "observation": {
+                "before": "Referência uma NF-e (modelo 55) emitida anteriormente, referente a pagamento antecipado",
+                "after": "Referência a uma NF-e (modelo 55) emitida anteriormente, referente a pagamento antecipado"
+              }
+            }
+          },
+          {
+            "id": "reference",
+            "field": "Referência do manual",
+            "status": "alterado",
+            "changes": {
+              "reference": {
+                "before": {
+                  "technicalNote": "NT 2026.008 v.1.01",
+                  "publicationDate": "30/10/2026",
+                  "manualReference": null
+                },
+                "after": {
+                  "technicalNote": null,
+                  "publicationDate": null,
+                  "manualReference": null
+                }
+              }
+            }
+          }
+        ],
+        "hash": "bc019c684b61f51ba3a20315af1659c59738ad7478446debe9ee333e8a58cc75"
+      }
     },
     "dce": {
       "label": "DC-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/DCe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:43+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:44+00:00",
+      "lastCheckAt": "2026-12-08T22:24:46+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:47+00:00",
       "rows": 114,
       "technicalNote": "NT 2024.001 v.1.40",
       "catalogExtractedAt": "2026-12-04T19:44:16+00:00",
@@ -1461,8 +3283,8 @@
       "label": "CT-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:44+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:49+00:00",
+      "lastCheckAt": "2026-12-08T22:24:47+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:52+00:00",
       "rows": 986,
       "technicalNote": null,
       "catalogExtractedAt": "2026-12-02T18:27:31+00:00",
@@ -3766,8 +5588,8 @@
       "label": "CT-e OS",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:49+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:50+00:00",
+      "lastCheckAt": "2026-12-08T22:24:52+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:53+00:00",
       "rows": 314,
       "technicalNote": null,
       "catalogExtractedAt": "2026-12-02T18:27:32+00:00",
@@ -3832,8 +5654,8 @@
       "label": "GTVe",
       "source": "https://moc.sped.fazenda.pr.gov.br/CTe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:50+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:52+00:00",
+      "lastCheckAt": "2026-12-08T22:24:53+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:54+00:00",
       "rows": 162,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:13+00:00",
@@ -3844,8 +5666,8 @@
       "label": "NF-e ABI",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFe_ABI/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:52+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:54+00:00",
+      "lastCheckAt": "2026-12-08T22:24:54+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:56+00:00",
       "rows": 269,
       "technicalNote": "NT 2026.001 v1.00",
       "catalogExtractedAt": "2026-11-27T13:10:15+00:00",
@@ -3856,8 +5678,8 @@
       "label": "NFGAS",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFGAS/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:54+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:56+00:00",
+      "lastCheckAt": "2026-12-08T22:24:56+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:58+00:00",
       "rows": 464,
       "technicalNote": null,
       "catalogExtractedAt": "2026-12-04T19:44:23+00:00",
@@ -4020,8 +5842,8 @@
       "label": "NFAG",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFAG/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:56+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:58+00:00",
+      "lastCheckAt": "2026-12-08T22:24:58+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:01+00:00",
       "rows": 350,
       "technicalNote": null,
       "catalogExtractedAt": "2026-12-04T19:44:25+00:00",
@@ -4115,9 +5937,9 @@
     "nf3e": {
       "label": "NF3-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/NF3e/Leiaute.html",
-      "status": "atualizado",
-      "lastCheckAt": "2026-12-08T00:31:58+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:01+00:00",
+      "status": "sem-alteracoes",
+      "lastCheckAt": "2026-12-08T22:25:01+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:04+00:00",
       "rows": 507,
       "technicalNote": "NT 2026.004 v1.02",
       "catalogExtractedAt": "2026-12-08T00:32:01+00:00",
@@ -10653,14 +12475,14 @@
           "message": "NF3-e: 97 diferença(s) de documentação; NT: NT 2026.004 v1.02"
         }
       ],
-      "message": "NF3-e: 97 diferença(s) de documentação; NT: NT 2026.004 v1.02"
+      "message": "Nenhuma alteração técnica identificada"
     },
     "nfcom": {
       "label": "NFCom",
       "source": "https://moc.sped.fazenda.pr.gov.br/NFCom/Leiaute.html",
-      "status": "atualizado",
-      "lastCheckAt": "2026-12-08T00:32:01+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:03+00:00",
+      "status": "sem-alteracoes",
+      "lastCheckAt": "2026-12-08T22:25:04+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:06+00:00",
       "rows": 410,
       "technicalNote": null,
       "catalogExtractedAt": "2026-12-08T00:32:03+00:00",
@@ -10749,14 +12571,14 @@
           "message": "NFCom: 1 diferença(s) de documentação; NT: não identificada"
         }
       ],
-      "message": "NFCom: 1 diferença(s) de documentação; NT: não identificada"
+      "message": "Nenhuma alteração técnica identificada"
     },
     "bpe": {
       "label": "BP-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:32:04+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:06+00:00",
+      "lastCheckAt": "2026-12-08T22:25:06+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:08+00:00",
       "rows": 293,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:25+00:00",
@@ -10767,8 +12589,8 @@
       "label": "BP-e TM",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:32:06+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:07+00:00",
+      "lastCheckAt": "2026-12-08T22:25:08+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:09+00:00",
       "rows": 228,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:25+00:00",
@@ -10779,8 +12601,8 @@
       "label": "BP-e TA",
       "source": "https://moc.sped.fazenda.pr.gov.br/BPe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:32:07+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:07+00:00",
+      "lastCheckAt": "2026-12-08T22:25:09+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:10+00:00",
       "rows": 246,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:26+00:00",
@@ -10791,8 +12613,8 @@
       "label": "MDF-e",
       "source": "https://moc.sped.fazenda.pr.gov.br/MDFe/Leiaute.html",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:32:08+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:10+00:00",
+      "lastCheckAt": "2026-12-08T22:25:10+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:12+00:00",
       "rows": 325,
       "technicalNote": null,
       "catalogExtractedAt": "2026-11-27T13:10:27+00:00",

@@ -2,123 +2,123 @@
   "schemaVersion": 1,
   "version": "2.4.2",
   "inputs": {
-    "data/monitoramento.json": "61348f5f574dd06129515e74a0270cc0fabf72799c496823d6eb5f3d9b4b312b",
-    "data/xsd_monitoramento.json": "f0f67281a158a6f98b72c796d6332fc358f4b17c577a5606b5ef557ae9f69ea9",
+    "data/monitoramento.json": "add469be50bce230734ddaa6c8ba80b373e578edc58c590be76c06cda2aa46cd",
+    "data/xsd_monitoramento.json": "8435d81c629b19f33118a63b1e09db80029943d7d1400fc271a7fe382425dc31",
     "data/catalogo_atual.json": "9cf2590b39b8bd4e3030f3a161c31730600368130fde84f01613bc5eeb1566e6",
-    "data/auditoria_xsd_nfe.json": "6ee4fac5edd9cbd86a298cefe74208ca46bb59adca981d9a187aeee77569c4b4"
+    "data/auditoria_xsd_nfe.json": "6436a19bef91fd5495ae63462d89497860aaf1d9ad544b099f13fa6c48e97d8e"
   },
-  "mocCheckedAt": "2026-12-08T00:31:40+00:00",
-  "xsdCheckedAt": "2026-12-08T00:32:14+00:00",
+  "mocCheckedAt": "2026-12-08T22:24:43+00:00",
+  "xsdCheckedAt": "2026-12-08T22:25:17+00:00",
   "documents": {
     "nfe": {
       "label": "NF-e e NFC-e",
-      "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:40+00:00",
+      "status": "revisao-necessaria",
+      "lastCheckAt": "2026-12-08T22:24:43+00:00",
       "lastSuccessAt": "2026-12-08T00:31:43+00:00",
       "rows": 1201,
-      "error": null
+      "error": "Registros removidos ou identidades alteradas: revisão manual obrigatória antes de substituir o catálogo"
     },
     "dce": {
       "label": "DC-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:43+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:44+00:00",
+      "lastCheckAt": "2026-12-08T22:24:46+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:47+00:00",
       "rows": 114,
       "error": null
     },
     "cte": {
       "label": "CT-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:44+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:49+00:00",
+      "lastCheckAt": "2026-12-08T22:24:47+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:52+00:00",
       "rows": 986,
       "error": null
     },
     "cteos": {
       "label": "CT-e OS",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:49+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:50+00:00",
+      "lastCheckAt": "2026-12-08T22:24:52+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:53+00:00",
       "rows": 314,
       "error": null
     },
     "gtve": {
       "label": "GTVe",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:50+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:52+00:00",
+      "lastCheckAt": "2026-12-08T22:24:53+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:54+00:00",
       "rows": 162,
       "error": null
     },
     "abi": {
       "label": "NF-e ABI",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:52+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:54+00:00",
+      "lastCheckAt": "2026-12-08T22:24:54+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:56+00:00",
       "rows": 269,
       "error": null
     },
     "nfgas": {
       "label": "NFGAS",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:54+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:56+00:00",
+      "lastCheckAt": "2026-12-08T22:24:56+00:00",
+      "lastSuccessAt": "2026-12-08T22:24:58+00:00",
       "rows": 464,
       "error": null
     },
     "nfag": {
       "label": "NFAG",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:31:56+00:00",
-      "lastSuccessAt": "2026-12-08T00:31:58+00:00",
+      "lastCheckAt": "2026-12-08T22:24:58+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:01+00:00",
       "rows": 350,
       "error": null
     },
     "nf3e": {
       "label": "NF3-e",
-      "status": "atualizado",
-      "lastCheckAt": "2026-12-08T00:31:58+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:01+00:00",
+      "status": "sem-alteracoes",
+      "lastCheckAt": "2026-12-08T22:25:01+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:04+00:00",
       "rows": 507,
       "error": null
     },
     "nfcom": {
       "label": "NFCom",
-      "status": "atualizado",
-      "lastCheckAt": "2026-12-08T00:32:01+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:03+00:00",
+      "status": "sem-alteracoes",
+      "lastCheckAt": "2026-12-08T22:25:04+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:06+00:00",
       "rows": 410,
       "error": null
     },
     "bpe": {
       "label": "BP-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:32:04+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:06+00:00",
+      "lastCheckAt": "2026-12-08T22:25:06+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:08+00:00",
       "rows": 293,
       "error": null
     },
     "bpetm": {
       "label": "BP-e TM",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:32:06+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:07+00:00",
+      "lastCheckAt": "2026-12-08T22:25:08+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:09+00:00",
       "rows": 228,
       "error": null
     },
     "bpeta": {
       "label": "BP-e TA",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:32:07+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:07+00:00",
+      "lastCheckAt": "2026-12-08T22:25:09+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:10+00:00",
       "rows": 246,
       "error": null
     },
     "mdfe": {
       "label": "MDF-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-08T00:32:08+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:10+00:00",
+      "lastCheckAt": "2026-12-08T22:25:10+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:12+00:00",
       "rows": 325,
       "error": null
     }
@@ -126,135 +126,149 @@
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
-      "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
+      "status": "falha-preservado",
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
       "lastSuccessAt": "2026-12-08T00:32:14+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 29,
+      "listedThisCheck": 0,
       "directLinks": 0,
       "packagesChecked": 0,
       "storedPackages": 5,
       "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos: <urlopen error _ssl.c:994: The handshake operation timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     "dce": {
       "label": "DC-e",
-      "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
+      "status": "falha-preservado",
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
       "lastSuccessAt": "2026-12-08T00:32:14+00:00",
       "lastPackageCheckAt": null,
-      "listedThisCheck": 3,
+      "listedThisCheck": 0,
       "directLinks": 0,
       "packagesChecked": 0,
       "storedPackages": 0,
-      "errors": []
+      "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/DCE/Documentos: <urlopen error timed out>"
+      ]
     },
     "cte": {
       "label": "CT-e / CT-e OS / GTVe",
       "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
-      "lastPackageCheckAt": "2026-12-08T00:32:14+00:00",
-      "listedThisCheck": 63,
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:17+00:00",
+      "lastPackageCheckAt": "2026-12-08T22:25:17+00:00",
+      "listedThisCheck": 55,
       "directLinks": 53,
       "packagesChecked": 4,
-      "storedPackages": 36,
-      "errors": []
+      "storedPackages": 38,
+      "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos: <urlopen error timed out>"
+      ]
     },
     "abi": {
       "label": "NF-e ABI",
-      "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
+      "status": "falha-preservado",
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
       "lastSuccessAt": "2026-12-08T00:32:14+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 1,
+      "listedThisCheck": 0,
       "directLinks": 0,
       "packagesChecked": 0,
       "storedPackages": 2,
       "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     "nfgas": {
       "label": "NFGAS",
-      "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
+      "status": "falha-preservado",
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
       "lastSuccessAt": "2026-12-08T00:32:14+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 3,
+      "listedThisCheck": 0,
       "directLinks": 0,
       "packagesChecked": 0,
       "storedPackages": 7,
       "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/Nfgas/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     "nfag": {
       "label": "NFAG",
-      "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
+      "status": "falha-preservado",
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
       "lastSuccessAt": "2026-12-08T00:32:14+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 3,
+      "listedThisCheck": 0,
       "directLinks": 0,
       "packagesChecked": 0,
       "storedPackages": 9,
       "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/Nfag/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     "nf3e": {
       "label": "NF3-e",
-      "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
+      "status": "falha-preservado",
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
       "lastSuccessAt": "2026-12-08T00:32:14+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 7,
+      "listedThisCheck": 0,
       "directLinks": 0,
       "packagesChecked": 0,
       "storedPackages": 5,
       "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     "nfcom": {
       "label": "NFCom",
-      "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
+      "status": "falha-preservado",
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
       "lastSuccessAt": "2026-12-08T00:32:14+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
-      "listedThisCheck": 8,
+      "listedThisCheck": 0,
       "directLinks": 0,
       "packagesChecked": 0,
       "storedPackages": 6,
       "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     "bpe": {
       "label": "BP-e / TM / TA",
       "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
-      "lastPackageCheckAt": "2026-12-08T00:32:14+00:00",
-      "listedThisCheck": 22,
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:17+00:00",
+      "lastPackageCheckAt": "2026-12-08T22:25:17+00:00",
+      "listedThisCheck": 12,
       "directLinks": 10,
       "packagesChecked": 4,
       "storedPackages": 10,
-      "errors": []
+      "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos: <urlopen error timed out>"
+      ]
     },
     "mdfe": {
       "label": "MDF-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-08T00:32:14+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
-      "lastPackageCheckAt": "2026-12-08T00:32:14+00:00",
-      "listedThisCheck": 7,
+      "lastCheckAt": "2026-12-08T22:25:17+00:00",
+      "lastSuccessAt": "2026-12-08T22:25:17+00:00",
+      "lastPackageCheckAt": "2026-12-08T22:25:17+00:00",
+      "listedThisCheck": 1,
       "directLinks": 1,
       "packagesChecked": 1,
       "storedPackages": 1,
-      "errors": []
+      "errors": [
+        "https://dfe-portal.svrs.rs.gov.br/Mdfe/Documentos: <urlopen error timed out>"
+      ]
     }
   },
   "audit": {
@@ -264,7 +278,7 @@
     "catalogSourceHash": "ceea748b064b04a01e3208f0d423fe4ff1f3fc21580ef1e6b5b0db6a476c74ec",
     "packageSha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
     "expectedPackageSha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
-    "monitorCheckedAt": "2026-12-08T00:32:14+00:00",
+    "monitorCheckedAt": "2026-12-08T22:25:17+00:00",
     "provenance": "monitor oficial"
   }
 }

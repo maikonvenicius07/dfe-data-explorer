@@ -41,12 +41,13 @@
   "targetRelease": "010h v.1.03 / NT 2026.008 v.1.01",
   "status": "comparacao-executada",
   "monitor": {
-    "lastCheckAt": "2026-12-08T00:32:14+00:00",
-    "status": "parcial",
+    "lastCheckAt": "2026-12-08T22:25:17+00:00",
+    "status": "falha-preservado",
     "publications": 183,
     "directLinks": 0,
     "storedPackages": 5,
     "errors": [
+      "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos: <urlopen error _ssl.c:994: The handshake operation timed out>",
       "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     ]
   },
