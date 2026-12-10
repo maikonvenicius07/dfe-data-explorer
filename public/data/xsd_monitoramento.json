@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T22:25:17+00:00",
+  "checkedAt": "2026-12-10T01:31:25+00:00",
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
       "documents": [
         "nfe"
       ],
-      "status": "falha-preservado",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
+      "status": "parcial",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Pacote de schemas - NT 2022.002 v1.30",
@@ -2602,10 +2602,9 @@
         }
       ],
       "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos: <urlopen error _ssl.c:994: The handshake operation timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 0,
+      "listedThisCheck": 29,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -2615,9 +2614,9 @@
       "documents": [
         "dce"
       ],
-      "status": "falha-preservado",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
+      "status": "parcial",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Schemas BT 2024.001 - SVD",
@@ -2640,10 +2639,8 @@
       ],
       "packages": {},
       "events": [],
-      "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/DCE/Documentos: <urlopen error timed out>"
-      ],
-      "listedThisCheck": 0,
+      "errors": [],
+      "listedThisCheck": 3,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": null
@@ -2656,8 +2653,8 @@
         "gtve"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T22:25:17+00:00",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -3122,7 +3119,7 @@
             "PL_CTe_400_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8741,
-          "lastCheckAt": "2026-12-08T22:25:17+00:00"
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
         },
         "07fede8e7046e7f347701d30": {
           "title": "Schemas XML CT-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -3181,7 +3178,7 @@
             "PL_CTe_400_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8632,
-          "lastCheckAt": "2026-12-08T22:25:17+00:00"
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
         },
         "0a60f119560a1d82f7d05ac9": {
           "title": "Schemas XML CT-e - NT 2026.004 - v.1.00 (Republicado em 16/10/2026)",
@@ -5193,6 +5190,105 @@
           ],
           "declarations": 5343,
           "lastCheckAt": "2026-12-08T22:25:17+00:00"
+        },
+        "3f6ab4cb593ce7083e0eb7dd": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 3.00 (ZIP) (Atualizado em 31/10/2016)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=DKnXmlBn7V4=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "6f5a72ce45fe31c8cc76cdce",
+          "hash": "1fe39af34b9ca26f44d7ed1a77de8b50791a403686d50d40c0b04f561e1c8e5e",
+          "fileCount": 40,
+          "fileNames": [
+            "PL_CTe_300/consReciCTeTiposBasico_v3.00.xsd",
+            "PL_CTe_300/consReciCTe_v3.00.xsd",
+            "PL_CTe_300/consSitCTeTiposBasico_v3.00.xsd",
+            "PL_CTe_300/consSitCTe_v3.00.xsd",
+            "PL_CTe_300/consStatServCTe_v3.00.xsd",
+            "PL_CTe_300/consStatServTiposBasico_v3.00.xsd",
+            "PL_CTe_300/cteModalAereo_v3.00.xsd",
+            "PL_CTe_300/cteModalAquaviario_v3.00.xsd",
+            "PL_CTe_300/cteModalDutoviario_v3.00.xsd",
+            "PL_CTe_300/cteModalFerroviario_v3.00.xsd",
+            "PL_CTe_300/cteModalRodoviarioOS_v3.00.xsd",
+            "PL_CTe_300/cteModalRodoviario_v3.00.xsd",
+            "PL_CTe_300/cteMultiModal_v3.00.xsd",
+            "PL_CTe_300/cteOS_v3.00.xsd",
+            "PL_CTe_300/cteTiposBasico_v3.00.xsd",
+            "PL_CTe_300/cte_v3.00.xsd",
+            "PL_CTe_300/enviCTe_v3.00.xsd",
+            "PL_CTe_300/evCCeCTe_v3.00.xsd",
+            "PL_CTe_300/evCancCTe_v3.00.xsd",
+            "PL_CTe_300/evEPECCTe_v3.00.xsd",
+            "PL_CTe_300/evGTV_v3.00.xsd",
+            "PL_CTe_300/evPrestDesacordo_v3.00.xsd",
+            "PL_CTe_300/evRegMultimodal_v3.00.xsd",
+            "PL_CTe_300/eventoCTeTiposBasico_v3.00.xsd",
+            "PL_CTe_300/eventoCTe_v3.00.xsd",
+            "PL_CTe_300/inutCTeTiposBasico_v3.00.xsd",
+            "PL_CTe_300/inutCTe_v3.00.xsd",
+            "PL_CTe_300/procCTeOS_v3.00.xsd",
+            "PL_CTe_300/procCTe_v3.00.xsd",
+            "PL_CTe_300/procEventoCTe_v3.00.xsd",
+            "PL_CTe_300/procInutCTe_v3.00.xsd",
+            "PL_CTe_300/retCTeOS_v3.00.xsd",
+            "PL_CTe_300/retConsReciCTe_v3.00.xsd",
+            "PL_CTe_300/retConsSitCTe_v3.00.xsd",
+            "PL_CTe_300/retConsStatServCTe_v3.00.xsd",
+            "PL_CTe_300/retEnviCTe_v3.00.xsd",
+            "PL_CTe_300/retEventoCTe_v3.00.xsd",
+            "PL_CTe_300/retInutCTe_v3.00.xsd",
+            "PL_CTe_300/tiposGeralCTe_v3.00.xsd",
+            "PL_CTe_300/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 5343,
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
+        },
+        "f997a7149e6a296226da6719": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 2.00a (ZIP) (NT 2015.004) (Atualizado em 30/11/2015)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=w0jjyqUUXdg=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "bdbe5dbf80f7216ea17591c5",
+          "hash": "8b67aa2354724790668044065bf75ea9c457e7a5eb97a7c79660218619d4b08c",
+          "fileCount": 35,
+          "fileNames": [
+            "PL_CTe_200a_NT2015.004/cancCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/consReciCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/consReciCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/consSitCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/consSitCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/consStatServCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/consStatServTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/cteModalAereo_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/cteModalAquaviario_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/cteModalDutoviario_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/cteModalFerroviario_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/cteModalRodoviario_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/cteMultiModal_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/cteTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/cte_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/enviCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/evCCeCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/evCancCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/evEPECCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/evRegMultimodal_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/eventoCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/eventoCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/inutCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/inutCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/procCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/procEventoCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/procInutCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/retConsReciCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/retConsSitCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/retConsStatServCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/retEnviCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/retEventoCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/retInutCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/tiposGeralCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2015.004/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 4454,
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
         }
       },
       "events": [
@@ -5371,24 +5467,117 @@
               }
             }
           ]
+        },
+        {
+          "id": "6c06f3f5a945ae61b689733e",
+          "date": "2026-12-10T01:31:25+00:00",
+          "kind": "comparacao-candidata",
+          "title": "Schemas XML CT-e - Pacote de Liberação 3.00 (ZIP) (Atualizado em 31/10/2016)",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=DKnXmlBn7V4=",
+          "beforeHash": "790cbf16b4c8d055f770260bf0775583d9c9eeb5290b298c1bad16ac1cb4f875",
+          "afterHash": "1fe39af34b9ca26f44d7ed1a77de8b50791a403686d50d40c0b04f561e1c8e5e",
+          "changeCount": 4,
+          "changes": [
+            {
+              "file": "PL_CTe_300/inutCTeTiposBasico_v3.00.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TInutCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infInut]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[mod]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {
+                  "name": "mod",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TModCT_Carga_OS"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TInutCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infInut]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[mod]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "mod",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TModCT"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TInutCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infInut]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[mod]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ]
+              }
+            },
+            {
+              "file": "PL_CTe_300/inutCTeTiposBasico_v3.00.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TInutCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infInut]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[mod]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Modelo da CT-e (57 ou 67)"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "Modelo da CT-e (57)"
+              }
+            },
+            {
+              "file": "PL_CTe_300/inutCTeTiposBasico_v3.00.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TRetInutCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infInut]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[mod]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {
+                  "minOccurs": "0",
+                  "name": "mod",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TModCT_Carga_OS"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TRetInutCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infInut]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[mod]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "mod",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TModCT",
+                  "minOccurs": "0"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TRetInutCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infInut]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[mod]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ]
+              }
+            },
+            {
+              "file": "PL_CTe_300/inutCTeTiposBasico_v3.00.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TRetInutCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infInut]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[mod]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Modelo da CT-e (57 ou 67)"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "Modelo da CT-e (57)"
+              }
+            }
+          ]
         }
       ],
-      "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos: <urlopen error timed out>"
-      ],
-      "listedThisCheck": 55,
+      "errors": [],
+      "listedThisCheck": 63,
       "directLinks": 53,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-12-08T22:25:17+00:00"
+      "lastPackageCheckAt": "2026-12-10T01:31:25+00:00"
     },
     "abi": {
       "label": "NF-e ABI",
       "documents": [
         "abi"
       ],
-      "status": "falha-preservado",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
+      "status": "parcial",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
@@ -5407,6 +5596,12 @@
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=p9XiwqPUDKo=",
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D",
           "id": "3924b019b4da26affe3497aa"
+        },
+        {
+          "title": "Pacote de Schemas NFeABI 1.00 [versão 1.07]",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
+          "id": "e0675beac222d84601d807f7"
         }
       ],
       "packages": {
@@ -5494,13 +5689,21 @@
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D",
           "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=p9XiwqPUDKo=",
           "changes": []
+        },
+        {
+          "id": "de4f66b6956763c1d7a5541a",
+          "date": "2026-12-10T01:31:25+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Pacote de Schemas NFeABI 1.00 [versão 1.07]",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
       "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 0,
+      "listedThisCheck": 1,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -5510,9 +5713,9 @@
       "documents": [
         "nfgas"
       ],
-      "status": "falha-preservado",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
+      "status": "parcial",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.002 RTC",
@@ -5891,10 +6094,9 @@
         }
       ],
       "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/Nfgas/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 0,
+      "listedThisCheck": 3,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -5904,9 +6106,9 @@
       "documents": [
         "nfag"
       ],
-      "status": "falha-preservado",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
+      "status": "parcial",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Schema NT 2026.002 RTC",
@@ -6512,10 +6714,9 @@
         }
       ],
       "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/Nfag/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 0,
+      "listedThisCheck": 3,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -6525,9 +6726,9 @@
       "documents": [
         "nf3e"
       ],
-      "status": "falha-preservado",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
+      "status": "parcial",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.004 RTC v1.01",
@@ -6840,10 +7041,9 @@
         }
       ],
       "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 0,
+      "listedThisCheck": 7,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -6853,9 +7053,9 @@
       "documents": [
         "nfcom"
       ],
-      "status": "falha-preservado",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T00:32:14+00:00",
+      "status": "parcial",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -7208,10 +7408,9 @@
         }
       ],
       "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos: <urlopen error timed out>",
         "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 0,
+      "listedThisCheck": 8,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -7224,8 +7423,8 @@
         "bpeta"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T22:25:17+00:00",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -7423,7 +7622,7 @@
             "PL_BPe_100b_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4685,
-          "lastCheckAt": "2026-12-08T22:25:17+00:00"
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
         },
         "483e6542abd0435299401a55": {
           "title": "Schemas XML BP-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -7461,7 +7660,7 @@
             "PL_BPe_100b_NT2026.004 RTC 1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4576,
-          "lastCheckAt": "2026-12-08T22:25:17+00:00"
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
         },
         "598ba87085d6c84190315481": {
           "title": "Schemas XML BP-e - NT 2026.004 - v.1.00 (Publicado em 05/10/2026)",
@@ -7718,7 +7917,7 @@
             "PL_BPe_100b_NT2025.001 RTC_1.10/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4154,
-          "lastCheckAt": "2026-12-05T19:16:02+00:00"
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
         },
         "930de8602f925102f1338ba5": {
           "title": "Schemas XML BP-e - Pacote de Liberação 1.00b (ZIP) (ref. NT 2025.001 v.1.09 e NT 2025.002 v.1.00) (Publicado em 16/09/2025)",
@@ -7754,7 +7953,7 @@
             "PL_BPe_100b_NT2025.001 RTC_1.09/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4055,
-          "lastCheckAt": "2026-12-05T19:16:02+00:00"
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
         }
       },
       "events": [
@@ -7795,13 +7994,11 @@
           "changes": []
         }
       ],
-      "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos: <urlopen error timed out>"
-      ],
-      "listedThisCheck": 12,
+      "errors": [],
+      "listedThisCheck": 22,
       "directLinks": 10,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-12-08T22:25:17+00:00"
+      "lastPackageCheckAt": "2026-12-10T01:31:25+00:00"
     },
     "mdfe": {
       "label": "MDF-e",
@@ -7809,8 +8006,8 @@
         "mdfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-08T22:25:17+00:00",
-      "lastSuccessAt": "2026-12-08T22:25:17+00:00",
+      "lastCheckAt": "2026-12-10T01:31:25+00:00",
+      "lastSuccessAt": "2026-12-10T01:31:25+00:00",
       "publications": [
         {
           "title": "Schemas NT 2025.001 v 1.04",
@@ -7907,17 +8104,15 @@
             "PL_MDFe_300b_NT012025_1.03/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4161,
-          "lastCheckAt": "2026-12-08T22:25:17+00:00"
+          "lastCheckAt": "2026-12-10T01:31:25+00:00"
         }
       },
       "events": [],
-      "errors": [
-        "https://dfe-portal.svrs.rs.gov.br/Mdfe/Documentos: <urlopen error timed out>"
-      ],
-      "listedThisCheck": 1,
+      "errors": [],
+      "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
-      "lastPackageCheckAt": "2026-12-08T22:25:17+00:00"
+      "lastPackageCheckAt": "2026-12-10T01:31:25+00:00"
     }
   }
 }
