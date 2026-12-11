@@ -41,7 +41,7 @@
   "targetRelease": "010h v.1.03 / NT 2026.008 v.1.01",
   "status": "comparacao-executada",
   "monitor": {
-    "lastCheckAt": "2026-12-10T01:31:25+00:00",
+    "lastCheckAt": "2026-12-11T04:25:34+00:00",
     "status": "parcial",
     "publications": 183,
     "directLinks": 0,
