@@ -1,5 +1,5 @@
 {
-  "lastCheckAt": "2026-12-11T04:25:11+00:00",
+  "lastCheckAt": "2026-12-12T04:12:21+00:00",
   "lastObservedHash": "80b0f86e153d5b452dd86b7e450d7e965d8e473928426f5c1a665246b312423f",
   "status": "revisao-necessaria",
   "lastSuccessAt": "2026-12-08T00:31:43+00:00",
@@ -7,5 +7,5 @@
   "currentHash": "ceea748b064b04a01e3208f0d423fe4ff1f3fc21580ef1e6b5b0db6a476c74ec",
   "version": "2026-12-01T14-31-03+00-00-479bba2b3447",
   "count": 1201,
-  "lastErrorAt": "2026-12-11T04:25:11+00:00"
+  "lastErrorAt": "2026-12-12T04:12:21+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T04:25:34+00:00",
+  "checkedAt": "2026-12-12T04:12:47+00:00",
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
@@ -8,8 +8,8 @@
         "nfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Pacote de schemas - NT 2022.002 v1.30",
@@ -2615,8 +2615,8 @@
         "dce"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Schemas BT 2024.001 - SVD",
@@ -2653,8 +2653,8 @@
         "gtve"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -3119,7 +3119,7 @@
             "PL_CTe_400_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8741,
-          "lastCheckAt": "2026-12-11T04:25:34+00:00"
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
         },
         "07fede8e7046e7f347701d30": {
           "title": "Schemas XML CT-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -3178,7 +3178,7 @@
             "PL_CTe_400_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8632,
-          "lastCheckAt": "2026-12-11T04:25:34+00:00"
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
         },
         "0a60f119560a1d82f7d05ac9": {
           "title": "Schemas XML CT-e - NT 2026.004 - v.1.00 (Republicado em 16/10/2026)",
@@ -5383,6 +5383,100 @@
           ],
           "declarations": 4419,
           "lastCheckAt": "2026-12-11T04:25:34+00:00"
+        },
+        "48978c9b960ff5ba7fe2ce19": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 2.00a (ZIP) (NT 2014.001)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=KT22JVvL8k4=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "19a150ec60b27c1bc0a1e8f1",
+          "hash": "8597c1b5f01bf15d426287b1096d649862626231ee636045291492dac9c5e491",
+          "fileCount": 35,
+          "fileNames": [
+            "PL_CTe_200a_NT2014.001/cancCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/consReciCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/consReciCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/consSitCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/consSitCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/consStatServCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/consStatServTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/cteModalAereo_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/cteModalAquaviario_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/cteModalDutoviario_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/cteModalFerroviario_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/cteModalRodoviario_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/cteMultiModal_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/cteTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/cte_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/enviCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/evCCeCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/evCancCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/evEPECCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/evRegMultimodal_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/eventoCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/eventoCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/inutCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/inutCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/procCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/procEventoCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/procInutCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/retConsReciCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/retConsSitCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/retConsStatServCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/retEnviCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/retEventoCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/retInutCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/tiposGeralCTe_v2.00.xsd",
+            "PL_CTe_200a_NT2014.001/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 4418,
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
+        },
+        "560ad7ca620190d9102cc205": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 2.00 (ZIP) (NT 2013.013) (Atualizado)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=WpAXRPy0xSk=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "4b2f1f597efddac11d5c5998",
+          "hash": "69959b9a489cb5655cfde13cd011136b9a02d0c6c38d39c15b5b08a4933cade3",
+          "fileCount": 35,
+          "fileNames": [
+            "PL_CTe_200/cancCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200/consReciCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200/consReciCTe_v2.00.xsd",
+            "PL_CTe_200/consSitCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200/consSitCTe_v2.00.xsd",
+            "PL_CTe_200/consStatServCTe_v2.00.xsd",
+            "PL_CTe_200/consStatServTiposBasico_v2.00.xsd",
+            "PL_CTe_200/cteModalAereo_v2.00.xsd",
+            "PL_CTe_200/cteModalAquaviario_v2.00.xsd",
+            "PL_CTe_200/cteModalDutoviario_v2.00.xsd",
+            "PL_CTe_200/cteModalFerroviario_v2.00.xsd",
+            "PL_CTe_200/cteModalRodoviario_v2.00.xsd",
+            "PL_CTe_200/cteMultiModal_v2.00.xsd",
+            "PL_CTe_200/cteTiposBasico_v2.00.xsd",
+            "PL_CTe_200/cte_v2.00.xsd",
+            "PL_CTe_200/enviCTe_v2.00.xsd",
+            "PL_CTe_200/evCCeCTe_v2.00.xsd",
+            "PL_CTe_200/evCancCTe_v2.00.xsd",
+            "PL_CTe_200/evEPECCTe_v2.00.xsd",
+            "PL_CTe_200/evRegMultimodal_v2.00.xsd",
+            "PL_CTe_200/eventoCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200/eventoCTe_v2.00.xsd",
+            "PL_CTe_200/inutCTeTiposBasico_v2.00.xsd",
+            "PL_CTe_200/inutCTe_v2.00.xsd",
+            "PL_CTe_200/procCTe_v2.00.xsd",
+            "PL_CTe_200/procEventoCTe_v2.00.xsd",
+            "PL_CTe_200/procInutCTe_v2.00.xsd",
+            "PL_CTe_200/retConsReciCTe_v2.00.xsd",
+            "PL_CTe_200/retConsSitCTe_v2.00.xsd",
+            "PL_CTe_200/retConsStatServCTe_v2.00.xsd",
+            "PL_CTe_200/retEnviCTe_v2.00.xsd",
+            "PL_CTe_200/retEventoCTe_v2.00.xsd",
+            "PL_CTe_200/retInutCTe_v2.00.xsd",
+            "PL_CTe_200/tiposGeralCTe_v2.00.xsd",
+            "PL_CTe_200/xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 4360,
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
         }
       },
       "events": [
@@ -5662,7 +5756,7 @@
       "listedThisCheck": 63,
       "directLinks": 53,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-12-11T04:25:34+00:00"
+      "lastPackageCheckAt": "2026-12-12T04:12:47+00:00"
     },
     "abi": {
       "label": "NF-e ABI",
@@ -5670,8 +5764,8 @@
         "abi"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
@@ -5808,8 +5902,8 @@
         "nfgas"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.002 RTC",
@@ -6201,8 +6295,8 @@
         "nfag"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Schema NT 2026.002 RTC",
@@ -6821,8 +6915,8 @@
         "nf3e"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.004 RTC v1.01",
@@ -7148,8 +7242,8 @@
         "nfcom"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -7517,8 +7611,8 @@
         "bpeta"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -7716,7 +7810,7 @@
             "PL_BPe_100b_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4685,
-          "lastCheckAt": "2026-12-11T04:25:34+00:00"
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
         },
         "483e6542abd0435299401a55": {
           "title": "Schemas XML BP-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -7754,7 +7848,7 @@
             "PL_BPe_100b_NT2026.004 RTC 1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4576,
-          "lastCheckAt": "2026-12-11T04:25:34+00:00"
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
         },
         "598ba87085d6c84190315481": {
           "title": "Schemas XML BP-e - NT 2026.004 - v.1.00 (Publicado em 05/10/2026)",
@@ -7867,7 +7961,7 @@
             "PL_BPe_100b_NT2025.001 RTC_1.14/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4230,
-          "lastCheckAt": "2026-12-08T00:32:14+00:00"
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
         },
         "c6de336942ae9197512afc01": {
           "title": "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.13a) (Publicado em 05/02/2026)",
@@ -7903,7 +7997,7 @@
             "PL_BPe_100b_NT2025.001 RTC_1.13a/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4157,
-          "lastCheckAt": "2026-12-08T00:32:14+00:00"
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
         },
         "8ef7f815b4206b11906fee47": {
           "title": "Schemas XML BP-e - Pacote de Liberação 1.00b (ZIP) (ref. NT 2025.001 v.1.13 e NT 2025.002 v.1.05 (Publicado em 26/01/2026)",
@@ -8092,7 +8186,7 @@
       "listedThisCheck": 22,
       "directLinks": 10,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-12-11T04:25:34+00:00"
+      "lastPackageCheckAt": "2026-12-12T04:12:47+00:00"
     },
     "mdfe": {
       "label": "MDF-e",
@@ -8100,8 +8194,8 @@
         "mdfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-11T04:25:34+00:00",
-      "lastSuccessAt": "2026-12-11T04:25:34+00:00",
+      "lastCheckAt": "2026-12-12T04:12:47+00:00",
+      "lastSuccessAt": "2026-12-12T04:12:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2025.001 v 1.04",
@@ -8198,7 +8292,7 @@
             "PL_MDFe_300b_NT012025_1.03/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4161,
-          "lastCheckAt": "2026-12-11T04:25:34+00:00"
+          "lastCheckAt": "2026-12-12T04:12:47+00:00"
         }
       },
       "events": [],
@@ -8206,7 +8300,7 @@
       "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
-      "lastPackageCheckAt": "2026-12-11T04:25:34+00:00"
+      "lastPackageCheckAt": "2026-12-12T04:12:47+00:00"
     }
   }
 }
