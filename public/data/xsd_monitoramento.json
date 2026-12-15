@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-14T02:30:12+00:00",
+  "checkedAt": "2026-12-15T08:41:02+00:00",
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
@@ -8,8 +8,8 @@
         "nfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Pacote de schemas - NT 2022.002 v1.30",
@@ -2615,8 +2615,8 @@
         "dce"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Schemas BT 2024.001 - SVD",
@@ -2653,8 +2653,8 @@
         "gtve"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -3119,7 +3119,7 @@
             "PL_CTe_400_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8741,
-          "lastCheckAt": "2026-12-14T02:30:12+00:00"
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
         },
         "07fede8e7046e7f347701d30": {
           "title": "Schemas XML CT-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -3178,7 +3178,7 @@
             "PL_CTe_400_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8632,
-          "lastCheckAt": "2026-12-14T02:30:12+00:00"
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
         },
         "0a60f119560a1d82f7d05ac9": {
           "title": "Schemas XML CT-e - NT 2026.004 - v.1.00 (Republicado em 16/10/2026)",
@@ -5652,6 +5652,83 @@
           ],
           "declarations": 3929,
           "lastCheckAt": "2026-12-14T02:30:12+00:00"
+        },
+        "e688fccf3159779737d90eb0": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 1.04 (ZIP)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=51xH84QL1wE=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "b858aede07a000c05deb1111",
+          "hash": "8bf76d05ae885fc778a92fcca2ab5624383604030877bf98d572136eb9391720",
+          "fileCount": 29,
+          "fileNames": [
+            "cancCteTiposBasico_v1.04.xsd",
+            "cancCte_v1.04.xsd",
+            "consReciCteTiposBasico_v1.04.xsd",
+            "consReciCte_v1.04.xsd",
+            "consSitCteTiposBasico_v1.04.xsd",
+            "consSitCte_v1.04.xsd",
+            "consStatServCte_v1.04.xsd",
+            "consStatServTiposBasico_v1.04.xsd",
+            "cteModalAereo_v1.04.xsd",
+            "cteModalAquaviario_v1.04.xsd",
+            "cteModalDutoviario_v1.04.xsd",
+            "cteModalFerroviario_v1.04.xsd",
+            "cteModalRodoviario_v1.04.xsd",
+            "cteTiposBasico_v1.04.xsd",
+            "cte_v1.04.xsd",
+            "enviCte_v1.04.xsd",
+            "inutCteTiposBasico_v1.04.xsd",
+            "inutCte_v1.04.xsd",
+            "procCTe_v1.04.xsd",
+            "procCancCTe_v1.04.xsd",
+            "procInutCTe_v1.04.xsd",
+            "retCancCte_v1.04.xsd",
+            "retConsReciCte_v1.04.xsd",
+            "retConsSitCte_v1.04.xsd",
+            "retConsStatServCte_v1.04.xsd",
+            "retEnviCte_v1.04.xsd",
+            "retInutCte_v1.04.xsd",
+            "tiposGeralCTe_v1.04.xsd",
+            "xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 3929,
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
+        },
+        "0e5d1ae54df3d0be8428af74": {
+          "title": "Schemas XML CT-e - Pacote de Liberação 1.03A (ZIP)",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=omH4QUwWFjI=",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "id": "dc174266cf796f6795e4e0bc",
+          "hash": "2875306a8935193e672a25e6550fb3d55e4ae402e3c42e3cf9eca50a41cdc258",
+          "fileCount": 24,
+          "fileNames": [
+            "cancCteTiposBasico_v1.03.xsd",
+            "cancCte_v1.03.xsd",
+            "consReciCteTiposBasico_v1.03.xsd",
+            "consReciCte_v1.03.xsd",
+            "consSitCteTiposBasico_v1.03.xsd",
+            "consSitCte_v1.03.xsd",
+            "consStatServCte_v1.03.xsd",
+            "consStatServTiposBasico_v1.03.xsd",
+            "cteTiposBasico_v1.03.xsd",
+            "cte_v1.03.xsd",
+            "enviCte_v1.03.xsd",
+            "inutCteTiposBasico_v1.03.xsd",
+            "inutCte_v1.03.xsd",
+            "procCTe_v1.03.xsd",
+            "procCancCTe_v1.03.xsd",
+            "procInutCTe_v1.03.xsd",
+            "retCancCte_v1.03.xsd",
+            "retConsReciCte_v1.03.xsd",
+            "retConsSitCte_v1.03.xsd",
+            "retConsStatServCte_v1.03.xsd",
+            "retEnviCte_v1.03.xsd",
+            "retInutCte_v1.03.xsd",
+            "tiposGeralCTe_v1.03.xsd",
+            "xmldsig-core-schema_v1.01.xsd"
+          ],
+          "declarations": 3725,
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
         }
       },
       "events": [
@@ -5925,13 +6002,1415 @@
               }
             }
           ]
+        },
+        {
+          "id": "be7c397f3901c808f010e70a",
+          "date": "2026-12-15T08:41:02+00:00",
+          "kind": "comparacao-candidata",
+          "title": "Schemas XML CT-e - Pacote de Liberação 1.04 (ZIP)",
+          "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
+          "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=51xH84QL1wE=",
+          "beforeHash": "debb247699b9b52fc96a751dcaec4ea33668ba3e5eae06aab18a85fee34a3ad7",
+          "afterHash": "8bf76d05ae885fc778a92fcca2ab5624383604030877bf98d572136eb9391720",
+          "changeCount": 96,
+          "changes": [
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nMinu]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nOCA]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[dPrev]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xLAgEmi]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[tarifa]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[natCarga]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nMinu]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nOCA]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[dPrev]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xLAgEmi]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[tarifa]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[natCarga]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "minOccurs": "0",
+                  "name": "IdT"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Identificação Interna do Tomador"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Preencher com o código identificador entre o cliente tomador e a empresa aérea. Exemplo: CNPJ, conta corrente, etc."
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}simpleType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "base": "{http://www.portalfiscal.inf.br/cte}TString"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}restriction"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "value": "14"
+                },
+                "kind": "{http://www.w3.org/2001/XMLSchema}maxLength"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[IdT]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "value": "1"
+                },
+                "kind": "{http://www.w3.org/2001/XMLSchema}minLength"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "cIATA",
+                  "minOccurs": "0"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "Código do agente de carga IATA"
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "Preencher com o número CASS."
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}simpleType",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}restriction",
+                "attributes": {
+                  "base": "{http://www.portalfiscal.inf.br/cte}TString"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}maxLength",
+                "attributes": {
+                  "value": "14"
+                }
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[cIATA]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}minLength",
+                "attributes": {
+                  "value": "1"
+                }
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[natCarga]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xDime]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {
+                  "minOccurs": "0",
+                  "name": "xDime"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[natCarga]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xDime]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[natCarga]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xDime]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "xDime"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[natCarga]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xDime]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[natCarga]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xDime]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[natCarga]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xDime]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2",
+              "status": "alterado",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Formato:1234X1234X1234 (cm) Esse campo deve sempre que possível ser preenchido. Entretanto, quando for impossível o preenchimento das dimensões, fica obrigatório o preechimento da cubagem em metro cúbico da #tag 281 do leiaute do CT-e da estrutura genérica."
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "Formato:1234X1234X1234 (cm)"
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xLAgEmi]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xLAgEmi]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xLAgEmi]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xLAgEmi]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xLAgEmi]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Identificação do Emissor"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "Nome da filial da empresa de transporte aéreo emissora do CT-e."
+              }
+            },
+            {
+              "file": "cteModalAereo_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aereo]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xLAgEmi]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Preencher com o nome da filial, da franquia ou da representante legal emissora do CT-e da empresa de transporte aéreo."
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[vPrest]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[vAFRMM]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nBooking]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nCtrl]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xNavio]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[balsa]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nViag]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[direc]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[prtEmb]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[prtTrans]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[prtDest]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[tpNav]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[irin]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[vPrest]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[vAFRMM]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nBooking]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nCtrl]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[xNavio]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[balsa]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nViag]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[direc]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[prtEmb]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[prtTrans]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[prtDest]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[tpNav]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[irin]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "maxOccurs": "unbounded",
+                  "minOccurs": "0",
+                  "name": "detCont"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Grupo de informações de detalhamento dos conteiners"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}complexType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nCont]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "minOccurs": "0",
+                  "name": "infDoc"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Informações dos documentos dos conteiners"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}complexType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}choice"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "maxOccurs": "unbounded",
+                  "name": "infNF"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Informações das NF"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}complexType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "name": "nDoc"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Número"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}simpleType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "base": "{http://www.portalfiscal.inf.br/cte}TString"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}restriction"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "value": "20"
+                },
+                "kind": "{http://www.w3.org/2001/XMLSchema}maxLength"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nDoc]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "value": "1"
+                },
+                "kind": "{http://www.w3.org/2001/XMLSchema}minLength"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "name": "serie"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Série"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}simpleType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "base": "{http://www.portalfiscal.inf.br/cte}TString"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}restriction"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "value": "3"
+                },
+                "kind": "{http://www.w3.org/2001/XMLSchema}maxLength"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[serie]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "value": "1"
+                },
+                "kind": "{http://www.w3.org/2001/XMLSchema}minLength"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "minOccurs": "0",
+                  "name": "unidRat",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TDec_0302"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Unidade de medida rateada (Peso,Volume)"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "maxOccurs": "unbounded",
+                  "name": "infNFe"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Informações das NFe"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}complexType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chave]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chave]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "name": "chave",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TChNFe"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chave]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chave]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chave]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[chave]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Chave de acesso da NF-e"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "minOccurs": "0",
+                  "name": "unidRat",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TDec_0302"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infDoc]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[unidRat]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Unidade de medida rateada (Peso,Volume)"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "maxOccurs": "3",
+                  "minOccurs": "0",
+                  "name": "lacre"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Grupo de informações dos lacres dos cointainers da qtde da carga"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}complexType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "name": "nLacre"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Lacre"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}simpleType"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "base": "{http://www.portalfiscal.inf.br/cte}TString"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}restriction"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "value": "20"
+                },
+                "kind": "{http://www.w3.org/2001/XMLSchema}maxLength"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "value": "1"
+                },
+                "kind": "{http://www.w3.org/2001/XMLSchema}minLength"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nCont]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {
+                  "name": "nCont",
+                  "type": "{http://www.portalfiscal.inf.br/cte}TContainer"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nCont]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nCont]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nCont]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detCont]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nCont]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "excluído",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Identificação do Container"
+              },
+              "after": null
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "lacre",
+                  "minOccurs": "0",
+                  "maxOccurs": "3"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "grupo de informações dos lacres dos cointainers da qtde da carga"
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}complexType",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}sequence",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "nLacre"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}annotation",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "Lacre"
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}simpleType",
+                "attributes": {},
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}restriction",
+                "attributes": {
+                  "base": "{http://www.portalfiscal.inf.br/cte}TString"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}maxLength[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}maxLength",
+                "attributes": {
+                  "value": "20"
+                }
+              }
+            },
+            {
+              "file": "cteModalAquaviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[aquav]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[lacre]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[nLacre]#1/{http://www.w3.org/2001/XMLSchema}simpleType[]#1/{http://www.w3.org/2001/XMLSchema}restriction[]#1/{http://www.w3.org/2001/XMLSchema}minLength[]#1",
+              "status": "incluído",
+              "before": null,
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}minLength",
+                "attributes": {
+                  "value": "1"
+                }
+              }
+            },
+            {
+              "file": "cteModalFerroviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNF]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {
+                  "maxOccurs": "unbounded",
+                  "name": "ratNF"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNF]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "ratNF",
+                  "maxOccurs": "5000"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNF]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNF]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteModalFerroviario_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNFe]#1",
+              "status": "alterado",
+              "before": {
+                "attributes": {
+                  "maxOccurs": "unbounded",
+                  "name": "ratNFe"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNFe]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ],
+                "kind": "{http://www.w3.org/2001/XMLSchema}element"
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}element",
+                "attributes": {
+                  "name": "ratNFe",
+                  "maxOccurs": "5000"
+                },
+                "children": [
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNFe]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1",
+                  "/schema/{http://www.w3.org/2001/XMLSchema}element[ferrov]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[detVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[ratVag]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[ratNFe]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1"
+                ]
+              }
+            },
+            {
+              "file": "cteTiposBasico_v1.04.xsd",
+              "path": "/schema/{http://www.w3.org/2001/XMLSchema}complexType[TCTe]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCte]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}choice[]#1/{http://www.w3.org/2001/XMLSchema}element[infCTeNorm]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infCarga]#1/{http://www.w3.org/2001/XMLSchema}complexType[]#1/{http://www.w3.org/2001/XMLSchema}sequence[]#1/{http://www.w3.org/2001/XMLSchema}element[infQ]#1/{http://www.w3.org/2001/XMLSchema}annotation[]#1/{http://www.w3.org/2001/XMLSchema}documentation[]#2",
+              "status": "alterado",
+              "before": {
+                "attributes": {},
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "text": "Para o modal aéreo é obrigatório o preenchimento desse campo pelo menos 3 vezes. 1 - Peso Bruto, sempre em quilogramas (obrigatório); 2 - Peso Cubado; sempre em quilogramas (obrigatório); 3 - Quantidade de volumes, sempre em unidades (obrigatório); 4 - Cubagem, sempre em metros cúbicos (obrigatório apenas quando for impossível preencher as dimensões da(s) embalagem(ens) na tag #12 do leiaute do modal aéreo)."
+              },
+              "after": {
+                "kind": "{http://www.w3.org/2001/XMLSchema}documentation",
+                "attributes": {},
+                "text": "Para o modal aéreo é obrigatório o preenchimento desse campo pelo menos 3 vezes. 1 - Peso Bruto, sempre em quilogramas; 2 - Peso Cubado; sempre em quilogramas; 3 - Quantidade de volumes, sempre em unidades."
+              }
+            }
+          ]
         }
       ],
       "errors": [],
       "listedThisCheck": 63,
       "directLinks": 53,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-12-14T02:30:12+00:00"
+      "lastPackageCheckAt": "2026-12-15T08:41:02+00:00"
     },
     "abi": {
       "label": "NF-e ABI",
@@ -5939,8 +7418,8 @@
         "abi"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
@@ -6077,8 +7556,8 @@
         "nfgas"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.002 RTC",
@@ -6470,8 +7949,8 @@
         "nfag"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Schema NT 2026.002 RTC",
@@ -7090,8 +8569,8 @@
         "nf3e"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.004 RTC v1.01",
@@ -7417,8 +8896,8 @@
         "nfcom"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -7786,8 +9265,8 @@
         "bpeta"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -7985,7 +9464,7 @@
             "PL_BPe_100b_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4685,
-          "lastCheckAt": "2026-12-14T02:30:12+00:00"
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
         },
         "483e6542abd0435299401a55": {
           "title": "Schemas XML BP-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -8023,7 +9502,7 @@
             "PL_BPe_100b_NT2026.004 RTC 1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4576,
-          "lastCheckAt": "2026-12-14T02:30:12+00:00"
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
         },
         "598ba87085d6c84190315481": {
           "title": "Schemas XML BP-e - NT 2026.004 - v.1.00 (Publicado em 05/10/2026)",
@@ -8062,7 +9541,7 @@
             "PL_BPe_100b_NT2026.004 RTC_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 5419,
-          "lastCheckAt": "2026-12-11T04:25:34+00:00"
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
         },
         "5a41fb6f992c58df501a4a1e": {
           "title": "Schemas XML BP-e - NT 2026.001 VincPgto RTC v.1.01b (Publicado em 18/06/2026)",
@@ -8100,7 +9579,7 @@
             "PL_BPe_100b_NT2026.001 RTC_VincPgto_v1.01b_corr/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4318,
-          "lastCheckAt": "2026-12-11T04:25:34+00:00"
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
         },
         "bfb702db201832227c8644c1": {
           "title": "Schemas XML BP-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.14 e NT 2025.002 v.1.06) (Publicado em 07/04/2026)",
@@ -8361,7 +9840,7 @@
       "listedThisCheck": 22,
       "directLinks": 10,
       "packagesChecked": 4,
-      "lastPackageCheckAt": "2026-12-14T02:30:12+00:00"
+      "lastPackageCheckAt": "2026-12-15T08:41:02+00:00"
     },
     "mdfe": {
       "label": "MDF-e",
@@ -8369,8 +9848,8 @@
         "mdfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-14T02:30:12+00:00",
-      "lastSuccessAt": "2026-12-14T02:30:12+00:00",
+      "lastCheckAt": "2026-12-15T08:41:02+00:00",
+      "lastSuccessAt": "2026-12-15T08:41:02+00:00",
       "publications": [
         {
           "title": "Schemas NT 2025.001 v 1.04",
@@ -8467,7 +9946,7 @@
             "PL_MDFe_300b_NT012025_1.03/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4161,
-          "lastCheckAt": "2026-12-14T02:30:12+00:00"
+          "lastCheckAt": "2026-12-15T08:41:02+00:00"
         }
       },
       "events": [],
@@ -8475,7 +9954,7 @@
       "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
-      "lastPackageCheckAt": "2026-12-14T02:30:12+00:00"
+      "lastPackageCheckAt": "2026-12-15T08:41:02+00:00"
     }
   }
 }
