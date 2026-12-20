@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "version": "2.4.2",
   "inputs": {
-    "data/monitoramento.json": "65402d3d055bd1c0773472883facd34a91dd566c5ad489a75101008ab6b803e1",
-    "data/xsd_monitoramento.json": "f23ef6c717404c92d674cedc2b3aa7619de747d9a75c555666b9b7d413426fb7",
+    "data/monitoramento.json": "47602c3f8c1aa622e10b86d44b94caab2e195723606647db8f45fd78b76ba922",
+    "data/xsd_monitoramento.json": "9b8b5df2b8672b1d655063245d75e9b917320fec1bc9272204f109c16e89f385",
     "data/catalogo_atual.json": "9cf2590b39b8bd4e3030f3a161c31730600368130fde84f01613bc5eeb1566e6",
-    "data/auditoria_xsd_nfe.json": "303cc927d0ac25c9a32abb6f3cf7fb17067a187dee1de4e036e83a67b0bad863"
+    "data/auditoria_xsd_nfe.json": "8c5a02f3b67c328b67123b2afc209699f738c3ca16c41e31ef50021c870db2a7"
   },
-  "mocCheckedAt": "2026-12-19T15:54:27+00:00",
-  "xsdCheckedAt": "2026-12-19T15:54:58+00:00",
+  "mocCheckedAt": "2026-12-20T16:09:34+00:00",
+  "xsdCheckedAt": "2026-12-20T16:10:10+00:00",
   "documents": {
     "nfe": {
       "label": "NF-e e NFC-e",
       "status": "revisao-necessaria",
-      "lastCheckAt": "2026-12-19T15:54:27+00:00",
+      "lastCheckAt": "2026-12-20T16:09:34+00:00",
       "lastSuccessAt": "2026-12-08T00:31:43+00:00",
       "rows": 1201,
       "error": "Registros removidos ou identidades alteradas: revisão manual obrigatória antes de substituir o catálogo"
@@ -21,104 +21,104 @@
     "dce": {
       "label": "DC-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:29+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:30+00:00",
+      "lastCheckAt": "2026-12-20T16:09:37+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:38+00:00",
       "rows": 114,
       "error": null
     },
     "cte": {
       "label": "CT-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:30+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:35+00:00",
+      "lastCheckAt": "2026-12-20T16:09:38+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:43+00:00",
       "rows": 986,
       "error": null
     },
     "cteos": {
       "label": "CT-e OS",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:35+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:36+00:00",
+      "lastCheckAt": "2026-12-20T16:09:43+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:45+00:00",
       "rows": 314,
       "error": null
     },
     "gtve": {
       "label": "GTVe",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:36+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:37+00:00",
+      "lastCheckAt": "2026-12-20T16:09:45+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:46+00:00",
       "rows": 162,
       "error": null
     },
     "abi": {
       "label": "NF-e ABI",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:37+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:39+00:00",
+      "lastCheckAt": "2026-12-20T16:09:46+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:48+00:00",
       "rows": 269,
       "error": null
     },
     "nfgas": {
       "label": "NFGAS",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:39+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:41+00:00",
+      "lastCheckAt": "2026-12-20T16:09:48+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:51+00:00",
       "rows": 464,
       "error": null
     },
     "nfag": {
       "label": "NFAG",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:41+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:43+00:00",
+      "lastCheckAt": "2026-12-20T16:09:51+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:54+00:00",
       "rows": 350,
       "error": null
     },
     "nf3e": {
       "label": "NF3-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:43+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:46+00:00",
+      "lastCheckAt": "2026-12-20T16:09:54+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:57+00:00",
       "rows": 507,
       "error": null
     },
     "nfcom": {
       "label": "NFCom",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:46+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:49+00:00",
+      "lastCheckAt": "2026-12-20T16:09:57+00:00",
+      "lastSuccessAt": "2026-12-20T16:09:59+00:00",
       "rows": 410,
       "error": null
     },
     "bpe": {
       "label": "BP-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:49+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:51+00:00",
+      "lastCheckAt": "2026-12-20T16:09:59+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:02+00:00",
       "rows": 293,
       "error": null
     },
     "bpetm": {
       "label": "BP-e TM",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:51+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:51+00:00",
+      "lastCheckAt": "2026-12-20T16:10:02+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:03+00:00",
       "rows": 228,
       "error": null
     },
     "bpeta": {
       "label": "BP-e TA",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:51+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:52+00:00",
+      "lastCheckAt": "2026-12-20T16:10:03+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:03+00:00",
       "rows": 246,
       "error": null
     },
     "mdfe": {
       "label": "MDF-e",
       "status": "sem-alteracoes",
-      "lastCheckAt": "2026-12-19T15:54:52+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:54+00:00",
+      "lastCheckAt": "2026-12-20T16:10:03+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:06+00:00",
       "rows": 325,
       "error": null
     }
@@ -127,8 +127,8 @@
     "nfe": {
       "label": "NF-e/NFC-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 29,
       "directLinks": 0,
@@ -141,8 +141,8 @@
     "dce": {
       "label": "DC-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
       "lastPackageCheckAt": null,
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -153,9 +153,9 @@
     "cte": {
       "label": "CT-e / CT-e OS / GTVe",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
-      "lastPackageCheckAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastPackageCheckAt": "2026-12-20T16:10:10+00:00",
       "listedThisCheck": 63,
       "directLinks": 53,
       "packagesChecked": 4,
@@ -165,8 +165,8 @@
     "abi": {
       "label": "NF-e ABI",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 1,
       "directLinks": 0,
@@ -179,8 +179,8 @@
     "nfgas": {
       "label": "NFGAS",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -193,8 +193,8 @@
     "nfag": {
       "label": "NFAG",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -207,8 +207,8 @@
     "nf3e": {
       "label": "NF3-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 7,
       "directLinks": 0,
@@ -221,8 +221,8 @@
     "nfcom": {
       "label": "NFCom",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00",
       "listedThisCheck": 8,
       "directLinks": 0,
@@ -235,9 +235,9 @@
     "bpe": {
       "label": "BP-e / TM / TA",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
-      "lastPackageCheckAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastPackageCheckAt": "2026-12-20T16:10:10+00:00",
       "listedThisCheck": 24,
       "directLinks": 11,
       "packagesChecked": 4,
@@ -247,9 +247,9 @@
     "mdfe": {
       "label": "MDF-e",
       "status": "parcial",
-      "lastCheckAt": "2026-12-19T15:54:58+00:00",
-      "lastSuccessAt": "2026-12-19T15:54:58+00:00",
-      "lastPackageCheckAt": "2026-12-19T15:54:58+00:00",
+      "lastCheckAt": "2026-12-20T16:10:10+00:00",
+      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastPackageCheckAt": "2026-12-20T16:10:10+00:00",
       "listedThisCheck": 7,
       "directLinks": 1,
       "packagesChecked": 1,
@@ -264,7 +264,7 @@
     "catalogSourceHash": "ceea748b064b04a01e3208f0d423fe4ff1f3fc21580ef1e6b5b0db6a476c74ec",
     "packageSha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
     "expectedPackageSha256": "bcbf6b277f79a6983d69016dfe0430f09b8a191997a4706a24938acddc18dc81",
-    "monitorCheckedAt": "2026-12-19T15:54:58+00:00",
+    "monitorCheckedAt": "2026-12-20T16:10:10+00:00",
     "provenance": "monitor oficial"
   }
 }
