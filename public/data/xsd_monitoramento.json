@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T16:10:10+00:00",
+  "checkedAt": "2026-12-21T20:15:47+00:00",
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
@@ -8,8 +8,8 @@
         "nfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Pacote de schemas - NT 2022.002 v1.30",
@@ -2602,7 +2602,7 @@
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error timed out>"
       ],
       "listedThisCheck": 29,
       "directLinks": 0,
@@ -2615,8 +2615,8 @@
         "dce"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Schemas BT 2024.001 - SVD",
@@ -2653,8 +2653,8 @@
         "gtve"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -10151,10 +10151,12 @@
           ]
         }
       ],
-      "errors": [],
-      "listedThisCheck": 63,
-      "directLinks": 53,
-      "packagesChecked": 4,
+      "errors": [
+        "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D: <urlopen error timed out>"
+      ],
+      "listedThisCheck": 8,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-20T16:10:10+00:00"
     },
     "abi": {
@@ -10163,8 +10165,8 @@
         "abi"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
@@ -10288,7 +10290,7 @@
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D: <urlopen error timed out>"
       ],
       "listedThisCheck": 1,
       "directLinks": 0,
@@ -10301,8 +10303,8 @@
         "nfgas"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.002 RTC",
@@ -10681,7 +10683,7 @@
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D: <urlopen error timed out>"
       ],
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -10694,8 +10696,8 @@
         "nfag"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Schema NT 2026.002 RTC",
@@ -11301,7 +11303,7 @@
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D: <urlopen error timed out>"
       ],
       "listedThisCheck": 3,
       "directLinks": 0,
@@ -11314,8 +11316,8 @@
         "nf3e"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.004 RTC v1.01",
@@ -11628,7 +11630,7 @@
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D: <urlopen error timed out>"
       ],
       "listedThisCheck": 7,
       "directLinks": 0,
@@ -11641,8 +11643,8 @@
         "nfcom"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -11995,7 +11997,7 @@
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D: <urlopen error timed out>"
       ],
       "listedThisCheck": 8,
       "directLinks": 0,
@@ -12010,8 +12012,8 @@
         "bpeta"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -12654,10 +12656,12 @@
           "changes": []
         }
       ],
-      "errors": [],
-      "listedThisCheck": 24,
-      "directLinks": 11,
-      "packagesChecked": 4,
+      "errors": [
+        "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D: <urlopen error timed out>"
+      ],
+      "listedThisCheck": 11,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-20T16:10:10+00:00"
     },
     "mdfe": {
@@ -12666,8 +12670,8 @@
         "mdfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-20T16:10:10+00:00",
-      "lastSuccessAt": "2026-12-20T16:10:10+00:00",
+      "lastCheckAt": "2026-12-21T20:15:47+00:00",
+      "lastSuccessAt": "2026-12-21T20:15:47+00:00",
       "publications": [
         {
           "title": "Schemas NT 2025.001 v 1.04",
@@ -12768,10 +12772,12 @@
         }
       },
       "events": [],
-      "errors": [],
-      "listedThisCheck": 7,
-      "directLinks": 1,
-      "packagesChecked": 1,
+      "errors": [
+        "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D: <urlopen error timed out>"
+      ],
+      "listedThisCheck": 6,
+      "directLinks": 0,
+      "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-20T16:10:10+00:00"
     }
   }
