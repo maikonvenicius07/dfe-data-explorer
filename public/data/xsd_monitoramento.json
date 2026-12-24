@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T17:55:10+00:00",
+  "checkedAt": "2026-12-24T17:45:11+00:00",
   "families": {
     "nfe": {
       "label": "NF-e/NFC-e",
@@ -8,8 +8,8 @@
         "nfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Pacote de schemas - NT 2022.002 v1.30",
@@ -2602,7 +2602,7 @@
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error timed out>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
       "listedThisCheck": 29,
       "directLinks": 0,
@@ -2615,8 +2615,8 @@
         "dce"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Schemas BT 2024.001 - SVD",
@@ -2653,8 +2653,8 @@
         "gtve"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -3057,6 +3057,12 @@
           "url": "",
           "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
           "id": "53437f5cdbb9e4628d56043d"
+        },
+        {
+          "title": "Schemas NT 2027.001",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
+          "id": "955b669b727f159dfb184edb"
         }
       ],
       "packages": {
@@ -3119,7 +3125,7 @@
             "PL_CTe_400_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8741,
-          "lastCheckAt": "2026-12-22T17:58:59+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         },
         "07fede8e7046e7f347701d30": {
           "title": "Schemas XML CT-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -3178,7 +3184,7 @@
             "PL_CTe_400_NT2026.004 RTC_1.01/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 8632,
-          "lastCheckAt": "2026-12-22T17:58:59+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         },
         "0a60f119560a1d82f7d05ac9": {
           "title": "Schemas XML CT-e - NT 2026.004 - v.1.00 (Republicado em 16/10/2026)",
@@ -3863,7 +3869,7 @@
             "PL_CTe_400_NT2025.001 RTC_1.06/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 7961,
-          "lastCheckAt": "2026-12-01T14:48:45+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         },
         "68c3838ee6db81ad8972ea6a": {
           "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.05) (Publicado em 06/06/2025)",
@@ -3919,7 +3925,7 @@
             "PL_CTe_400_NT2025.001 RTC_1.05/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 7945,
-          "lastCheckAt": "2026-12-01T15:09:41+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         },
         "d63b76783e9f2fca610cef52": {
           "title": "Schemas XML CT-e - Pacote de Liberação 4.00 (ZIP) (ref. NT 2025.001 v.1.04b) (Publicado em 02/06/2025)",
@@ -10149,15 +10155,22 @@
               }
             }
           ]
+        },
+        {
+          "id": "a32b6448031f3c9f93cdd4e8",
+          "date": "2026-12-24T17:45:11+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2027.001",
+          "source": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
-      "errors": [
-        "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D: <urlopen error timed out>"
-      ],
-      "listedThisCheck": 8,
-      "directLinks": 0,
-      "packagesChecked": 0,
-      "lastPackageCheckAt": "2026-12-22T17:58:59+00:00"
+      "errors": [],
+      "listedThisCheck": 64,
+      "directLinks": 53,
+      "packagesChecked": 4,
+      "lastPackageCheckAt": "2026-12-24T17:45:11+00:00"
     },
     "abi": {
       "label": "NF-e ABI",
@@ -10165,8 +10178,8 @@
         "abi"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Pacote de Schemas NFeABI 1.00 [versão 1.06]",
@@ -10290,7 +10303,7 @@
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D: <urlopen error timed out>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=sNOtscnJo6w%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
       "listedThisCheck": 1,
       "directLinks": 0,
@@ -10303,8 +10316,8 @@
         "nfgas"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.002 RTC",
@@ -10377,6 +10390,12 @@
           "url": "",
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D",
           "id": "3fb33571fe493d715334fd80"
+        },
+        {
+          "title": "Schemas NT 2027.001",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfgas/Documentos",
+          "id": "955b669b727f159dfb184edb"
         }
       ],
       "packages": {
@@ -10680,12 +10699,21 @@
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D",
           "url": "",
           "changes": []
+        },
+        {
+          "id": "f3dfca4530a53ea85dfdf3ca",
+          "date": "2026-12-24T17:45:11+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2027.001",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfgas/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D: <urlopen error timed out>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=rRDFjf1Ps7M%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 3,
+      "listedThisCheck": 4,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -10696,8 +10724,8 @@
         "nfag"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Schema NT 2026.002 RTC",
@@ -10782,6 +10810,12 @@
           "url": "",
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D",
           "id": "0a48c27543bdba6c438fe20a"
+        },
+        {
+          "title": "Schemas NT 2027.001",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfag/Documentos",
+          "id": "955b669b727f159dfb184edb"
         }
       ],
       "packages": {
@@ -11300,12 +11334,21 @@
           "source": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D",
           "url": "",
           "changes": []
+        },
+        {
+          "id": "1aac5e8015b0eecdabfa25a0",
+          "date": "2026-12-24T17:45:11+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2027.001",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfag/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D: <urlopen error timed out>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=2DuboicICSo%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 3,
+      "listedThisCheck": 4,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -11316,8 +11359,8 @@
         "nf3e"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.004 RTC v1.01",
@@ -11396,6 +11439,12 @@
           "url": "",
           "source": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos",
           "id": "e15c749c41d4d44ad67f7873"
+        },
+        {
+          "title": "Schemas NT 2027.001",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos",
+          "id": "955b669b727f159dfb184edb"
         }
       ],
       "packages": {
@@ -11627,12 +11676,21 @@
           "source": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos",
           "url": "",
           "changes": []
+        },
+        {
+          "id": "9a1823788a67daa1c7646e58",
+          "date": "2026-12-24T17:45:11+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2027.001",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D: <urlopen error timed out>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hgMnsRcQa8I%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 7,
+      "listedThisCheck": 8,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -11643,8 +11701,8 @@
         "nfcom"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -11735,6 +11793,12 @@
           "url": "",
           "source": "https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos",
           "id": "11a3492aaee884c0dfb49ca6"
+        },
+        {
+          "title": "Schemas NT 2027.001",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos",
+          "id": "955b669b727f159dfb184edb"
         }
       ],
       "packages": {
@@ -11994,12 +12058,21 @@
           "source": "https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos",
           "url": "",
           "changes": []
+        },
+        {
+          "id": "b453daad00e84d715bf09df0",
+          "date": "2026-12-24T17:45:11+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2027.001",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
       "errors": [
-        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D: <urlopen error timed out>"
+        "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=7%2BcF7zwBrZ0%3D: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ],
-      "listedThisCheck": 8,
+      "listedThisCheck": 9,
       "directLinks": 0,
       "packagesChecked": 0,
       "lastPackageCheckAt": "2026-12-02T15:03:19+00:00"
@@ -12012,8 +12085,8 @@
         "bpeta"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2026.005 SN",
@@ -12182,6 +12255,12 @@
           "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=KBbO63pJed0=",
           "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
           "id": "aba9e3819eb2d031f9a63666"
+        },
+        {
+          "title": "Schemas NT 2027.001",
+          "url": "",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos",
+          "id": "955b669b727f159dfb184edb"
         }
       ],
       "packages": {
@@ -12223,7 +12302,7 @@
             "PL_BPe_100b_NT2026.005 RTC SN_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4685,
-          "lastCheckAt": "2026-12-22T17:58:59+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         },
         "483e6542abd0435299401a55": {
           "title": "Schemas XML BP-e - NT 2026.004 - RTC - v.1.01 (Republicado em 11/11/2026)",
@@ -12300,7 +12379,7 @@
             "PL_BPe_100b_NT2026.004 RTC_1.00/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 5419,
-          "lastCheckAt": "2026-12-18T16:47:13+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         },
         "5a41fb6f992c58df501a4a1e": {
           "title": "Schemas XML BP-e - NT 2026.001 VincPgto RTC v.1.01b (Publicado em 18/06/2026)",
@@ -12554,7 +12633,7 @@
             "PL_BPe_100b_NT2025.001 RTC_1.09/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4055,
-          "lastCheckAt": "2026-12-17T17:13:42+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         },
         "04651e6435725ae5c22d0996": {
           "title": "Schemas XML BP-e - NT 2026.006 - RTC - v.1.00 (Publicado em 17/12/2026)",
@@ -12597,7 +12676,7 @@
             "PL_BPE_100b_NT2026.006 RTC Confirmação Embarque/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4779,
-          "lastCheckAt": "2026-12-22T17:58:59+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         }
       },
       "events": [
@@ -12654,15 +12733,22 @@
           "source": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D",
           "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=KBbO63pJed0=",
           "changes": []
+        },
+        {
+          "id": "2b9cb1280324d01170c264b7",
+          "date": "2026-12-24T17:45:11+00:00",
+          "kind": "publicacao-identificada",
+          "title": "Schemas NT 2027.001",
+          "source": "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos",
+          "url": "",
+          "changes": []
         }
       ],
-      "errors": [
-        "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D: <urlopen error timed out>"
-      ],
-      "listedThisCheck": 11,
-      "directLinks": 0,
-      "packagesChecked": 0,
-      "lastPackageCheckAt": "2026-12-22T17:58:59+00:00"
+      "errors": [],
+      "listedThisCheck": 25,
+      "directLinks": 11,
+      "packagesChecked": 4,
+      "lastPackageCheckAt": "2026-12-24T17:45:11+00:00"
     },
     "mdfe": {
       "label": "MDF-e",
@@ -12670,8 +12756,8 @@
         "mdfe"
       ],
       "status": "parcial",
-      "lastCheckAt": "2026-12-23T17:55:10+00:00",
-      "lastSuccessAt": "2026-12-23T17:55:10+00:00",
+      "lastCheckAt": "2026-12-24T17:45:11+00:00",
+      "lastSuccessAt": "2026-12-24T17:45:11+00:00",
       "publications": [
         {
           "title": "Schemas NT 2025.001 v 1.04",
@@ -12768,17 +12854,15 @@
             "PL_MDFe_300b_NT012025_1.03/xmldsig-core-schema_v1.01.xsd"
           ],
           "declarations": 4161,
-          "lastCheckAt": "2026-12-22T17:58:59+00:00"
+          "lastCheckAt": "2026-12-24T17:45:11+00:00"
         }
       },
       "events": [],
-      "errors": [
-        "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=0xlG1bdBass%3D: <urlopen error timed out>"
-      ],
-      "listedThisCheck": 6,
-      "directLinks": 0,
-      "packagesChecked": 0,
-      "lastPackageCheckAt": "2026-12-22T17:58:59+00:00"
+      "errors": [],
+      "listedThisCheck": 7,
+      "directLinks": 1,
+      "packagesChecked": 1,
+      "lastPackageCheckAt": "2026-12-24T17:45:11+00:00"
     }
   }
 }
